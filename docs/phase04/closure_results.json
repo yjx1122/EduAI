@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-23T23:54:26",
+  "base": "http://127.0.0.1:8013/api/v1",
+  "results": [
+    {
+      "name": "A1 教师创建课程/章节并发布",
+      "passed": true,
+      "evidence": {
+        "id": 14,
+        "title": "Phase04 闭环测试课程 235424",
+        "status": "published",
+        "status_label": "已发布",
+        "message": "课程已发布"
+      }
+    },
+    {
+      "name": "A2 学生选课",
+      "passed": true,
+      "evidence": {
+        "course_id": 14,
+        "enrollment_id": 116,
+        "status": "active",
+        "message": "选课成功",
+        "progress_percent": 0,
+        "next_chapter_id": 88
+      }
+    },
+    {
+      "name": "A3 学习事件真实计入时长",
+      "passed": true,
+      "evidence": "accepted_seconds=1080"
+    },
+    {
+      "name": "A4 学习事件幂等（重复 event_id 不重复计时）",
+      "passed": true,
+      "evidence": {
+        "event_id": "6f2c9ab3b2bc47e5a6860cbf95072184",
+        "accepted_seconds": 0,
+        "duplicate": true,
+        "chapter_study_seconds": 1140,
+        "total_study_seconds": 1140
+      }
+    },
+    {
+      "name": "A5 学习进度更新",
+      "passed": true,
+      "evidence": {
+        "course_id": 14,
+        "title": "Phase04 闭环测试课程 235424",
+        "cover": null,
+        "category_name": "编程开发",
+        "teacher_name": "陈老师",
+        "difficulty_label": "入门",
+        "estimated_hours": 6,
+        "course_status": "published",
+        "enrollment_status": "active",
+        "learning_status": "in_progress",
+        "completed_chapters": 2,
+        "total_chapters": 3,
+        "progress_percent": 67,
+        "study_hours": 0.3,
+        "last_studied_at": "2026-12-23 23:54",
+        "next_chapter_id": 90,
+        "next_chapter_title": "第 3 章 闭环测试内容",
+        "can_drop": true,
+        "drop_block_reason": null
+      }
+    },
+    {
+      "name": "A6 教师查看学情",
+      "passed": true,
+      "evidence": {
+        "student_id": 35,
+        "real_name": "Phase04测试学生",
+        "username": "p4stu235424",
+        "avatar": "/assets/avatars/student.svg",
+        "enrolled_at": "2026-12-23 23:54",
+        "completed_chapters": 2,
+        "total_chapters": 3,
+        "progress_percent": 67,
+        "study_hours": 0.3,
+        "last_studied_at": "2026-12-23 23:54",
+        "learning_status": "in_progress",
+        "learning_status_label": "学习中",
+        "completed_chapter_titles": [
+          "第 1 章 闭环测试内容",
+          "第 2 章 闭环测试内容"
+        ],
+        "reminder": null
+      }
+    },
+    {
+      "name": "B1 学生查看已发布作业",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "name": "B2 学生提交作业",
+      "passed": true,
+      "evidence": "已提交"
+    },
+    {
+      "name": "B3 教师批改",
+      "passed": true,
+      "evidence": {
+        "id": 63,
+        "assignment_id": 26,
+        "assignment_title": "闭环作业 235424",
+        "student_id": 35,
+        "content": "我的学习总结：完成了前两章。",
+        "submitted_at": "2026-12-23 23:54:25",
+        "status": "graded",
+        "status_label": "已批改",
+        "is_late": false,
+        "score": 92.0,
+        "feedback": "总结完整，继续保持。",
+        "graded_at": "2026-12-23 23:54"
+      }
+    },
+    {
+      "name": "B4 学生查看分数和评语",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "name": "B5 已批改作业不可重交（后端 409）",
+      "passed": true,
+      "evidence": "作业已批改，不能再修改提交"
+    },
+    {
+      "name": "C1 推荐接口真实返回",
+      "passed": true,
+      "evidence": "strategy=popularity degraded=True"
+    },
+    {
+      "name": "C2 已选课程不重复推荐",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "name": "C3 降级策略如实标注",
+      "passed": true,
+      "evidence": "unknown_user"
+    },
+    {
+      "name": "D1 MLP 从业务库提取六维特征",
+      "passed": true,
+      "evidence": [
+        "total_effective_minutes",
+        "recent_7d_minutes",
+        "completed_chapter_ratio",
+        "active_days_14d",
+        "assignment_submission_rate",
+        "graded_assignment_mean_score"
+      ]
+    },
+    {
+      "name": "D2 返回预测等级与四类概率",
+      "passed": true,
+      "evidence": "优"
+    },
+    {
+      "name": "D3 学习计划可生成",
+      "passed": true,
+      "evidence": "tasks=1"
+    },
+    {
+      "name": "E1 后端计算总评（Decimal 舍入）",
+      "passed": true,
+      "evidence": "89.8 == 89.8"
+    },
+    {
+      "name": "E2 教师发布成绩",
+      "passed": true,
+      "evidence": "良好"
+    },
+    {
+      "name": "E3 学生查看正式成绩",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "name": "E4 正式成绩公布后停止预测",
+      "passed": true,
+      "evidence": "official_grade_published"
+    },
+    {
+      "name": "F1 学生不能访问教师接口",
+      "passed": true,
+      "evidence": 403
+    },
+    {
+      "name": "F2 非课程教师不能操作他人课程",
+      "passed": true,
+      "evidence": "权限不足，无法访问该功能"
+    },
+    {
+      "name": "F3 其他学生不能查看我的提交",
+      "passed": true,
+      "evidence": "你还没有提交该作业"
+    },
+    {
+      "name": "F4 管理员接口不对普通用户开放",
+      "passed": true,
+      "evidence": 403
+    },
+    {
+      "name": "F5 禁用后旧令牌失效",
+      "passed": true,
+      "evidence": "403 账号已被禁用，请联系管理员"
+    }
+  ],
+  "passed": 26,
+  "failed": 0
+}

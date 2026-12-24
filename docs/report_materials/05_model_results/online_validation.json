@@ -1,0 +1,287 @@
+{
+  "candidate": {
+    "version": "phase03c-v2",
+    "weight_sha256": "95b004c575c7986c8730bd3fa3e2686c08e06d766ba73f49eaf29f03f26d5ac5",
+    "structure": [
+      64,
+      32
+    ],
+    "temperature": 1.0,
+    "temperature_adopted": false
+  },
+  "phase03b": {
+    "n": 89,
+    "level_counts": {
+      "差": 0,
+      "中": 89,
+      "良": 0,
+      "优": 0
+    },
+    "mean_confidence": 1.0,
+    "median_confidence": 1.0,
+    "p95_confidence": 1.0,
+    "share_gt_0_99": 1.0,
+    "mean_entropy": 0.0002,
+    "max_abs_scaled": 481.7812,
+    "max_abs_scaled_per_feature": {
+      "total_effective_minutes": 3.1588,
+      "recent_7d_minutes": 0.8129,
+      "completed_chapter_ratio": 481.7812,
+      "active_days_14d": 4.5411,
+      "assignment_submission_rate": 2.4144,
+      "graded_assignment_mean_score": 3.1215
+    },
+    "all_same_level": true,
+    "share_abs_scaled_gt": {
+      "3": 1.0,
+      "5": 1.0,
+      "10": 1.0,
+      "20": 1.0
+    },
+    "coverage": 0.7739
+  },
+  "phase03c": {
+    "n": 89,
+    "level_counts": {
+      "差": 10,
+      "中": 34,
+      "良": 34,
+      "优": 11
+    },
+    "mean_confidence": 0.5288,
+    "median_confidence": 0.495,
+    "p95_confidence": 0.6815,
+    "share_gt_0_99": 0.0,
+    "mean_entropy": 0.9909,
+    "max_abs_scaled": 2.7897,
+    "max_abs_scaled_per_feature": {
+      "total_effective_minutes": 1.5359,
+      "recent_7d_minutes": 0.9504,
+      "completed_chapter_ratio": 1.2737,
+      "active_days_14d": 1.9108,
+      "assignment_submission_rate": 1.7558,
+      "graded_assignment_mean_score": 2.7897
+    },
+    "all_same_level": false,
+    "share_abs_scaled_gt": {
+      "3": 0.0,
+      "5": 0.0,
+      "10": 0.0,
+      "20": 0.0
+    },
+    "n_student_course_pairs": 115,
+    "reasons": {
+      "null": 89,
+      "official_grade_published": 14,
+      "insufficient_data": 12
+    },
+    "coverage": 0.7739
+  },
+  "cases": {
+    "A_low_effort": {
+      "features": {
+        "total_effective_minutes": 80.0,
+        "recent_7d_minutes": 24.0,
+        "completed_chapter_ratio": 0.1,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.475
+      },
+      "level": 1,
+      "level_label": "中",
+      "confidence": 0.602,
+      "probabilities": [
+        0.3459,
+        0.602,
+        0.0519,
+        0.0002
+      ],
+      "scaled": [
+        -1.662447,
+        -0.696373,
+        -1.398581,
+        1.470124,
+        1.055101,
+        -0.712591
+      ],
+      "logits": [
+        2.118018865585327,
+        2.6720364093780518,
+        0.22072459757328033,
+        -5.188519477844238
+      ],
+      "entropy": 0.8281802535057068
+    },
+    "B_average": {
+      "features": {
+        "total_effective_minutes": 180.0,
+        "recent_7d_minutes": 72.0,
+        "completed_chapter_ratio": 0.3,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.75
+      },
+      "level": 2,
+      "level_label": "良",
+      "confidence": 0.6194,
+      "probabilities": [
+        0.0005,
+        0.1149,
+        0.6194,
+        0.2651
+      ],
+      "scaled": [
+        -1.464817,
+        -0.18822,
+        -0.816277,
+        1.029466,
+        1.055101,
+        1.194586
+      ],
+      "logits": [
+        -5.071037769317627,
+        0.2803053557872772,
+        1.964794397354126,
+        1.1159772872924805
+      ],
+      "entropy": 0.9013621807098389
+    },
+    "C_high_effort": {
+      "features": {
+        "total_effective_minutes": 420.0,
+        "recent_7d_minutes": 35.0,
+        "completed_chapter_ratio": 0.6,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.9
+      },
+      "level": 3,
+      "level_label": "优",
+      "confidence": 0.8507,
+      "probabilities": [
+        0.0,
+        0.0014,
+        0.1479,
+        0.8507
+      ],
+      "scaled": [
+        -0.990504,
+        -0.579921,
+        0.057179,
+        0.588807,
+        1.055101,
+        2.234865
+      ],
+      "logits": [
+        -11.112418174743652,
+        -1.2518174648284912,
+        3.4089038372039795,
+        5.158115863800049
+      ],
+      "entropy": 0.4294901490211487
+    },
+    "D_many_minutes_low_scores": {
+      "features": {
+        "total_effective_minutes": 400.0,
+        "recent_7d_minutes": 160.0,
+        "completed_chapter_ratio": 0.2,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.575
+      },
+      "level": 1,
+      "level_label": "中",
+      "confidence": 0.661,
+      "probabilities": [
+        0.1128,
+        0.661,
+        0.2216,
+        0.0046
+      ],
+      "scaled": [
+        -1.03003,
+        0.743394,
+        -1.107429,
+        1.029466,
+        1.055101,
+        -0.019072
+      ],
+      "logits": [
+        0.0719398558139801,
+        1.8404724597930908,
+        0.7477611303329468,
+        -3.120530128479004
+      ],
+      "entropy": 0.8785852789878845
+    },
+    "E_few_minutes_high_scores": {
+      "features": {
+        "total_effective_minutes": 100.0,
+        "recent_7d_minutes": 70.0,
+        "completed_chapter_ratio": 0.4,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.92
+      },
+      "level": 3,
+      "level_label": "优",
+      "confidence": 0.8287,
+      "probabilities": [
+        0.0,
+        0.0019,
+        0.1693,
+        0.8287
+      ],
+      "scaled": [
+        -1.622921,
+        -0.209393,
+        -0.525125,
+        1.029466,
+        1.055101,
+        2.373568
+      ],
+      "logits": [
+        -10.838382720947266,
+        -1.133784294128418,
+        3.340777635574341,
+        4.928803443908691
+      ],
+      "entropy": 0.4684615135192871
+    },
+    "F_new_student": {
+      "features": {
+        "total_effective_minutes": 0.0,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 0.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "level": 0,
+      "level_label": "差",
+      "confidence": 0.843,
+      "probabilities": [
+        0.843,
+        0.15,
+        0.0069,
+        0.0001
+      ],
+      "scaled": [
+        -1.820552,
+        -0.950449,
+        -1.689733,
+        -1.614485,
+        -1.755808,
+        0.084956
+      ],
+      "logits": [
+        3.743993043899536,
+        2.0178632736206055,
+        -1.0621821880340576,
+        -5.390697479248047
+      ],
+      "entropy": 0.46374043822288513
+    }
+  },
+  "note": "业务库无独立真实成绩标签，仅用于输入分布与运行质量检查，不代表真实教学场景准确率。"
+}

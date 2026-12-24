@@ -1,0 +1,163 @@
+.eduai-page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 28px 48px;
+}
+
+.eduai-card {
+  background: var(--eduai-card);
+  border: 1px solid var(--eduai-border);
+  border-radius: var(--eduai-radius);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.eduai-muted {
+  color: var(--eduai-muted);
+}
+
+.eduai-tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--eduai-primary-soft);
+  color: var(--eduai-primary);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.eduai-page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.eduai-page-header h2 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+.eduai-page-header p {
+  margin: 0;
+  color: var(--eduai-muted);
+  font-size: 13px;
+}
+
+.eduai-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.eduai-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.eduai-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 20px;
+  background: var(--eduai-card);
+  border: 1px solid var(--eduai-border);
+  border-radius: var(--eduai-radius);
+}
+
+.eduai-stat .label {
+  color: var(--eduai-muted);
+  font-size: 13px;
+}
+
+.eduai-stat .value {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.eduai-stat .hint {
+  color: var(--eduai-muted);
+  font-size: 12px;
+}
+
+.eduai-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.eduai-empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--eduai-muted);
+  font-size: 13px;
+}
+
+.eduai-toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.ea-fade-enter-active,
+.ea-fade-leave-active {
+  transition: opacity 0.15s ease;
+}
+
+.ea-fade-enter-from,
+.ea-fade-leave-to {
+  opacity: 0;
+}
+
+.markdown-body {
+  line-height: 1.8;
+  word-break: break-word;
+}
+
+.markdown-body pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  overflow: auto;
+}
+
+.markdown-body code {
+  font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  font-size: 13px;
+}
+
+.markdown-body :not(pre) > code {
+  background: #f1f5f9;
+  color: #b91c1c;
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid var(--eduai-border);
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.markdown-body th {
+  background: #f8fafc;
+}
+
+.markdown-body img {
+  max-width: 100%;
+}

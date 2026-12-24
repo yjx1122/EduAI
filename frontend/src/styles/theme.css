@@ -1,0 +1,47 @@
+:root {
+  --eduai-primary: #2563eb;
+  --eduai-primary-soft: #eef2ff;
+  --eduai-text: #1f2937;
+  --eduai-muted: #6b7280;
+  --eduai-bg: #f5f7fb;
+  --eduai-card: #ffffff;
+  --eduai-border: #e5e7eb;
+  --eduai-success: #16a34a;
+  --eduai-warning: #d97706;
+  --eduai-danger: #dc2626;
+  --eduai-radius: 12px;
+  --eduai-sidebar: #111827;
+
+  --el-color-primary: #2563eb;
+  --el-border-radius-base: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--eduai-bg);
+  color: var(--eduai-text);
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--eduai-primary);
+  text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+  color: var(--eduai-text);
+  font-weight: 600;
+}

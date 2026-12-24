@@ -1,0 +1,35 @@
+{
+  "impute_median": [
+    841.555,
+    65.13,
+    0.5833,
+    3.0,
+    0.6667,
+    0.59
+  ],
+  "mean": [
+    921.1896883240163,
+    89.7791952325704,
+    0.580361174981542,
+    3.6638012867840946,
+    0.6246407235523679,
+    0.5777499947262946
+  ],
+  "std": [
+    505.99482208926236,
+    94.45973519679117,
+    0.34346324497310327,
+    2.2693313188478106,
+    0.35575687644858417,
+    0.14419218161959146
+  ],
+  "feature_names": [
+    "total_effective_minutes",
+    "recent_7d_minutes",
+    "completed_chapter_ratio",
+    "active_days_14d",
+    "assignment_submission_rate",
+    "graded_assignment_mean_score"
+  ],
+  "method": "median_impute_then_zscore"
+}

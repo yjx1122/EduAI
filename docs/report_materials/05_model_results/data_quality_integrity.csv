@@ -1,0 +1,24 @@
+项目,值
+students_unique,True
+courses_unique,True
+n_students,3000
+n_courses,60
+n_enrollments,27104
+n_logs,713495
+n_assignments,107403
+n_submissions,107403
+n_outcomes,108416
+n_completed_chapters,199737
+log_time_order_violations,0
+chapter_progress_over_complete,0
+negative_minutes,0
+assignment_time_violations,0
+assignment_score_out_of_range,0
+final_score_range,"[42.39, 100.0]"
+final_score_in_range,True
+level_rule_consistent,True
+duplicate_logs,2
+nan_or_inf,False
+unsubmitted_rate,0.3525
+ungraded_rate,0.3525
+late_rate,0.0956

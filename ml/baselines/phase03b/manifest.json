@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-12-19T02:04:29",
+  "description": "Phase 03B baseline frozen at start of Phase 03C",
+  "files": {
+    "ml/baselines/phase03b/artifacts/ncf_best.pth": "0c866f2a5787a03a88b1efb73571f4963067bd6b5779e7c6bee4e7762859331c",
+    "ml/baselines/phase03b/artifacts/mlp_best.pth": "4a1497d4ce344116cd7cbde2c1be1b8f46edd1c9eb4065d2f6124ca65c8fc808",
+    "ml/baselines/phase03b/artifacts/id_mapping.json": "fc86ca1e9b6cc7552af83e494ec8281bcf8960774bb6d6973180053435701cc1",
+    "ml/baselines/phase03b/artifacts/feature_schema.json": "d0669941789f69d76dd712c93963ac0e2aaa5bad21d235736a9f51f7266cd415",
+    "ml/baselines/phase03b/artifacts/scaler.json": "efed7edb08281d60dda2da69c5fcb1b7f0b68d3569eaa4317b50766951b22001",
+    "ml/baselines/phase03b/artifacts/model_config.json": "cea18490aec377ab06ae8c53dc1b1baaa4c34f71ea97a876accefdab8cb4e2a4",
+    "ml/baselines/phase03b/results/ncf_metrics.json": "eaef278d574c3860a7015e9e413d6cb8eb553b53c71f19a874a331ef043860a8",
+    "ml/baselines/phase03b/results/mlp_metrics.json": "d8ef35cd2546c27c30a3af68f21601b341d4fc08e1bdd267f112d8e5430fe70b",
+    "ml/baselines/phase03b/results/ncf_history.csv": "0d9b4f9a2e58b6202eac226e8a3bae683933f450365c87951c6b917b0cae6334",
+    "ml/baselines/phase03b/results/mlp_history.csv": "47021efeba389246614f685a2272d619d9f7a4f0148d0ca29af26247e286c0d7",
+    "ml/baselines/phase03b/results/inference_benchmark.json": "d6f5f07ded141d4b0d3eaf8d7d0551318b823efe0015c4c4a36c10c0c3969182",
+    "ml/baselines/phase03b/results/mlp_experiments.json": "593c1908aa2cd948eba9bae25364e6a4145926c707dfe4e7c2c8298cebc8cf48",
+    "ml/baselines/phase03b/results/mlp_diagnosis.json": "65b0434aeb2f85e36c9196c5c7727e0b782af24cce5bb95aef18f4028bb2de64",
+    "ml/baselines/phase03b/results/mlp_diagnosis.md": "cd4a88bf1dc399b0495df0b4ccd2d1e1fc053aa43fe5ae2f04d250f040a002ed",
+    "ml/baselines/phase03b/results/confirmation_set_manifest.json": "2e03995e01eb71932c0b6463d499d061565192a01a02ce89d40c32700314584b",
+    "ml/baselines/phase03b/results/mlp_best_phase03a_backup.pth": "0806daefc65834dd6f7ca92d4504a3411ad0e628cfacfb99c2e1ee059a4a9fc7",
+    "ml/baselines/phase03b/config/config.py": "acb169f6529d529bacb04cc0a9305ae2342a619c600817bd53ad730247877838",
+    "ml/baselines/phase03b/config/generate_demo_data.py": "d99cf2656d519ed2b2848ed149d004837534f8006f33ca0d651d8c8be5343367",
+    "ml/baselines/phase03b/config/feature_engineering.py": "1f2160db1f6595e229331de8b950598afad1c3da37991d8e3a6166e7a222046f",
+    "ml/baselines/phase03b/config/prepare_dataset.py": "5338967243fb54e69745a00a2f29a52252b1a4cd7742644888a3eed91d3b334b",
+    "ml/data/processed/mlp_meta.json": "25f76ca03183d3a2cbc6921dfabb89612c0372a54c7ccc93f089aa7264e1403c"
+  },
+  "split_fingerprint": {
+    "train": {
+      "n": 12638,
+      "sha256": "28f35f9741f5b227d8d0090325778b73b144d8a1840716febb23068ca4bd368e"
+    },
+    "val": {
+      "n": 2740,
+      "sha256": "e43d712dbee5a0b61cb3608587e1047649419c450331cc2351903abd172c5783"
+    },
+    "test": {
+      "n": 2671,
+      "sha256": "c8fefa4bdbd2038612bac0a79c1bcdab20df173d822dff042ae72b24614c926d"
+    },
+    "X_sha256": "33aadfaf36ddffae9a5e79d020ba46ea6eb539d392e6b9b47587825a48b6308c",
+    "y_sha256": "1651dfa748e589c613feb6f0145f57afc495ad5a7a473315a260d73e0a0dfb4c"
+  },
+  "database_backup": "data/backups/eduai_phase03b_20261219_020429.db",
+  "database_backup_sha256": "7fbc4b45160d2c183ad99763a57a3c028603d3dbd35d9742b364e29bd490b9b0"
+}

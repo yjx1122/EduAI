@@ -1,0 +1,203 @@
+{
+  "student_id": 5,
+  "course_id": 4,
+  "course_title": "数据库系统原理",
+  "timeline": [
+    {
+      "step": "0_initial_not_enrolled",
+      "features": {
+        "total_effective_minutes": 0.0,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 0.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "level": null,
+      "level_label": null,
+      "probabilities": null,
+      "confidence": null,
+      "advice": [],
+      "model_version": null,
+      "degraded": true,
+      "reason": "not_enrolled: 你尚未选修该课程"
+    },
+    {
+      "step": "1_enrolled",
+      "features": {
+        "total_effective_minutes": 0.0,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 0.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "level": null,
+      "level_label": null,
+      "probabilities": null,
+      "confidence": null,
+      "advice": [
+        "学习记录不足：请先在线学习至少 10 条有效行为并完成部分章节后再预测。"
+      ],
+      "model_version": "phase03c-v2",
+      "degraded": true,
+      "reason": "insufficient_data"
+    },
+    {
+      "step": "2_learning_minutes",
+      "features": {
+        "total_effective_minutes": 360.0,
+        "recent_7d_minutes": 210.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 12.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "level": null,
+      "level_label": null,
+      "probabilities": null,
+      "confidence": null,
+      "advice": [
+        "学习记录不足：请先在线学习至少 10 条有效行为并完成部分章节后再预测。"
+      ],
+      "model_version": "phase03c-v2",
+      "degraded": true,
+      "reason": "insufficient_data"
+    },
+    {
+      "step": "3_chapters_completed",
+      "features": {
+        "total_effective_minutes": 360.0,
+        "recent_7d_minutes": 210.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 12.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "level": 1,
+      "level_label": "中",
+      "probabilities": {
+        "差": 0.1382,
+        "中": 0.4826,
+        "良": 0.3296,
+        "优": 0.0495
+      },
+      "confidence": 0.4826,
+      "advice": [
+        "A1：优先完成尚未学习的章节，按目录顺序推进。",
+        "A4：预测结果仅供参考，建议继续积累学习记录后再预测。"
+      ],
+      "model_version": "phase03c-v2",
+      "degraded": false,
+      "reason": null
+    },
+    {
+      "step": "4_assignment_submitted",
+      "features": {
+        "total_effective_minutes": 360.0,
+        "recent_7d_minutes": 210.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 12.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "level": 1,
+      "level_label": "中",
+      "probabilities": {
+        "差": 0.0473,
+        "中": 0.473,
+        "良": 0.4346,
+        "优": 0.0451
+      },
+      "confidence": 0.473,
+      "advice": [
+        "A1：优先完成尚未学习的章节，按目录顺序推进。",
+        "A4：预测结果仅供参考，建议继续积累学习记录后再预测。"
+      ],
+      "model_version": "phase03c-v2",
+      "degraded": false,
+      "reason": null
+    },
+    {
+      "step": "5_assignment_graded",
+      "features": {
+        "total_effective_minutes": 360.0,
+        "recent_7d_minutes": 210.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 12.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.85
+      },
+      "level": 3,
+      "level_label": "优",
+      "probabilities": {
+        "差": 0.0,
+        "中": 0.0151,
+        "良": 0.3264,
+        "优": 0.6585
+      },
+      "confidence": 0.6585,
+      "advice": [
+        "A1：优先完成尚未学习的章节，按目录顺序推进。",
+        "预测结果仅供参考，不代表正式成绩。"
+      ],
+      "model_version": "phase03c-v2",
+      "degraded": false,
+      "reason": null
+    },
+    {
+      "step": "6_continue_learning",
+      "features": {
+        "total_effective_minutes": 480.0,
+        "recent_7d_minutes": 330.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 12.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.85
+      },
+      "level": 3,
+      "level_label": "优",
+      "probabilities": {
+        "差": 0.0,
+        "中": 0.0184,
+        "良": 0.3306,
+        "优": 0.651
+      },
+      "confidence": 0.651,
+      "advice": [
+        "A1：优先完成尚未学习的章节，按目录顺序推进。",
+        "预测结果仅供参考，不代表正式成绩。"
+      ],
+      "model_version": "phase03c-v2",
+      "degraded": false,
+      "reason": null
+    },
+    {
+      "step": "7_official_grade_published",
+      "features": {
+        "total_effective_minutes": 480.0,
+        "recent_7d_minutes": 330.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 12.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.85
+      },
+      "level": null,
+      "level_label": null,
+      "probabilities": null,
+      "confidence": null,
+      "advice": [
+        "该课程正式成绩已公布（总分 99），请前往成绩页面查看，预测结果不替代正式成绩。"
+      ],
+      "model_version": "phase03c-v2",
+      "degraded": true,
+      "reason": "official_grade_published"
+    }
+  ],
+  "grade_isolation": {
+    "features_unchanged": true,
+    "prediction_blocked_by_grade": true,
+    "model_input_unchanged": true
+  },
+  "note": "在业务库临时副本上执行；演示数据库未被修改。"
+}

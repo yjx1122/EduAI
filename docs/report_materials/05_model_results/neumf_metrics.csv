@@ -1,0 +1,5 @@
+metric,Popularity,NeuMF
+Recall@5,0.1965,0.274
+NDCG@5,0.1172,0.1807
+Recall@10,0.3655,0.431
+NDCG@10,0.1707,0.2316

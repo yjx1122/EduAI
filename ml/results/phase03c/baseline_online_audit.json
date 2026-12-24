@@ -1,0 +1,4176 @@
+{
+  "model": {
+    "version": "phase03b-v1",
+    "status": "loaded",
+    "device": "cpu",
+    "weight_path": "/opt/data/private/软件工程大作业/ml/artifacts/mlp_best.pth",
+    "weight_sha256": "4a1497d4ce344116cd7cbde2c1be1b8f46edd1c9eb4065d2f6124ca65c8fc808",
+    "scaler_method": "median_impute_then_zscore",
+    "feature_names": [
+      "total_effective_minutes",
+      "recent_7d_minutes",
+      "completed_chapter_ratio",
+      "active_days_14d",
+      "assignment_submission_rate",
+      "graded_assignment_mean_score"
+    ],
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "dropout": 0.2,
+    "class_weight": "sqrt_inverse",
+    "best_epoch": 5,
+    "eval_mode": true,
+    "softmax_applied": true,
+    "inference_device": "cpu",
+    "scaler_mean": [
+      166.25590995410667,
+      32.73361370470011,
+      1.5825288811520813e-05,
+      2.0257952207627787,
+      0.41679854407342937,
+      0.6050085852191802
+    ],
+    "scaler_std": [
+      109.41157528026109,
+      40.270113640761245,
+      0.001778990534696066,
+      1.3155909149330165,
+      0.24155111937996698,
+      0.12013319009647365
+    ],
+    "scaler_median": [
+      142.10000000000002,
+      20.49,
+      0.0,
+      2.0,
+      0.5,
+      0.607
+    ]
+  },
+  "online": {
+    "n_students": 30,
+    "n_enrollments": 115,
+    "n_valid_predictions": 89,
+    "n_insufficient": 12,
+    "n_other_reasons": {
+      "official_grade_published": 14
+    },
+    "level_counts": {
+      "差": 0,
+      "中": 89,
+      "良": 0,
+      "优": 0
+    },
+    "level_ratio": {
+      "差": 0.0,
+      "中": 1.0,
+      "良": 0.0,
+      "优": 0.0
+    },
+    "confidence": {
+      "min": 0.9997,
+      "p01": 0.999788,
+      "p05": 0.9998,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "max": 1.0,
+      "mean": 0.999975,
+      "std": 6.6e-05
+    },
+    "confidence_median": 1.0,
+    "share_gt_0_95": 1.0,
+    "share_gt_0_99": 1.0,
+    "share_gt_0_999": 1.0,
+    "share_eq_1": 0.8652,
+    "mean_entropy": 0.000244,
+    "logits": {
+      "min": -186.1247,
+      "max": 165.8741
+    },
+    "max_abs_scaled": 481.7812,
+    "max_abs_scaled_per_feature": {
+      "total_effective_minutes": 3.1588,
+      "recent_7d_minutes": 0.8129,
+      "completed_chapter_ratio": 481.7812,
+      "active_days_14d": 4.5411,
+      "assignment_submission_rate": 2.4144,
+      "graded_assignment_mean_score": 3.1215
+    },
+    "share_abs_scaled_gt": {
+      "3": 1.0,
+      "5": 1.0,
+      "10": 1.0,
+      "20": 1.0
+    },
+    "all_same_level": true
+  },
+  "feature_distributions": {
+    "v1_train": {
+      "total_effective_minutes": {
+        "min": 0.0,
+        "p01": 13.7718,
+        "p05": 36.458,
+        "p25": 87.08,
+        "median": 142.1,
+        "p75": 218.4175,
+        "p95": 378.065,
+        "p99": 530.1504,
+        "max": 1012.3,
+        "mean": 166.25591,
+        "std": 109.411575,
+        "missing_rate": 0.0
+      },
+      "recent_7d_minutes": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 20.49,
+        "p75": 48.75,
+        "p95": 113.4415,
+        "p99": 178.2263,
+        "max": 381.26,
+        "mean": 32.733614,
+        "std": 40.270114,
+        "missing_rate": 0.0
+      },
+      "completed_chapter_ratio": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.2,
+        "mean": 1.6e-05,
+        "std": 0.001779,
+        "missing_rate": 0.0
+      },
+      "active_days_14d": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 1.0,
+        "median": 2.0,
+        "p75": 3.0,
+        "p95": 4.0,
+        "p99": 6.0,
+        "max": 8.0,
+        "mean": 2.025795,
+        "std": 1.315591,
+        "missing_rate": 0.0
+      },
+      "assignment_submission_rate": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.25,
+        "median": 0.5,
+        "p75": 0.5,
+        "p95": 0.75,
+        "p99": 0.75,
+        "max": 0.75,
+        "mean": 0.416799,
+        "std": 0.241551,
+        "missing_rate": 0.0
+      },
+      "graded_assignment_mean_score": {
+        "min": 0.077,
+        "p01": 0.293,
+        "p05": 0.39,
+        "p25": 0.519,
+        "median": 0.607,
+        "p75": 0.693,
+        "p95": 0.816,
+        "p99": 0.893455,
+        "max": 1.0,
+        "mean": 0.604714,
+        "std": 0.128706,
+        "missing_rate": 0.128818
+      }
+    },
+    "v1_val": {
+      "total_effective_minutes": {
+        "min": 0.0,
+        "p01": 16.09,
+        "p05": 37.825,
+        "p25": 91.3825,
+        "median": 151.895,
+        "p75": 239.9425,
+        "p95": 410.456,
+        "p99": 542.4251,
+        "max": 828.85,
+        "mean": 178.223398,
+        "std": 116.73712,
+        "missing_rate": 0.0
+      },
+      "recent_7d_minutes": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 22.485,
+        "p75": 52.295,
+        "p95": 118.7045,
+        "p99": 192.9085,
+        "max": 336.48,
+        "mean": 35.314807,
+        "std": 42.566303,
+        "missing_rate": 0.0
+      },
+      "completed_chapter_ratio": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "missing_rate": 0.0
+      },
+      "active_days_14d": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 1.0,
+        "median": 2.0,
+        "p75": 3.0,
+        "p95": 4.0,
+        "p99": 6.0,
+        "max": 8.0,
+        "mean": 2.108394,
+        "std": 1.334386,
+        "missing_rate": 0.0
+      },
+      "assignment_submission_rate": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.25,
+        "median": 0.5,
+        "p75": 0.75,
+        "p95": 0.75,
+        "p99": 0.75,
+        "max": 0.75,
+        "mean": 0.434672,
+        "std": 0.241974,
+        "missing_rate": 0.0
+      },
+      "graded_assignment_mean_score": {
+        "min": 0.157,
+        "p01": 0.29748,
+        "p05": 0.397,
+        "p25": 0.5323,
+        "median": 0.616,
+        "p75": 0.7035,
+        "p95": 0.82062,
+        "p99": 0.89,
+        "max": 1.0,
+        "mean": 0.613989,
+        "std": 0.129078,
+        "missing_rate": 0.114964
+      }
+    },
+    "v1_test": {
+      "total_effective_minutes": {
+        "min": 0.0,
+        "p01": 15.53,
+        "p05": 36.74,
+        "p25": 88.47,
+        "median": 144.71,
+        "p75": 226.635,
+        "p95": 375.03,
+        "p99": 483.583,
+        "max": 902.39,
+        "mean": 167.693471,
+        "std": 106.73284,
+        "missing_rate": 0.0
+      },
+      "recent_7d_minutes": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 21.65,
+        "p75": 49.735,
+        "p95": 115.255,
+        "p99": 181.024,
+        "max": 293.95,
+        "mean": 33.639734,
+        "std": 40.777798,
+        "missing_rate": 0.0
+      },
+      "completed_chapter_ratio": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "missing_rate": 0.0
+      },
+      "active_days_14d": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 1.0,
+        "median": 2.0,
+        "p75": 3.0,
+        "p95": 4.0,
+        "p99": 5.3,
+        "max": 8.0,
+        "mean": 2.058405,
+        "std": 1.311597,
+        "missing_rate": 0.0
+      },
+      "assignment_submission_rate": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.25,
+        "median": 0.5,
+        "p75": 0.75,
+        "p95": 0.75,
+        "p99": 0.75,
+        "max": 0.75,
+        "mean": 0.430925,
+        "std": 0.241676,
+        "missing_rate": 0.0
+      },
+      "graded_assignment_mean_score": {
+        "min": 0.155,
+        "p01": 0.29663,
+        "p05": 0.385,
+        "p25": 0.517,
+        "median": 0.601,
+        "p75": 0.685125,
+        "p95": 0.813925,
+        "p99": 0.906314,
+        "max": 1.0,
+        "mean": 0.600901,
+        "std": 0.129031,
+        "missing_rate": 0.114938
+      }
+    },
+    "business": {
+      "total_effective_minutes": {
+        "min": 0.0,
+        "p01": 20.1886,
+        "p05": 171.246,
+        "p25": 234.715,
+        "median": 305.05,
+        "p75": 375.915,
+        "p95": 420.483,
+        "p99": 492.5362,
+        "max": 511.87,
+        "mean": 301.744435,
+        "std": 92.007913,
+        "missing_rate": 0.0
+      },
+      "recent_7d_minutes": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 21.755,
+        "p99": 26.6872,
+        "max": 31.67,
+        "mean": 3.026261,
+        "std": 7.109025,
+        "missing_rate": 0.0
+      },
+      "completed_chapter_ratio": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.1429,
+        "median": 0.4286,
+        "p75": 0.64285,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "mean": 0.438514,
+        "std": 0.281148,
+        "missing_rate": 0.0
+      },
+      "active_days_14d": {
+        "min": 0.0,
+        "p01": 1.0,
+        "p05": 2.0,
+        "p25": 4.0,
+        "median": 5.0,
+        "p75": 6.0,
+        "p95": 7.0,
+        "p99": 8.0,
+        "max": 8.0,
+        "mean": 4.704348,
+        "std": 1.55465,
+        "missing_rate": 0.0
+      },
+      "assignment_submission_rate": {
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.5,
+        "p75": 0.5,
+        "p95": 0.5,
+        "p99": 1.0,
+        "max": 1.0,
+        "mean": 0.269565,
+        "std": 0.281973,
+        "missing_rate": 0.0
+      },
+      "graded_assignment_mean_score": {
+        "min": 0.65,
+        "p01": 0.65,
+        "p05": 0.666,
+        "p25": 0.73,
+        "median": 0.83,
+        "p75": 0.88,
+        "p95": 0.962,
+        "p99": 0.9764,
+        "max": 0.98,
+        "mean": 0.811081,
+        "std": 0.096556,
+        "missing_rate": 0.678261
+      }
+    }
+  },
+  "chapter_ratio_evidence": {
+    "v1_train_max": 0.2,
+    "v1_train_std": 0.001779,
+    "business_min": 0.0,
+    "business_max": 1.0,
+    "business_median": 0.4286
+  },
+  "details": [
+    {
+      "student_id": 5,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 188.82,
+        "recent_7d_minutes": 31.67,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.88
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.206231,
+        -0.026412,
+        401.510947,
+        2.260737,
+        0.344447,
+        2.289054
+      ],
+      "logits": [
+        96.91608428955078,
+        136.62319946289062,
+        24.22913932800293,
+        -151.3619384765625
+      ],
+      "probabilities": [
+        5.694020169239424e-18,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.5733159215726818e-16
+    },
+    {
+      "student_id": 5,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 251.38,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.778017,
+        -0.812851,
+        240.914252,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        60.39351272583008,
+        83.22215270996094,
+        14.094995498657227,
+        -93.2120590209961
+      ],
+      "probabilities": [
+        1.2180009778539613e-10,
+        1.0,
+        9.516039603522426e-31,
+        0.0
+      ],
+      "entropy": 2.7805304725347924e-09
+    },
+    {
+      "student_id": 5,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 511.87,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        3.158844,
+        -0.812851,
+        160.587799,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        38.781005859375,
+        55.332481384277344,
+        9.857088088989258,
+        -61.496849060058594
+      ],
+      "probabilities": [
+        6.483141135049664e-08,
+        0.9999998807907104,
+        1.7794540366200878e-20,
+        0.0
+      ],
+      "entropy": 1.1922647900064476e-06
+    },
+    {
+      "student_id": 5,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 493.12,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.987473,
+        -0.812851,
+        321.184494,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        79.49688720703125,
+        110.37989807128906,
+        18.86747932434082,
+        -123.33686065673828
+      ],
+      "probabilities": [
+        3.8697133876181705e-14,
+        1.0,
+        1.8057692530675323e-40,
+        0.0
+      ],
+      "entropy": 1.0692413751275942e-12
+    },
+    {
+      "student_id": 5,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9999,
+      "features": {
+        "total_effective_minutes": 434.5,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.451698,
+        -0.812851,
+        80.317558,
+        2.260737,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        18.50604820251465,
+        27.92006492614746,
+        5.428988456726074,
+        -30.709806442260742
+      ],
+      "probabilities": [
+        8.156598778441548e-05,
+        0.9999184608459473,
+        1.7069223812171685e-10,
+        3.446156428939083e-26
+      ],
+      "entropy": 0.0008494098437950015
+    },
+    {
+      "student_id": 5,
+      "course_id": 3,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 246.67,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 1.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.92
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 5,
+      "course_id": 12,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 0.03,
+        "recent_7d_minutes": 0.03,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 1.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 5,
+      "course_id": 13,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 0.0,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 0.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 6,
+      "course_id": 9,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 210.12,
+        "recent_7d_minutes": 18.82,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 2.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.86
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 6,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 389.2,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.95
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.037665,
+        -0.812851,
+        401.510947,
+        3.020851,
+        0.344447,
+        2.871741
+      ],
+      "logits": [
+        95.12628936767578,
+        135.97703552246094,
+        24.689516067504883,
+        -149.9800262451172
+      ],
+      "probabilities": [
+        1.8144556220159466e-18,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 5.013526141688385e-17
+    },
+    {
+      "student_id": 6,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 212.85,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.425861,
+        -0.812851,
+        240.914252,
+        1.500622,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        60.337276458740234,
+        83.32030487060547,
+        14.170010566711426,
+        -93.31053924560547
+      ],
+      "probabilities": [
+        1.0437526537510067e-10,
+        1.0,
+        9.298437731671088e-31,
+        0.0
+      ],
+      "entropy": 2.3988597774859954e-09
+    },
+    {
+      "student_id": 6,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 285.77,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.092335,
+        -0.812851,
+        80.317558,
+        0.740507,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.602035522460938,
+        28.153799057006836,
+        5.100333213806152,
+        -31.325664520263672
+      ],
+      "probabilities": [
+        0.0001931667502503842,
+        0.999806821346283,
+        9.725741045851777e-11,
+        1.473377699394243e-26
+      ],
+      "entropy": 0.0018451160285621881
+    },
+    {
+      "student_id": 7,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 391.58,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.059417,
+        -0.812851,
+        160.587799,
+        3.780966,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        39.1605339050293,
+        55.37141036987305,
+        9.834104537963867,
+        -61.61490249633789
+      ],
+      "probabilities": [
+        9.113931298543321e-08,
+        0.9999998807907104,
+        1.6726246298611446e-20,
+        0.0
+      ],
+      "entropy": 1.596657398295065e-06
+    },
+    {
+      "student_id": 7,
+      "course_id": 6,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 306.0,
+        "recent_7d_minutes": 3.03,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.72
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.277233,
+        -0.737609,
+        321.184494,
+        0.740507,
+        0.344447,
+        0.957199
+      ],
+      "logits": [
+        78.6498794555664,
+        110.06150817871094,
+        19.152870178222656,
+        -122.52806854248047
+      ],
+      "probabilities": [
+        2.280882866476444e-14,
+        1.0,
+        3.3027904154903776e-40,
+        0.0
+      ],
+      "entropy": 6.302312187747572e-13
+    },
+    {
+      "student_id": 7,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 334.7,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.539545,
+        -0.812851,
+        240.914252,
+        3.780966,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        59.78886795043945,
+        82.98866271972656,
+        14.276774406433105,
+        -92.72637176513672
+      ],
+      "probabilities": [
+        8.403440443505161e-11,
+        1.0,
+        1.4414673450122222e-30,
+        0.0
+      ],
+      "entropy": 1.949580941129625e-09
+    },
+    {
+      "student_id": 8,
+      "course_id": 7,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 260.98,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 8,
+      "course_id": 8,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 254.42,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 8,
+      "course_id": 4,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 252.07,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.784324,
+        -0.812851,
+        80.317558,
+        1.500622,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        19.45514678955078,
+        28.20482063293457,
+        5.21286678314209,
+        -31.330286026000977
+      ],
+      "probabilities": [
+        0.0001584878918947652,
+        0.9998414516448975,
+        1.0343131212620094e-10,
+        1.3936793286587971e-26
+      ],
+      "entropy": 0.0015452805673703551
+    },
+    {
+      "student_id": 9,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 418.67,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.307014,
+        -0.812851,
+        240.914252,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        59.450286865234375,
+        82.91697692871094,
+        14.328557014465332,
+        -92.55692291259766
+      ],
+      "probabilities": [
+        6.434962285251089e-11,
+        1.0,
+        1.6309060649297233e-30,
+        0.0
+      ],
+      "entropy": 1.5100726225014682e-09
+    },
+    {
+      "student_id": 9,
+      "course_id": 8,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 230.63,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.65
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.588366,
+        -0.812851,
+        160.587799,
+        0.740507,
+        2.414402,
+        0.374513
+      ],
+      "logits": [
+        39.10640335083008,
+        55.58076095581055,
+        9.929620742797852,
+        -61.8130989074707
+      ],
+      "probabilities": [
+        7.002891067031669e-08,
+        0.9999998807907104,
+        1.492665509927838e-20,
+        0.0
+      ],
+      "entropy": 1.272890585823916e-06
+    },
+    {
+      "student_id": 9,
+      "course_id": 3,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 414.37,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 1.0,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.81
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 9,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 416.05,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.283068,
+        -0.812851,
+        401.510947,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        100.29010772705078,
+        138.06483459472656,
+        23.25717544555664,
+        -154.58775329589844
+      ],
+      "probabilities": [
+        3.93228130532888e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.086529501387204e-15
+    },
+    {
+      "student_id": 9,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 264.47,
+        "recent_7d_minutes": 14.63,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 8.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.897657,
+        -0.449555,
+        160.587799,
+        4.541081,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        39.59238815307617,
+        55.45973205566406,
+        9.755146026611328,
+        -61.813987731933594
+      ],
+      "probabilities": [
+        1.2849909580836538e-07,
+        0.9999998807907104,
+        1.414980487270751e-20,
+        0.0
+      ],
+      "entropy": 2.1581486180366483e-06
+    },
+    {
+      "student_id": 10,
+      "course_id": 4,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 396.63,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.68
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.105573,
+        -0.812851,
+        321.184494,
+        1.500622,
+        0.344447,
+        0.624236
+      ],
+      "logits": [
+        78.74173736572266,
+        110.15167999267578,
+        19.124013900756836,
+        -122.72637939453125
+      ],
+      "probabilities": [
+        2.2847317841887677e-14,
+        1.0,
+        2.9321609846611067e-40,
+        0.0
+      ],
+      "entropy": 6.312947126857482e-13
+    },
+    {
+      "student_id": 10,
+      "course_id": 5,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 307.87,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.8571,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.294325,
+        -0.812851,
+        481.781189,
+        2.260737,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        120.84236907958984,
+        165.7373809814453,
+        27.79153060913086,
+        -185.73439025878906
+      ],
+      "probabilities": [
+        3.1793917920871645e-20,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 8.784983807679347e-19
+    },
+    {
+      "student_id": 10,
+      "course_id": 8,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 295.78,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.183824,
+        -0.812851,
+        321.184494,
+        3.020851,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        80.1409683227539,
+        110.64985656738281,
+        18.815446853637695,
+        -123.82671356201172
+      ],
+      "probabilities": [
+        5.625461915411724e-14,
+        1.0,
+        1.3086446098636602e-40,
+        0.0
+      ],
+      "entropy": 1.5543726245362266e-12
+    },
+    {
+      "student_id": 11,
+      "course_id": 5,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 330.1,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.82
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.497502,
+        -0.812851,
+        240.914252,
+        2.260737,
+        0.344447,
+        1.789609
+      ],
+      "logits": [
+        56.650115966796875,
+        81.82551574707031,
+        15.11560344696045,
+        -90.08112335205078
+      ],
+      "probabilities": [
+        1.1653671951050715e-11,
+        1.0,
+        1.0672151086934683e-29,
+        0.0
+      ],
+      "entropy": 2.933858433973313e-10
+    },
+    {
+      "student_id": 11,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 372.87,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.888412,
+        -0.812851,
+        240.914252,
+        3.020851,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        59.429195404052734,
+        83.02485656738281,
+        14.396255493164062,
+        -92.6769790649414
+      ],
+      "probabilities": [
+        5.656327489722557e-11,
+        1.0,
+        1.5666689661996599e-30,
+        0.0
+      ],
+      "entropy": 1.3346478366926817e-09
+    },
+    {
+      "student_id": 11,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 211.73,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.415624,
+        -0.812851,
+        80.317558,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.75800895690918,
+        28.130849838256836,
+        5.123859405517578,
+        -31.306570053100586
+      ],
+      "probabilities": [
+        0.0002310048439539969,
+        0.9997690320014954,
+        1.0188041382752644e-10,
+        1.5365836386811212e-26
+      ],
+      "entropy": 0.002165163867175579
+    },
+    {
+      "student_id": 11,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 214.0,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.436371,
+        -0.812851,
+        80.317558,
+        1.500622,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        19.639163970947266,
+        28.25575828552246,
+        5.174582481384277,
+        -31.443172454833984
+      ],
+      "probabilities": [
+        0.0001810430985642597,
+        0.9998189806938171,
+        9.460055655496902e-11,
+        1.183057935122258e-26
+      ],
+      "entropy": 0.00174101279117167
+    },
+    {
+      "student_id": 12,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 420.42,
+        "recent_7d_minutes": 9.88,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.74
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.323009,
+        -0.567508,
+        240.914252,
+        3.020851,
+        0.344447,
+        1.123681
+      ],
+      "logits": [
+        57.21512985229492,
+        82.12348175048828,
+        14.951438903808594,
+        -90.71986389160156
+      ],
+      "probabilities": [
+        1.5220895724366024e-11,
+        1.0,
+        6.72283462907591e-30,
+        0.0
+      ],
+      "entropy": 3.791274238995612e-10
+    },
+    {
+      "student_id": 12,
+      "course_id": 10,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 153.42,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.89
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        -0.117318,
+        -0.812851,
+        160.587799,
+        0.740507,
+        0.344447,
+        2.372295
+      ],
+      "logits": [
+        36.28196334838867,
+        54.17578887939453,
+        10.634012222290039,
+        -58.9003791809082
+      ],
+      "probabilities": [
+        1.6935979729737483e-08,
+        1.0,
+        1.2303985909360094e-19,
+        0.0
+      ],
+      "entropy": 3.030494610811729e-07
+    },
+    {
+      "student_id": 12,
+      "course_id": 5,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 371.73,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.83
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.877992,
+        -0.812851,
+        80.317558,
+        1.500622,
+        0.344447,
+        1.87285
+      ],
+      "logits": [
+        15.680312156677246,
+        26.686574935913086,
+        6.165548324584961,
+        -28.041704177856445
+      ],
+      "probabilities": [
+        1.659715417190455e-05,
+        0.9999834299087524,
+        1.224120471654544e-09,
+        1.7053094122393018e-24
+      ],
+      "entropy": 0.0001992679899558425
+    },
+    {
+      "student_id": 12,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 218.07,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.94
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.47357,
+        -0.812851,
+        80.317558,
+        2.260737,
+        0.344447,
+        2.7885
+      ],
+      "logits": [
+        14.773365020751953,
+        26.183883666992188,
+        6.462470054626465,
+        -26.970043182373047
+      ],
+      "probabilities": [
+        1.1078217539761681e-05,
+        0.9999889135360718,
+        2.723293590634057e-09,
+        8.232619460063423e-24
+      ],
+      "entropy": 0.0001375484571326524
+    },
+    {
+      "student_id": 13,
+      "course_id": 8,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 384.87,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.8571,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.998089,
+        -0.812851,
+        481.781189,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        120.71265411376953,
+        165.58775329589844,
+        27.75520896911621,
+        -185.5218048095703
+      ],
+      "probabilities": [
+        3.243336730846635e-20,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 8.96167062049644e-19
+    },
+    {
+      "student_id": 13,
+      "course_id": 10,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 391.32,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.67
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 13,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 184.35,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 1.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.165376,
+        -0.812851,
+        160.587799,
+        -0.779722,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        40.56602096557617,
+        55.89270782470703,
+        9.429733276367188,
+        -62.70664596557617
+      ],
+      "probabilities": [
+        2.2065022164952097e-07,
+        0.9999997615814209,
+        6.628060115687463e-21,
+        0.0
+      ],
+      "entropy": 3.620255483838264e-06
+    },
+    {
+      "student_id": 13,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 443.47,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.75
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.533682,
+        -0.812851,
+        160.587799,
+        1.500622,
+        0.344447,
+        1.206922
+      ],
+      "logits": [
+        36.81940841674805,
+        54.59968566894531,
+        10.435811042785645,
+        -59.802616119384766
+      ],
+      "probabilities": [
+        1.8972462711985827e-08,
+        1.0,
+        6.604995832205298e-20,
+        0.0
+      ],
+      "entropy": 3.3733564919202763e-07
+    },
+    {
+      "student_id": 14,
+      "course_id": 5,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 280.53,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 2.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 14,
+      "course_id": 3,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 299.42,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 1.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 14,
+      "course_id": 12,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 230.73,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 15,
+      "course_id": 8,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 318.4,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.8571,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.390567,
+        -0.812851,
+        481.781189,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        120.9666519165039,
+        165.63600158691406,
+        27.72102165222168,
+        -185.6393585205078
+      ],
+      "probabilities": [
+        3.984262438790842e-20,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.10089240250014e-18
+    },
+    {
+      "student_id": 15,
+      "course_id": 6,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 321.05,
+        "recent_7d_minutes": 26.97,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.65
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.414787,
+        -0.143124,
+        401.510947,
+        1.500622,
+        0.344447,
+        0.374513
+      ],
+      "logits": [
+        99.67802429199219,
+        137.9009246826172,
+        23.465778350830078,
+        -154.10682678222656
+      ],
+      "probabilities": [
+        2.5119169023687653e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 6.940682731612711e-16
+    },
+    {
+      "student_id": 15,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 373.93,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.8981,
+        -0.812851,
+        401.510947,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        100.42638397216797,
+        138.08050537109375,
+        23.24748992919922,
+        -154.6331024169922
+      ],
+      "probabilities": [
+        4.436319841121127e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.225800458519769e-15
+    },
+    {
+      "student_id": 16,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 273.05,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.8571,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.976077,
+        -0.812851,
+        481.781189,
+        2.260737,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        121.01067352294922,
+        165.78395080566406,
+        27.756521224975586,
+        -185.83763122558594
+      ],
+      "probabilities": [
+        3.590977800965371e-20,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 9.922238242726705e-19
+    },
+    {
+      "student_id": 16,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 232.95,
+        "recent_7d_minutes": 1.62,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 8.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.609571,
+        -0.772623,
+        160.587799,
+        4.541081,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        39.847225189208984,
+        55.53843688964844,
+        9.709038734436035,
+        -61.994834899902344
+      ],
+      "probabilities": [
+        1.5324746982514625e-07,
+        0.9999998807907104,
+        1.2489492632393761e-20,
+        0.0
+      ],
+      "entropy": 2.523847797419876e-06
+    },
+    {
+      "student_id": 16,
+      "course_id": 8,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 185.42,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 17,
+      "course_id": 9,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 244.0,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.88
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 17,
+      "course_id": 6,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 233.45,
+        "recent_7d_minutes": 23.85,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.614141,
+        -0.220601,
+        80.317558,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.46516227722168,
+        28.034818649291992,
+        5.172118186950684,
+        -31.081966400146484
+      ],
+      "probabilities": [
+        0.00018974184058606625,
+        0.9998102784156799,
+        1.176989339324308e-10,
+        2.1175071263360918e-26
+      ],
+      "entropy": 0.0018157645827159286
+    },
+    {
+      "student_id": 17,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 242.88,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.700329,
+        -0.812851,
+        401.510947,
+        0.740507,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        101.1944351196289,
+        138.3372039794922,
+        23.050369262695312,
+        -155.18077087402344
+      ],
+      "probabilities": [
+        7.397763415170405e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 2.04407769600597e-15
+    },
+    {
+      "student_id": 17,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 207.58,
+        "recent_7d_minutes": 2.27,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.377694,
+        -0.756482,
+        240.914252,
+        3.780966,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        60.385433197021484,
+        83.15235900878906,
+        14.151449203491211,
+        -93.08805084228516
+      ],
+      "probabilities": [
+        1.295536733447733e-10,
+        1.0,
+        1.079658647388448e-30,
+        0.0
+      ],
+      "entropy": 2.9495388353950602e-09
+    },
+    {
+      "student_id": 17,
+      "course_id": 4,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 163.77,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        -0.022721,
+        -0.812851,
+        240.914252,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        60.68238067626953,
+        83.25802612304688,
+        14.072216033935547,
+        -93.31275177001953
+      ],
+      "probabilities": [
+        1.568634527826518e-10,
+        1.0,
+        8.974000350448656e-31,
+        0.0
+      ],
+      "entropy": 3.5412937027246016e-09
+    },
+    {
+      "student_id": 18,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 321.88,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.73
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.422373,
+        -0.812851,
+        240.914252,
+        3.020851,
+        0.344447,
+        1.04044
+      ],
+      "logits": [
+        57.91259002685547,
+        82.3439712524414,
+        14.804076194763184,
+        -91.2099838256836
+      ],
+      "probabilities": [
+        2.4523697308986847e-11,
+        1.0,
+        4.653681700668102e-30,
+        0.0
+      ],
+      "entropy": 5.991477869393691e-10
+    },
+    {
+      "student_id": 18,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 301.1,
+        "recent_7d_minutes": 8.1,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.232448,
+        -0.61171,
+        401.510947,
+        3.780966,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        100.58001708984375,
+        138.07386779785156,
+        23.2485408782959,
+        -154.63555908203125
+      ],
+      "probabilities": [
+        5.2074791503806334e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.4388796432145872e-15
+    },
+    {
+      "student_id": 18,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 419.83,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.79
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.317617,
+        -0.812851,
+        160.587799,
+        2.260737,
+        0.344447,
+        1.539886
+      ],
+      "logits": [
+        36.29301071166992,
+        54.34703063964844,
+        10.594002723693848,
+        -59.26692581176758
+      ],
+      "probabilities": [
+        1.4429084593814423e-08,
+        1.0,
+        9.960955465273015e-20,
+        0.0
+      ],
+      "entropy": 2.605029862934316e-07
+    },
+    {
+      "student_id": 18,
+      "course_id": 5,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 341.45,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 19,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 327.8,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.8571,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.476481,
+        -0.812851,
+        481.781189,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        121.05582427978516,
+        165.70477294921875,
+        27.665151596069336,
+        -185.7705841064453
+      ],
+      "probabilities": [
+        4.06638014786719e-20,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.1235823802927758e-18
+    },
+    {
+      "student_id": 19,
+      "course_id": 4,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 249.72,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.76
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.762845,
+        -0.812851,
+        401.510947,
+        1.500622,
+        0.344447,
+        1.290163
+      ],
+      "logits": [
+        98.65853118896484,
+        137.40216064453125,
+        23.774747848510742,
+        -153.05235290527344
+      ],
+      "probabilities": [
+        1.4922978488250735e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 4.123371475008307e-16
+    },
+    {
+      "student_id": 19,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 488.95,
+        "recent_7d_minutes": 12.48,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 8.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.94936,
+        -0.502944,
+        321.184494,
+        4.541081,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        78.97435760498047,
+        110.2750244140625,
+        19.088855743408203,
+        -123.0110092163086
+      ],
+      "probabilities": [
+        2.5485498517867182e-14,
+        1.0,
+        2.502354719683399e-40,
+        0.0
+      ],
+      "entropy": 7.04190341021399e-13
+    },
+    {
+      "student_id": 20,
+      "course_id": 11,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 406.25,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 20,
+      "course_id": 10,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 144.02,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        -0.203232,
+        -0.812851,
+        321.184494,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        81.11699676513672,
+        110.80632019042969,
+        18.549074172973633,
+        -124.29244995117188
+      ],
+      "probabilities": [
+        1.27670524976628e-13,
+        1.0,
+        8.574124913664258e-41,
+        0.0
+      ],
+      "entropy": 3.5276670907330443e-12
+    },
+    {
+      "student_id": 20,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 251.95,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.83
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.783227,
+        -0.812851,
+        321.184494,
+        3.020851,
+        0.344447,
+        1.87285
+      ],
+      "logits": [
+        77.15637969970703,
+        109.35037231445312,
+        19.60371971130371,
+        -121.02289581298828
+      ],
+      "probabilities": [
+        1.0431017621924735e-14,
+        1.0,
+        1.0556625929052436e-39,
+        0.0
+      ],
+      "entropy": 2.882196705692591e-13
+    },
+    {
+      "student_id": 21,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 420.63,
+        "recent_7d_minutes": 9.22,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.324929,
+        -0.583897,
+        160.587799,
+        2.260737,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        38.83961868286133,
+        55.434600830078125,
+        9.921972274780273,
+        -61.61016082763672
+      ],
+      "probabilities": [
+        6.207129388258181e-08,
+        0.9999998807907104,
+        1.7144205152498006e-20,
+        0.0
+      ],
+      "entropy": 1.149281274592795e-06
+    },
+    {
+      "student_id": 21,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 302.72,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.74
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.247255,
+        -0.812851,
+        80.317558,
+        2.260737,
+        0.344447,
+        1.123681
+      ],
+      "logits": [
+        17.236621856689453,
+        27.286367416381836,
+        5.7928876876831055,
+        -29.35081672668457
+      ],
+      "probabilities": [
+        4.3194875615881756e-05,
+        0.9999568462371826,
+        4.628936123296512e-10,
+        2.527927943569823e-25
+      ],
+      "entropy": 0.0004772621614392847
+    },
+    {
+      "student_id": 21,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 333.03,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.84
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.524282,
+        -0.812851,
+        321.184494,
+        3.020851,
+        0.344447,
+        1.956091
+      ],
+      "logits": [
+        76.62113189697266,
+        109.18097686767578,
+        19.72258758544922,
+        -120.65092468261719
+      ],
+      "probabilities": [
+        7.235007304904912e-15,
+        1.0,
+        1.4083652124804071e-39,
+        0.0
+      ],
+      "entropy": 1.9991064467879405e-13
+    },
+    {
+      "student_id": 21,
+      "course_id": 6,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 206.77,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.370291,
+        -0.812851,
+        240.914252,
+        0.740507,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        60.67644500732422,
+        83.322509765625,
+        14.017471313476562,
+        -93.42388153076172
+      ],
+      "probabilities": [
+        1.4619719324038272e-10,
+        1.0,
+        7.965338740663432e-31,
+        0.0
+      ],
+      "entropy": 3.310791196753371e-09
+    },
+    {
+      "student_id": 21,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 324.12,
+        "recent_7d_minutes": 21.35,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.87
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.442846,
+        -0.282681,
+        160.587799,
+        1.500622,
+        0.344447,
+        2.205814
+      ],
+      "logits": [
+        35.508060455322266,
+        53.96857833862305,
+        10.787335395812988,
+        -58.434383392333984
+      ],
+      "probabilities": [
+        9.609459006298948e-09,
+        1.0,
+        1.764509758696353e-19,
+        0.0
+      ],
+      "entropy": 1.773955915496117e-07
+    },
+    {
+      "student_id": 22,
+      "course_id": 7,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 299.78,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 22,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 310.43,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.317722,
+        -0.812851,
+        240.914252,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        60.108089447021484,
+        83.14315032958984,
+        14.15438175201416,
+        -93.0369644165039
+      ],
+      "probabilities": [
+        9.908323467255897e-11,
+        1.0,
+        1.0928437443436554e-30,
+        0.0
+      ],
+      "entropy": 2.2823882783740146e-09
+    },
+    {
+      "student_id": 22,
+      "course_id": 4,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 414.03,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.264606,
+        -0.812851,
+        321.184494,
+        0.740507,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        79.77130889892578,
+        110.6136703491211,
+        18.83638572692871,
+        -123.7147216796875
+      ],
+      "probabilities": [
+        4.030255946682604e-14,
+        1.0,
+        1.3855899085397359e-40,
+        0.0
+      ],
+      "entropy": 1.1136008564935351e-12
+    },
+    {
+      "student_id": 23,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 283.7,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 2.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.97
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.073416,
+        -0.812851,
+        240.914252,
+        -0.019607,
+        0.344447,
+        3.038223
+      ],
+      "logits": [
+        54.926231384277344,
+        81.09606170654297,
+        15.530829429626465,
+        -88.48395538330078
+      ],
+      "probabilities": [
+        4.3110901133680546e-12,
+        1.0,
+        3.352600768364415e-29,
+        0.0
+      ],
+      "entropy": 1.128204960010315e-10
+    },
+    {
+      "student_id": 23,
+      "course_id": 3,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 336.7,
+        "recent_7d_minutes": 15.02,
+        "completed_chapter_ratio": 1.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 23,
+      "course_id": 6,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 308.42,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.299351,
+        -0.812851,
+        240.914252,
+        0.740507,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        59.942623138427734,
+        83.23310852050781,
+        14.2334566116333,
+        -93.1067123413086
+      ],
+      "probabilities": [
+        7.674864910267587e-11,
+        1.0,
+        1.0810186473325754e-30,
+        0.0
+      ],
+      "entropy": 1.7875132485301037e-09
+    },
+    {
+      "student_id": 24,
+      "course_id": 3,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 377.23,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 1.0,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 24,
+      "course_id": 5,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 401.78,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.152643,
+        -0.812851,
+        321.184494,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        79.9383773803711,
+        110.50211334228516,
+        18.77562713623047,
+        -123.60769653320312
+      ],
+      "probabilities": [
+        5.32522702149929e-14,
+        1.0,
+        1.4577848054217504e-40,
+        0.0
+      ],
+      "entropy": 1.4714145700478465e-12
+    },
+    {
+      "student_id": 24,
+      "course_id": 10,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 200.15,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.69
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.309785,
+        -0.812851,
+        401.510947,
+        1.500622,
+        0.344447,
+        0.707477
+      ],
+      "logits": [
+        99.90149688720703,
+        137.89480590820312,
+        23.463626861572266,
+        -154.12025451660156
+      ],
+      "probabilities": [
+        3.16020713431189e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 8.731975302971897e-16
+    },
+    {
+      "student_id": 25,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 335.58,
+        "recent_7d_minutes": 1.98,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.547588,
+        -0.763683,
+        321.184494,
+        3.020851,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        79.93299102783203,
+        110.591064453125,
+        18.857667922973633,
+        -123.69539642333984
+      ],
+      "probabilities": [
+        4.8458267021440904e-14,
+        1.0,
+        1.4477374954325415e-40,
+        0.0
+      ],
+      "entropy": 1.3389514106829092e-12
+    },
+    {
+      "student_id": 25,
+      "course_id": 3,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 275.58,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 1.0,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.87
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 25,
+      "course_id": 5,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 174.45,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 26,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 386.52,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.01317,
+        -0.812851,
+        240.914252,
+        2.260737,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        59.43051528930664,
+        83.04727172851562,
+        14.377324104309082,
+        -92.7160415649414
+      ],
+      "probabilities": [
+        5.5382556179983666e-11,
+        1.0,
+        1.5032178500123302e-30,
+        0.0
+      ],
+      "entropy": 1.3079562988238536e-09
+    },
+    {
+      "student_id": 26,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 360.2,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.77261,
+        -0.812851,
+        321.184494,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        80.20667266845703,
+        110.59842681884766,
+        18.701148986816406,
+        -123.810546875
+      ],
+      "probabilities": [
+        6.324538874384611e-14,
+        1.0,
+        1.228910727243578e-40,
+        0.0
+      ],
+      "entropy": 1.7475347341075476e-12
+    },
+    {
+      "student_id": 26,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9999,
+      "features": {
+        "total_effective_minutes": 220.22,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 2.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.71
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.493221,
+        -0.812851,
+        80.317558,
+        -0.019607,
+        0.344447,
+        0.873958
+      ],
+      "logits": [
+        18.267318725585938,
+        27.701473236083984,
+        5.4999589920043945,
+        -30.228757858276367
+      ],
+      "probabilities": [
+        7.993997860467061e-05,
+        0.9999200105667114,
+        2.2801831256469285e-10,
+        6.937235404942591e-26
+      ],
+      "entropy": 0.0008341638022102416
+    },
+    {
+      "student_id": 26,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 235.98,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.637264,
+        -0.812851,
+        401.510947,
+        2.260737,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        100.85072326660156,
+        138.31170654296875,
+        23.22252082824707,
+        -155.02639770507812
+      ],
+      "probabilities": [
+        5.381479239209123e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.4869576568172149e-15
+    },
+    {
+      "student_id": 27,
+      "course_id": 7,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 400.77,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 27,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 211.98,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.417909,
+        -0.812851,
+        80.317558,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.891407012939453,
+        28.21185874938965,
+        5.058788299560547,
+        -31.464921951293945
+      ],
+      "probabilities": [
+        0.00024342656251974404,
+        0.9997565150260925,
+        8.803259510248296e-11,
+        1.2094771487645821e-26
+      ],
+      "entropy": 0.002268935553729534
+    },
+    {
+      "student_id": 27,
+      "course_id": 2,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 375.75,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.98
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.914734,
+        -0.812851,
+        240.914252,
+        3.020851,
+        0.344447,
+        3.121464
+      ],
+      "logits": [
+        54.06875228881836,
+        80.74930572509766,
+        15.791375160217285,
+        -87.76128387451172
+      ],
+      "probabilities": [
+        2.5869193939764834e-12,
+        1.0,
+        6.153592932091343e-29,
+        0.0
+      ],
+      "entropy": 6.902044213941139e-11
+    },
+    {
+      "student_id": 28,
+      "course_id": 3,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 345.85,
+        "recent_7d_minutes": 15.72,
+        "completed_chapter_ratio": 1.0,
+        "active_days_14d": 8.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 28,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 256.52,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.824996,
+        -0.812851,
+        401.510947,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        100.9939193725586,
+        138.23760986328125,
+        23.129405975341797,
+        -154.98126220703125
+      ],
+      "probabilities": [
+        6.687607021725459e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.8478540434450387e-15
+    },
+    {
+      "student_id": 28,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 201.42,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.321393,
+        -0.812851,
+        80.317558,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.87514877319336,
+        28.18531608581543,
+        5.080829620361328,
+        -31.416690826416016
+      ],
+      "probabilities": [
+        0.00024594238493591547,
+        0.999754011631012,
+        9.241493681422241e-11,
+        1.3033807935838394e-26
+      ],
+      "entropy": 0.0022898430470377207
+    },
+    {
+      "student_id": 28,
+      "course_id": 8,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 194.67,
+        "recent_7d_minutes": 23.3,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.259699,
+        -0.234258,
+        401.510947,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        101.04204559326172,
+        138.21426391601562,
+        23.125686645507812,
+        -154.92860412597656
+      ],
+      "probabilities": [
+        7.183080267710842e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.9847584964020936e-15
+    },
+    {
+      "student_id": 28,
+      "course_id": 10,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9998,
+      "features": {
+        "total_effective_minutes": 335.98,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.551244,
+        -0.812851,
+        80.317558,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.2247371673584,
+        28.005277633666992,
+        5.216150283813477,
+        -31.0176944732666
+      ],
+      "probabilities": [
+        0.0001536713825771585,
+        0.999846339225769,
+        1.2668961713035998e-10,
+        2.325852532901552e-26
+      ],
+      "entropy": 0.0015029931673780084
+    },
+    {
+      "student_id": 29,
+      "course_id": 2,
+      "reason": "official_grade_published",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 363.97,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 29,
+      "course_id": 4,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 413.95,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 29,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 305.05,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.26855,
+        -0.812851,
+        160.587799,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        39.71339416503906,
+        55.56853485107422,
+        9.681764602661133,
+        -62.03056335449219
+      ],
+      "probabilities": [
+        1.3007679910970182e-07,
+        0.9999998807907104,
+        1.1793101068471444e-20,
+        0.0
+      ],
+      "entropy": 2.181595164074679e-06
+    },
+    {
+      "student_id": 29,
+      "course_id": 12,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 218.63,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.83
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 29,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 376.08,
+        "recent_7d_minutes": 22.7,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.73
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.91775,
+        -0.249158,
+        321.184494,
+        3.020851,
+        2.414402,
+        1.04044
+      ],
+      "logits": [
+        77.56847381591797,
+        109.77618408203125,
+        19.49420928955078,
+        -121.80217742919922
+      ],
+      "probabilities": [
+        1.028890497513325e-14,
+        1.0,
+        6.180679110628184e-40,
+        0.0
+      ],
+      "entropy": 2.8429296135105975e-13
+    },
+    {
+      "student_id": 30,
+      "course_id": 7,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 178.25,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.109624,
+        -0.812851,
+        160.587799,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        40.39359664916992,
+        55.77885437011719,
+        9.521586418151855,
+        -62.4860954284668
+      ],
+      "probabilities": [
+        2.080977452578736e-07,
+        0.9999997615814209,
+        8.141869299112694e-21,
+        0.0
+      ],
+      "entropy": 3.440055934333941e-06
+    },
+    {
+      "student_id": 30,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 268.58,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 1.0,
+        "graded_assignment_mean_score": 0.68
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.935222,
+        -0.812851,
+        240.914252,
+        2.260737,
+        2.414402,
+        0.624236
+      ],
+      "logits": [
+        58.71174621582031,
+        82.80707550048828,
+        14.644950866699219,
+        -92.08960723876953
+      ],
+      "probabilities": [
+        3.431874923132128e-11,
+        1.0,
+        2.4978444334069282e-30,
+        0.0
+      ],
+      "entropy": 8.269215867606761e-10
+    },
+    {
+      "student_id": 30,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 291.25,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.142421,
+        -0.812851,
+        401.510947,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        100.8933334350586,
+        138.2318115234375,
+        23.131675720214844,
+        -154.9578094482422
+      ],
+      "probabilities": [
+        6.082820203429968e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.6807453485009611e-15
+    },
+    {
+      "student_id": 30,
+      "course_id": 4,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9999,
+      "features": {
+        "total_effective_minutes": 392.68,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 2.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.069471,
+        -0.812851,
+        80.317558,
+        -0.019607,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.152576446533203,
+        28.051429748535156,
+        5.17518424987793,
+        -31.088205337524414
+      ],
+      "probabilities": [
+        0.00013652676716446877,
+        0.9998635053634644,
+        1.161217372258605e-10,
+        2.069780887495825e-26
+      ],
+      "entropy": 0.0013514383463189006
+    },
+    {
+      "student_id": 31,
+      "course_id": 10,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 361.02,
+        "recent_7d_minutes": 10.18,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.780105,
+        -0.560058,
+        240.914252,
+        3.780966,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        59.58145523071289,
+        82.92485046386719,
+        14.314521789550781,
+        -92.57994842529297
+      ],
+      "probabilities": [
+        7.279344488297923e-11,
+        1.0,
+        1.5955590438400452e-30,
+        0.0
+      ],
+      "entropy": 1.6992461882026078e-09
+    },
+    {
+      "student_id": 31,
+      "course_id": 12,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 307.52,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.291126,
+        -0.812851,
+        321.184494,
+        1.500622,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        80.21881866455078,
+        110.71549987792969,
+        18.761932373046875,
+        -123.95098114013672
+      ],
+      "probabilities": [
+        5.694553037666542e-14,
+        1.0,
+        1.1616484009559869e-40,
+        0.0
+      ],
+      "entropy": 1.5734631479691341e-12
+    },
+    {
+      "student_id": 31,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 206.12,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.36435,
+        -0.812851,
+        321.184494,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        80.95142364501953,
+        110.8045654296875,
+        18.54619598388672,
+        -124.26740264892578
+      ],
+      "probabilities": [
+        1.0837903111852315e-13,
+        1.0,
+        8.564455954260417e-41,
+        0.0
+      ],
+      "entropy": 2.994623429439236e-12
+    },
+    {
+      "student_id": 31,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 416.53,
+        "recent_7d_minutes": 13.3,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.84
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.287455,
+        -0.482582,
+        401.510947,
+        2.260737,
+        0.344447,
+        1.956091
+      ],
+      "logits": [
+        96.53345489501953,
+        136.61373901367188,
+        24.28849220275879,
+        -151.3363494873047
+      ],
+      "probabilities": [
+        3.920611110374737e-18,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.0833049131314559e-16
+    },
+    {
+      "student_id": 32,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 340.27,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.74
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.590454,
+        -0.812851,
+        401.510947,
+        0.740507,
+        0.344447,
+        1.123681
+      ],
+      "logits": [
+        98.57482147216797,
+        137.4434814453125,
+        23.758499145507812,
+        -153.1265106201172
+      ],
+      "probabilities": [
+        1.3169080965674949e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 3.6387516327530077e-16
+    },
+    {
+      "student_id": 32,
+      "course_id": 5,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 262.02,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.8571,
+        "active_days_14d": 2.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.875265,
+        -0.812851,
+        481.781189,
+        -0.019607,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        121.50838470458984,
+        165.87413024902344,
+        27.533672332763672,
+        -186.12474060058594
+      ],
+      "probabilities": [
+        5.3976103752627945e-20,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.4914149162392344e-18
+    },
+    {
+      "student_id": 32,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 282.82,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.88
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.065373,
+        -0.812851,
+        80.317558,
+        3.020851,
+        0.344447,
+        2.289054
+      ],
+      "logits": [
+        15.258769989013672,
+        26.419673919677734,
+        6.328084945678711,
+        -27.48845100402832
+      ],
+      "probabilities": [
+        1.421918932464905e-05,
+        0.9999858140945435,
+        1.8807351231941993e-09,
+        3.8725035898032e-24
+      ],
+      "entropy": 0.00017292280972469598
+    },
+    {
+      "student_id": 33,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 394.6,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.087019,
+        -0.812851,
+        321.184494,
+        2.260737,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        79.97308349609375,
+        110.51171875,
+        18.768407821655273,
+        -123.62899780273438
+      ],
+      "probabilities": [
+        5.460585596975959e-14,
+        1.0,
+        1.4334582640810716e-40,
+        0.0
+      ],
+      "entropy": 1.5088155334505582e-12
+    },
+    {
+      "student_id": 33,
+      "course_id": 5,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 415.87,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.4286,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        2.281423,
+        -0.812851,
+        240.914252,
+        3.020851,
+        0.344447,
+        0.016577
+      ],
+      "logits": [
+        59.22134017944336,
+        82.96733093261719,
+        14.439502716064453,
+        -92.5494613647461
+      ],
+      "probabilities": [
+        4.86684199885179e-11,
+        1.0,
+        1.732769139157291e-30,
+        0.0
+      ],
+      "entropy": 1.1556798851231065e-09
+    },
+    {
+      "student_id": 33,
+      "course_id": 11,
+      "reason": null,
+      "level": 1,
+      "confidence": 0.9997,
+      "features": {
+        "total_effective_minutes": 150.68,
+        "recent_7d_minutes": 18.02,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 6.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        -0.142361,
+        -0.365373,
+        80.317558,
+        3.020851,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        19.897605895996094,
+        28.15962791442871,
+        5.0895490646362305,
+        -31.35917091369629
+      ],
+      "probabilities": [
+        0.0002580698928795755,
+        0.9997419714927673,
+        9.564880831813838e-11,
+        1.416452448767605e-26
+      ],
+      "entropy": 0.002390243113040924
+    },
+    {
+      "student_id": 34,
+      "course_id": 9,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 383.48,
+        "recent_7d_minutes": 18.93,
+        "completed_chapter_ratio": 0.5714,
+        "active_days_14d": 8.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.985385,
+        -0.342776,
+        321.184494,
+        4.541081,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        79.67581939697266,
+        110.35142517089844,
+        18.876174926757812,
+        -123.2961654663086
+      ],
+      "probabilities": [
+        4.7616085878908476e-14,
+        1.0,
+        1.8741526181265833e-40,
+        0.0
+      ],
+      "entropy": 1.3156810710346356e-12
+    },
+    {
+      "student_id": 34,
+      "course_id": 8,
+      "reason": "insufficient_data",
+      "level": null,
+      "confidence": null,
+      "features": {
+        "total_effective_minutes": 246.05,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.0,
+        "active_days_14d": 3.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.93
+      },
+      "model_version": "phase03b-v1"
+    },
+    {
+      "student_id": 34,
+      "course_id": 10,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 357.37,
+        "recent_7d_minutes": 24.95,
+        "completed_chapter_ratio": 0.2857,
+        "active_days_14d": 7.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.746745,
+        -0.193285,
+        160.587799,
+        3.780966,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        39.12936019897461,
+        55.34712219238281,
+        9.827339172363281,
+        -61.54874038696289
+      ],
+      "probabilities": [
+        9.05139216911266e-08,
+        0.9999998807907104,
+        1.7021952058489216e-20,
+        0.0
+      ],
+      "entropy": 1.587142492098792e-06
+    },
+    {
+      "student_id": 34,
+      "course_id": 4,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 259.83,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.1429,
+        "active_days_14d": 5.0,
+        "assignment_submission_rate": 0.5,
+        "graded_assignment_mean_score": 0.96
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        0.855249,
+        -0.812851,
+        80.317558,
+        2.260737,
+        0.344447,
+        2.954982
+      ],
+      "logits": [
+        14.290491104125977,
+        26.003877639770508,
+        6.5709028244018555,
+        -26.583690643310547
+      ],
+      "probabilities": [
+        8.183465979527682e-06,
+        0.999991774559021,
+        3.6338105857680603e-09,
+        1.4504570894132524e-23
+      ],
+      "entropy": 0.00010415219730930403
+    },
+    {
+      "student_id": 34,
+      "course_id": 1,
+      "reason": null,
+      "level": 1,
+      "confidence": 1.0,
+      "features": {
+        "total_effective_minutes": 352.02,
+        "recent_7d_minutes": 0.0,
+        "completed_chapter_ratio": 0.7143,
+        "active_days_14d": 4.0,
+        "assignment_submission_rate": 0.0,
+        "graded_assignment_mean_score": null
+      },
+      "model_version": "phase03b-v1",
+      "scaled": [
+        1.697847,
+        -0.812851,
+        401.510947,
+        1.500622,
+        -1.725509,
+        0.016577
+      ],
+      "logits": [
+        100.599609375,
+        138.1505126953125,
+        23.192792892456055,
+        -154.7776336669922
+      ],
+      "probabilities": [
+        4.9186951784151005e-17,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 1.359085751451443e-15
+    }
+  ]
+}

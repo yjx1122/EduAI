@@ -1,0 +1,102 @@
+```mermaid
+flowchart TD
+    Nexit(["Exit"])
+    N1(["Entry: submit_assignment"])
+    N2["N2: '学生提交作业（核心白盒测试函数）。'"]
+    N3{"N3: if now or datetime.now() 短路判断"}
+    N4["N4: now：左操作数为真：短路，不计算后续操作数"]
+    N5["N5: 求值 datetime.now()（最后一个操作数）"]
+    N6["N6: now = now or datetime.now()"]
+    N7["N7: assignment = _published_assignment(db..."]
+    N8["N8: _enrollment(db, student.id, assignmen..."]
+    N9{"N9: if assignment.status == 'closed'"}
+    N10["N10: raise AppError('作业已关闭，不能提交', 409)"]
+    N11["N11: text = validate_content(content)"]
+    N12["N12: late = _is_late(now, assignment.deadl..."]
+    N13{"N13: if late"}
+    N14["N14: 取值 'late'"]
+    N15["N15: 取值 'submitted'"]
+    N16["N16: new_status = 'late' if late else 'sub..."]
+    N17["N17: existing = db.query(Submission).filte..."]
+    N18{"N18: if existing is not None"}
+    N19{"N19: if existing.status == 'graded'"}
+    N20["N20: raise AppError('作业已批改，不能再修改提交', 409)"]
+    N21["N21: existing.content = text"]
+    N22["N22: existing.submitted_at = now"]
+    N23["N23: existing.status = new_status"]
+    N24["N24: db.commit()"]
+    N25["N25: db.refresh(existing)"]
+    N26["N26: return _serialize(existing, assignment)"]
+    N27["N27: submission = Submission(assignment_id..."]
+    N28["N28: db.add(submission)"]
+    N29["N29: try 块入口"]
+    N30{"N30: db.commit()"}
+    N31["N31: except IntegrityError"]
+    N32["N32: db.rollback()"]
+    N33["N33: current = db.query(Submission).filter..."]
+    N34{"N34: if current is None"}
+    N35["N35: raise AppError('提交失败，请重试', 409)"]
+    N36{"N36: if current.status == 'graded'"}
+    N37["N37: raise AppError('作业已批改，不能再修改提交', 409)"]
+    N38["N38: current.content = text"]
+    N39["N39: current.submitted_at = now"]
+    N40["N40: current.status = new_status"]
+    N41["N41: db.commit()"]
+    N42["N42: db.refresh(current)"]
+    N43["N43: return _serialize(current, assignment)"]
+    N44["N44: db.refresh(submission)"]
+    N45["N45: return _serialize(submission, assignm..."]
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N3 --> N5
+    N4 --> N6
+    N5 --> N6
+    N6 --> N7
+    N7 --> N8
+    N8 --> N9
+    N9 --> N10
+    N10 --> Nexit
+    N9 --> N11
+    N11 --> N12
+    N12 --> N13
+    N13 --> N14
+    N13 --> N15
+    N14 --> N16
+    N15 --> N16
+    N16 --> N17
+    N17 --> N18
+    N18 --> N19
+    N19 --> N20
+    N20 --> Nexit
+    N19 --> N21
+    N21 --> N22
+    N22 --> N23
+    N23 --> N24
+    N24 --> N25
+    N25 --> N26
+    N26 --> Nexit
+    N18 --> N27
+    N27 --> N28
+    N28 --> N29
+    N29 --> N30
+    N30 --> N31
+    N31 --> N32
+    N32 --> N33
+    N33 --> N34
+    N34 --> N35
+    N35 --> Nexit
+    N34 --> N36
+    N36 --> N37
+    N37 --> Nexit
+    N36 --> N38
+    N38 --> N39
+    N39 --> N40
+    N40 --> N41
+    N41 --> N42
+    N42 --> N43
+    N43 --> Nexit
+    N30 --> N44
+    N44 --> N45
+    N45 --> Nexit
+```

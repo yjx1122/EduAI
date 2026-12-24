@@ -1,0 +1,30 @@
+{
+  "data_source": "synthetic",
+  "data_tag": "SYNTHETIC_EDUCATIONAL_DATA",
+  "dataset": "synthetic_edu (business students/courses included in ID space)",
+  "test": {
+    "loss": 0.9762,
+    "Recall@5": 0.274,
+    "NDCG@5": 0.1807,
+    "Recall@10": 0.431,
+    "NDCG@10": 0.2316,
+    "n_users": 2000
+  },
+  "best_epoch": 18,
+  "val_ndcg_at_10": 0.238,
+  "parameters": 119377,
+  "weight_bytes": 481522,
+  "training_seconds": 97.16,
+  "device": "cuda:0",
+  "epochs_ran": 23,
+  "baselines": {
+    "Popularity": {
+      "Recall@5": 0.1965,
+      "NDCG@5": 0.1172,
+      "Recall@10": 0.3655,
+      "NDCG@10": 0.1707,
+      "n_users": 2000,
+      "avg_candidates": 51.98
+    }
+  }
+}

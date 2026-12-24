@@ -1,0 +1,19 @@
+{
+  "temperature": 1.0,
+  "fitted_on": "calibration half of validation students",
+  "n_calibration": 2006,
+  "n_selection": 2072,
+  "before": {
+    "ece": 0.0272,
+    "nll": 0.8375,
+    "brier": 0.5058,
+    "mean_confidence": 0.6037
+  },
+  "after": {
+    "ece": 0.0272,
+    "nll": 0.8375,
+    "brier": 0.5058,
+    "mean_confidence": 0.6037
+  },
+  "adopted": false
+}

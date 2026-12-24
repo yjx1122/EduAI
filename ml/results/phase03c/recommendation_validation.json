@@ -1,0 +1,176 @@
+{
+  "business_data": {
+    "n_students": 30,
+    "n_courses": 13,
+    "n_enrollments": 115,
+    "n_logs": 2777,
+    "students_in_neumf_mapping": 30,
+    "courses_in_neumf_mapping": 13,
+    "n_users_in_mapping": 2000,
+    "n_items_in_mapping": 60,
+    "synthetic_users_in_mapping": 1970,
+    "id_conflict": false,
+    "business_users_with_train_positives": 30,
+    "business_enrollment_pairs": 115,
+    "overlap_with_simulated_positive_pairs": 18,
+    "overlap_ratio": 0.1565,
+    "answers": {
+      "1_how_business_students_enter": "ml/data/generate_demo_data.py::read_business_ids 读取业务库学生/课程 ID，直接加入模拟 ID 空间（ID 不重映射）",
+      "2_real_business_interactions_in_training": "否：训练正样本来自模拟生成的 interactions（enroll_day），业务库真实选课/学习行为不参与 NeuMF 训练",
+      "3_only_reuses_ids": "是：业务学生 ID 被复用为 embedding 行",
+      "4_training_behavior_synthetic": "是：完全由 V1 模拟数据生成",
+      "5_id_conflicts": "否：模拟学生从 900000 开始编号，业务学生为小整数 ID",
+      "6_14dim_source": "在线由 learning_logs 的课程类别分布、学习分钟占比、完成与活跃度计算（history_features）",
+      "7_real_behavior_affects_score": "是：在线 14 维特征由真实日志计算，改变日志会改变评分",
+      "8_new_user_course": "新用户/冷启动降级为热门课程；未知课程被候选过滤"
+    }
+  },
+  "personalization": {
+    "5": {
+      "n_logs": 169,
+      "scores_changed": false,
+      "ranking_changed": false,
+      "max_score_diff_minutes_x3": 0.0,
+      "max_score_diff_category_changed": 0.096947,
+      "top5_before": [
+        10,
+        4,
+        8,
+        5,
+        6
+      ],
+      "top5_after": [
+        10,
+        4,
+        8,
+        5,
+        6
+      ],
+      "enrolled_filtered": true
+    },
+    "6": {
+      "n_logs": 90,
+      "scores_changed": false,
+      "ranking_changed": false,
+      "max_score_diff_minutes_x3": 0.0,
+      "max_score_diff_category_changed": 0.042635,
+      "top5_before": [
+        6,
+        8,
+        5,
+        13,
+        3
+      ],
+      "top5_after": [
+        6,
+        8,
+        5,
+        13,
+        3
+      ],
+      "enrolled_filtered": true
+    },
+    "7": {
+      "n_logs": 79,
+      "scores_changed": false,
+      "ranking_changed": false,
+      "max_score_diff_minutes_x3": 0.0,
+      "max_score_diff_category_changed": 0.013525,
+      "top5_before": [
+        9,
+        5,
+        10,
+        3,
+        11
+      ],
+      "top5_after": [
+        9,
+        5,
+        10,
+        3,
+        11
+      ],
+      "enrolled_filtered": true
+    },
+    "8": {
+      "n_logs": 64,
+      "scores_changed": false,
+      "ranking_changed": false,
+      "max_score_diff_minutes_x3": 0.0,
+      "max_score_diff_category_changed": 0.403002,
+      "top5_before": [
+        2,
+        10,
+        3,
+        5,
+        12
+      ],
+      "top5_after": [
+        2,
+        10,
+        3,
+        5,
+        12
+      ],
+      "enrolled_filtered": true
+    },
+    "9": {
+      "n_logs": 137,
+      "scores_changed": false,
+      "ranking_changed": false,
+      "max_score_diff_minutes_x3": 0.0,
+      "max_score_diff_category_changed": 0.068944,
+      "top5_before": [
+        13,
+        11,
+        10,
+        5,
+        4
+      ],
+      "top5_after": [
+        13,
+        11,
+        10,
+        5,
+        4
+      ],
+      "enrolled_filtered": true
+    }
+  },
+  "cold_start": {
+    "unknown_user_in_mapping": false,
+    "new_user_strategy": "popularity（degrade_reason=cold_start / unknown_user）",
+    "new_course_strategy": "不在 course_id_to_index 的课程被候选集过滤（见 score_candidates 的 mapped 过滤）"
+  },
+  "leakage": {
+    "history_features_use_past_only": true,
+    "history_feature_function": "ml/data/feature_engineering.py::history_features (filter day < cutoff)",
+    "popularity_uses_train_only": true,
+    "negative_sampling_excludes_known_positives": true,
+    "enrolled_courses_excluded_online": true,
+    "checked_rows": 70245,
+    "evidence_tests": [
+      "ml/tests/test_data.py::test_history_features_only_use_past_events",
+      "ml/tests/test_data.py::test_ncf_splits_have_no_target_leakage"
+    ]
+  },
+  "weights_modified": false,
+  "metrics": {
+    "neumf": {
+      "loss": 0.9762,
+      "Recall@5": 0.274,
+      "NDCG@5": 0.1807,
+      "Recall@10": 0.431,
+      "NDCG@10": 0.2316,
+      "n_users": 2000
+    },
+    "popularity": {
+      "Recall@5": 0.1965,
+      "NDCG@5": 0.1172,
+      "Recall@10": 0.3655,
+      "NDCG@10": 0.1707,
+      "n_users": 2000,
+      "avg_candidates": 51.98
+    }
+  }
+}

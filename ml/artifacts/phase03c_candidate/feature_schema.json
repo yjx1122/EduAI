@@ -1,0 +1,44 @@
+{
+  "feature_names": [
+    "total_effective_minutes",
+    "recent_7d_minutes",
+    "completed_chapter_ratio",
+    "active_days_14d",
+    "assignment_submission_rate",
+    "graded_assignment_mean_score"
+  ],
+  "features": {
+    "total_effective_minutes": {
+      "unit": "minute",
+      "range": "[0, inf)",
+      "missing": "0（无学习记录）"
+    },
+    "recent_7d_minutes": {
+      "unit": "minute",
+      "range": "[0, inf)",
+      "missing": "0"
+    },
+    "completed_chapter_ratio": {
+      "unit": "ratio",
+      "range": "[0, 1]",
+      "missing": "0"
+    },
+    "active_days_14d": {
+      "unit": "day",
+      "range": "[0, 14]",
+      "missing": "0"
+    },
+    "assignment_submission_rate": {
+      "unit": "ratio",
+      "range": "[0, 1]",
+      "missing": "None -> 训练集中位数"
+    },
+    "graded_assignment_mean_score": {
+      "unit": "ratio",
+      "range": "[0, 1]",
+      "missing": "None -> 训练集中位数（不当作 0 分）"
+    }
+  },
+  "preprocessing": "median impute (train only) -> z-score (train only)",
+  "data_tag": "SYNTHETIC_EDUCATIONAL_DATA_V2"
+}

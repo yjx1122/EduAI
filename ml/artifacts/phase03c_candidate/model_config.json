@@ -1,0 +1,34 @@
+{
+  "model": "ScoreMLP",
+  "version": "phase03c-v2",
+  "input_dim": 6,
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "output_dim": 4,
+  "dropout": 0.2,
+  "activation": "ReLU",
+  "loss": "CrossEntropyLoss",
+  "class_weight": "sqrt_inverse",
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "max_epochs": 100,
+  "early_stopping_patience": 12,
+  "best_epoch": 22,
+  "seed": 3407,
+  "parameters": 2660,
+  "trained_device": "unknown",
+  "feature_names": [
+    "total_effective_minutes",
+    "recent_7d_minutes",
+    "completed_chapter_ratio",
+    "active_days_14d",
+    "assignment_submission_rate",
+    "graded_assignment_mean_score"
+  ],
+  "temperature": 1.0,
+  "temperature_adopted": false
+}

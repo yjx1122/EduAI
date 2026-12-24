@@ -1,0 +1,11 @@
+input_condition,valid_class_id,valid_class,invalid_class_id,invalid_class,actual_evidence
+IC1 登录状态,EC1,携带有效 JWT,EC9,无 token 或 token 无效/过期,"BB-02 实测 401；test_prediction_requires_login 通过"
+IC2 用户角色,EC2,role=student,"EC10a / EC10b",教师 / 管理员,"BB-03 实测教师、管理员均 403；test_prediction_rejects_non_student 通过"
+IC3 course_id 类型,EC3,整数,"EC14a / EC14b",非整数 / 缺少参数,"BB-07 实测 abc、无参数均 422"
+IC4 course_id 范围,EC4,>= 1,"EC5",0 或负数,"BB-07 实测 0、-5 均 422（Query(..., ge=1)）"
+IC5 课程是否存在,EC6,存在,EC11,不存在,"BB-04 实测 999999 返回 404；test_prediction_unknown_course 通过"
+IC6 选课状态,EC7,已选课且非 dropped,"EC12",未选课或 dropped,"BB-05 实测未选课课程 403；test_prediction_not_enrolled 通过"
+IC7 正式成绩,EC13,未发布,EC13b,已发布,"BB-06 实测返回 200 且 reason=official_grade_published；test_prediction_official_grade_not_used_as_input 通过"
+IC8 数据充分性,EC8,行为 >= 10 且章节完成率 > 0,"EC15a / EC15b",行为 < 10 / 完成率为 0,"BB-10（9 条）与 BB-12（完成率 0）均返回 insufficient_data；BB-11（10 条）正常预测"
+IC9 模型状态,EC16,模型正常加载,"EC17a / EC17b",模型未加载 / 推理异常,"BB-13、BB-14 为 Mock 实测，返回 model_unavailable、infer_error"
+IC10 学习行为变化,EC18,固定行为,EC19,行为发生变化,"BB-15 与 BB-16 实测：新增学习时长后预测由良(0.5678)变为中(0.6012)"

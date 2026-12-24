@@ -1,0 +1,47 @@
+node_id,source_line,node_type,code,meaning
+1,78,entry,"def submit_assignment(db: Session, student: User, assignment_id: int, content: str,",Entry（函数入口）
+2,80,statement,"""""""学生提交作业（核心白盒测试函数）。""""""",'学生提交作业（核心白盒测试函数）。'
+3,81,statement,now = now or datetime.now(),if now or datetime.now() 短路判断
+4,81,statement,now = now or datetime.now(),now：左操作数为真：短路，不计算后续操作数
+5,81,statement,now = now or datetime.now(),求值 datetime.now()（最后一个操作数）
+6,81,statement,now = now or datetime.now(),now = now or datetime.now()
+7,82,statement,"assignment = _published_assignment(db, assignment_id)","assignment = _published_assignment(db, assignment_id)"
+8,83,statement,"_enrollment(db, student.id, assignment.course_id)","_enrollment(db, student.id, assignment.course_id)"
+9,84,statement,"if assignment.status == ""closed"":",if assignment.status == 'closed'
+10,85,statement,"raise AppError(""作业已关闭，不能提交"", 409)","raise AppError('作业已关闭，不能提交', 409)"
+11,86,statement,text = validate_content(content),text = validate_content(content)
+12,88,statement,"late = _is_late(now, assignment.deadline)","late = _is_late(now, assignment.deadline)"
+13,89,statement,"new_status = ""late"" if late else ""submitted""",if late
+14,89,statement,"new_status = ""late"" if late else ""submitted""",取值 'late'
+15,89,statement,"new_status = ""late"" if late else ""submitted""",取值 'submitted'
+16,89,statement,"new_status = ""late"" if late else ""submitted""",new_status = 'late' if late else 'submitted'
+17,91,statement,existing = db.query(Submission).filter(,"existing = db.query(Submission).filter(Submission.assignment_id == assignment_id, Submission.student_id == student.id).first()"
+18,93,statement,if existing is not None:,if existing is not None
+19,94,statement,"if existing.status == ""graded"":",if existing.status == 'graded'
+20,95,statement,"raise AppError(""作业已批改，不能再修改提交"", 409)","raise AppError('作业已批改，不能再修改提交', 409)"
+21,96,statement,existing.content = text,existing.content = text
+22,97,statement,existing.submitted_at = now,existing.submitted_at = now
+23,98,statement,existing.status = new_status,existing.status = new_status
+24,99,statement,db.commit(),db.commit()
+25,100,statement,db.refresh(existing),db.refresh(existing)
+26,101,statement,"return _serialize(existing, assignment)","return _serialize(existing, assignment)"
+27,103,statement,submission = Submission(,"submission = Submission(assignment_id=assignment_id, student_id=student.id, content=text, submitted_at=now, status=new_status)"
+28,107,statement,db.add(submission),db.add(submission)
+29,108,statement,try:,try 块入口
+30,109,statement,db.commit(),db.commit()
+31,110,statement,except IntegrityError:,except IntegrityError
+32,112,statement,db.rollback(),db.rollback()
+33,113,statement,current = db.query(Submission).filter(,"current = db.query(Submission).filter(Submission.assignment_id == assignment_id, Submission.student_id == student.id).first()"
+34,115,statement,if current is None:,if current is None
+35,116,statement,"raise AppError(""提交失败，请重试"", 409)","raise AppError('提交失败，请重试', 409)"
+36,117,statement,"if current.status == ""graded"":",if current.status == 'graded'
+37,118,statement,"raise AppError(""作业已批改，不能再修改提交"", 409)","raise AppError('作业已批改，不能再修改提交', 409)"
+38,119,statement,current.content = text,current.content = text
+39,120,statement,current.submitted_at = now,current.submitted_at = now
+40,121,statement,current.status = new_status,current.status = new_status
+41,122,statement,db.commit(),db.commit()
+42,123,statement,db.refresh(current),db.refresh(current)
+43,124,statement,"return _serialize(current, assignment)","return _serialize(current, assignment)"
+44,125,statement,db.refresh(submission),db.refresh(submission)
+45,126,statement,"return _serialize(submission, assignment)","return _serialize(submission, assignment)"
+-1,,exit,,Exit（统一出口）

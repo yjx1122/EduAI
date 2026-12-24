@@ -1,0 +1,3343 @@
+{
+  "selection_rule": "S = 0.40*MacroF1 + 0.30*Accuracy + 0.30*WeightedF1 (validation only)",
+  "selected_model": "D2",
+  "device": "cuda:0",
+  "data": {
+    "n_samples": 108416,
+    "n_main_cutoff": 27104,
+    "split_sizes": {
+      "train": 18962,
+      "val": 4078,
+      "test": 4064
+    },
+    "split_students": {
+      "train": 2100,
+      "val": 450,
+      "test": 450
+    },
+    "confirmation_samples": 21684
+  },
+  "experiments": {
+    "D1": {
+      "config": {
+        "hidden": [
+          64,
+          32
+        ],
+        "dropout": 0.2,
+        "weight": null,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 100,
+        "patience": 12,
+        "batch_size": 128,
+        "seed": 3407
+      },
+      "parameters": 2660,
+      "best_epoch": 25,
+      "training_seconds": 10.42,
+      "val": {
+        "accuracy": 0.6101,
+        "macro_f1": 0.6135,
+        "weighted_f1": 0.6105,
+        "macro_precision": 0.6258,
+        "macro_recall": 0.6042,
+        "per_class_f1": {
+          "0": 0.675,
+          "1": 0.574,
+          "2": 0.6191,
+          "3": 0.5859
+        },
+        "confusion_matrix": [
+          [
+            510,
+            278,
+            10,
+            0
+          ],
+          [
+            197,
+            785,
+            364,
+            11
+          ],
+          [
+            6,
+            301,
+            886,
+            172
+          ],
+          [
+            0,
+            14,
+            237,
+            307
+          ]
+        ],
+        "balanced_accuracy": 0.6042,
+        "per_class": {
+          "差": {
+            "precision": 0.7153,
+            "recall": 0.6391,
+            "f1": 0.675,
+            "support": 798
+          },
+          "中": {
+            "precision": 0.5697,
+            "recall": 0.5785,
+            "f1": 0.574,
+            "support": 1357
+          },
+          "良": {
+            "precision": 0.5919,
+            "recall": 0.6491,
+            "f1": 0.6191,
+            "support": 1365
+          },
+          "优": {
+            "precision": 0.6265,
+            "recall": 0.5502,
+            "f1": 0.5859,
+            "support": 558
+          }
+        },
+        "nll": 0.8327,
+        "brier": 0.5027,
+        "ece": 0.0071,
+        "mean_confidence": 0.6105,
+        "entropy": 0.8381,
+        "ordinal_mae": 0.4,
+        "ordinal_exact": 0.6101,
+        "ordinal_adjacent": 0.3798,
+        "ordinal_far": 0.0101,
+        "prediction_counts": {
+          "差": 713,
+          "中": 1378,
+          "良": 1497,
+          "优": 490
+        }
+      },
+      "test": {
+        "accuracy": 0.608,
+        "macro_f1": 0.6084,
+        "weighted_f1": 0.6077,
+        "macro_precision": 0.6233,
+        "macro_recall": 0.5981,
+        "per_class_f1": {
+          "0": 0.7273,
+          "1": 0.5744,
+          "2": 0.6062,
+          "3": 0.5259
+        },
+        "confusion_matrix": [
+          [
+            540,
+            220,
+            11,
+            0
+          ],
+          [
+            163,
+            747,
+            398,
+            7
+          ],
+          [
+            11,
+            305,
+            915,
+            183
+          ],
+          [
+            0,
+            14,
+            281,
+            269
+          ]
+        ],
+        "balanced_accuracy": 0.5981,
+        "per_class": {
+          "差": {
+            "precision": 0.7563,
+            "recall": 0.7004,
+            "f1": 0.7273,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.5809,
+            "recall": 0.5681,
+            "f1": 0.5744,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5701,
+            "recall": 0.6471,
+            "f1": 0.6062,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.5861,
+            "recall": 0.477,
+            "f1": 0.5259,
+            "support": 564
+          }
+        },
+        "nll": 0.8296,
+        "brier": 0.5007,
+        "ece": 0.0133,
+        "mean_confidence": 0.6095,
+        "entropy": 0.8405,
+        "ordinal_mae": 0.4026,
+        "ordinal_exact": 0.608,
+        "ordinal_adjacent": 0.3814,
+        "ordinal_far": 0.0106,
+        "prediction_counts": {
+          "差": 714,
+          "中": 1286,
+          "良": 1605,
+          "优": 459
+        }
+      },
+      "confirmation": {
+        "accuracy": 0.5511,
+        "macro_f1": 0.5422,
+        "weighted_f1": 0.5516,
+        "macro_precision": 0.5734,
+        "macro_recall": 0.527,
+        "per_class_f1": {
+          "0": 0.6197,
+          "1": 0.5207,
+          "2": 0.5643,
+          "3": 0.4639
+        },
+        "confusion_matrix": [
+          [
+            2940,
+            1899,
+            88,
+            1
+          ],
+          [
+            1288,
+            4171,
+            1544,
+            41
+          ],
+          [
+            288,
+            2494,
+            3916,
+            602
+          ],
+          [
+            44,
+            414,
+            1031,
+            923
+          ]
+        ],
+        "balanced_accuracy": 0.527,
+        "per_class": {
+          "差": {
+            "precision": 0.6447,
+            "recall": 0.5966,
+            "f1": 0.6197,
+            "support": 4928
+          },
+          "中": {
+            "precision": 0.4646,
+            "recall": 0.5921,
+            "f1": 0.5207,
+            "support": 7044
+          },
+          "良": {
+            "precision": 0.5952,
+            "recall": 0.5364,
+            "f1": 0.5643,
+            "support": 7300
+          },
+          "优": {
+            "precision": 0.589,
+            "recall": 0.3827,
+            "f1": 0.4639,
+            "support": 2412
+          }
+        },
+        "nll": 0.9848,
+        "brier": 0.562,
+        "ece": 0.0612,
+        "mean_confidence": 0.6122,
+        "entropy": 0.8432,
+        "ordinal_mae": 0.4914,
+        "ordinal_exact": 0.5511,
+        "ordinal_adjacent": 0.4085,
+        "ordinal_far": 0.0404,
+        "prediction_counts": {
+          "差": 4560,
+          "中": 8978,
+          "良": 6579,
+          "优": 1567
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0455,
+          "val_loss": 0.8855,
+          "val_accuracy": 0.5785,
+          "val_macro_f1": 0.5343,
+          "val_weighted_f1": 0.5579,
+          "val_composite": 0.5546
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.8685,
+          "val_loss": 0.8516,
+          "val_accuracy": 0.5971,
+          "val_macro_f1": 0.5995,
+          "val_weighted_f1": 0.5945,
+          "val_composite": 0.5973
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.8495,
+          "val_loss": 0.8448,
+          "val_accuracy": 0.5993,
+          "val_macro_f1": 0.5975,
+          "val_weighted_f1": 0.5951,
+          "val_composite": 0.5973
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.845,
+          "val_loss": 0.8394,
+          "val_accuracy": 0.602,
+          "val_macro_f1": 0.6042,
+          "val_weighted_f1": 0.6002,
+          "val_composite": 0.6023
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.8422,
+          "val_loss": 0.8392,
+          "val_accuracy": 0.6052,
+          "val_macro_f1": 0.5943,
+          "val_weighted_f1": 0.6009,
+          "val_composite": 0.5996
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.8354,
+          "val_loss": 0.8346,
+          "val_accuracy": 0.6099,
+          "val_macro_f1": 0.6075,
+          "val_weighted_f1": 0.6076,
+          "val_composite": 0.6082
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.8359,
+          "val_loss": 0.8346,
+          "val_accuracy": 0.6101,
+          "val_macro_f1": 0.6056,
+          "val_weighted_f1": 0.6084,
+          "val_composite": 0.6078
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.8341,
+          "val_loss": 0.8366,
+          "val_accuracy": 0.6074,
+          "val_macro_f1": 0.5957,
+          "val_weighted_f1": 0.6033,
+          "val_composite": 0.6015
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.8276,
+          "val_loss": 0.8362,
+          "val_accuracy": 0.605,
+          "val_macro_f1": 0.6057,
+          "val_weighted_f1": 0.6017,
+          "val_composite": 0.6043
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.8301,
+          "val_loss": 0.8363,
+          "val_accuracy": 0.6052,
+          "val_macro_f1": 0.6041,
+          "val_weighted_f1": 0.6018,
+          "val_composite": 0.6037
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.8275,
+          "val_loss": 0.8373,
+          "val_accuracy": 0.6035,
+          "val_macro_f1": 0.5957,
+          "val_weighted_f1": 0.5984,
+          "val_composite": 0.5989
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.8274,
+          "val_loss": 0.8334,
+          "val_accuracy": 0.6108,
+          "val_macro_f1": 0.6095,
+          "val_weighted_f1": 0.6097,
+          "val_composite": 0.6099
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.8261,
+          "val_loss": 0.8335,
+          "val_accuracy": 0.6099,
+          "val_macro_f1": 0.6099,
+          "val_weighted_f1": 0.6084,
+          "val_composite": 0.6095
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.8262,
+          "val_loss": 0.8331,
+          "val_accuracy": 0.6064,
+          "val_macro_f1": 0.608,
+          "val_weighted_f1": 0.6056,
+          "val_composite": 0.6068
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.8265,
+          "val_loss": 0.8325,
+          "val_accuracy": 0.6089,
+          "val_macro_f1": 0.6087,
+          "val_weighted_f1": 0.6088,
+          "val_composite": 0.6088
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.8245,
+          "val_loss": 0.8338,
+          "val_accuracy": 0.6074,
+          "val_macro_f1": 0.6002,
+          "val_weighted_f1": 0.6054,
+          "val_composite": 0.6039
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.8268,
+          "val_loss": 0.8326,
+          "val_accuracy": 0.6091,
+          "val_macro_f1": 0.6102,
+          "val_weighted_f1": 0.6092,
+          "val_composite": 0.6096
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.8247,
+          "val_loss": 0.834,
+          "val_accuracy": 0.6086,
+          "val_macro_f1": 0.6024,
+          "val_weighted_f1": 0.6061,
+          "val_composite": 0.6054
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.8228,
+          "val_loss": 0.8358,
+          "val_accuracy": 0.6054,
+          "val_macro_f1": 0.5902,
+          "val_weighted_f1": 0.6004,
+          "val_composite": 0.5978
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.825,
+          "val_loss": 0.8337,
+          "val_accuracy": 0.6084,
+          "val_macro_f1": 0.6097,
+          "val_weighted_f1": 0.6076,
+          "val_composite": 0.6087
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.8217,
+          "val_loss": 0.8345,
+          "val_accuracy": 0.6074,
+          "val_macro_f1": 0.6057,
+          "val_weighted_f1": 0.6057,
+          "val_composite": 0.6062
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.8226,
+          "val_loss": 0.8323,
+          "val_accuracy": 0.6089,
+          "val_macro_f1": 0.6065,
+          "val_weighted_f1": 0.608,
+          "val_composite": 0.6077
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.8238,
+          "val_loss": 0.8322,
+          "val_accuracy": 0.6103,
+          "val_macro_f1": 0.6102,
+          "val_weighted_f1": 0.6095,
+          "val_composite": 0.61
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.8221,
+          "val_loss": 0.8342,
+          "val_accuracy": 0.6081,
+          "val_macro_f1": 0.6056,
+          "val_weighted_f1": 0.6069,
+          "val_composite": 0.6067
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.8189,
+          "val_loss": 0.8327,
+          "val_accuracy": 0.6101,
+          "val_macro_f1": 0.6135,
+          "val_weighted_f1": 0.6105,
+          "val_composite": 0.6116
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.8203,
+          "val_loss": 0.837,
+          "val_accuracy": 0.6099,
+          "val_macro_f1": 0.61,
+          "val_weighted_f1": 0.6083,
+          "val_composite": 0.6095
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.8241,
+          "val_loss": 0.8356,
+          "val_accuracy": 0.6057,
+          "val_macro_f1": 0.6094,
+          "val_weighted_f1": 0.6043,
+          "val_composite": 0.6068
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.8203,
+          "val_loss": 0.833,
+          "val_accuracy": 0.6081,
+          "val_macro_f1": 0.6093,
+          "val_weighted_f1": 0.6081,
+          "val_composite": 0.6086
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.8203,
+          "val_loss": 0.8331,
+          "val_accuracy": 0.6084,
+          "val_macro_f1": 0.608,
+          "val_weighted_f1": 0.6078,
+          "val_composite": 0.6081
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.8204,
+          "val_loss": 0.833,
+          "val_accuracy": 0.6108,
+          "val_macro_f1": 0.6087,
+          "val_weighted_f1": 0.6094,
+          "val_composite": 0.6095
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.8202,
+          "val_loss": 0.8337,
+          "val_accuracy": 0.6096,
+          "val_macro_f1": 0.6087,
+          "val_weighted_f1": 0.6084,
+          "val_composite": 0.6089
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.8186,
+          "val_loss": 0.8318,
+          "val_accuracy": 0.6096,
+          "val_macro_f1": 0.6092,
+          "val_weighted_f1": 0.6094,
+          "val_composite": 0.6094
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.8191,
+          "val_loss": 0.8315,
+          "val_accuracy": 0.6101,
+          "val_macro_f1": 0.611,
+          "val_weighted_f1": 0.6094,
+          "val_composite": 0.6102
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.8189,
+          "val_loss": 0.8323,
+          "val_accuracy": 0.6091,
+          "val_macro_f1": 0.6071,
+          "val_weighted_f1": 0.6087,
+          "val_composite": 0.6082
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.8188,
+          "val_loss": 0.8328,
+          "val_accuracy": 0.6099,
+          "val_macro_f1": 0.61,
+          "val_weighted_f1": 0.6098,
+          "val_composite": 0.6099
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.8193,
+          "val_loss": 0.8326,
+          "val_accuracy": 0.6108,
+          "val_macro_f1": 0.6089,
+          "val_weighted_f1": 0.6105,
+          "val_composite": 0.6099
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.8183,
+          "val_loss": 0.8344,
+          "val_accuracy": 0.6086,
+          "val_macro_f1": 0.6102,
+          "val_weighted_f1": 0.6076,
+          "val_composite": 0.6089
+        }
+      ]
+    },
+    "D2": {
+      "config": {
+        "hidden": [
+          64,
+          32
+        ],
+        "dropout": 0.2,
+        "weight": "sqrt_inverse",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 100,
+        "patience": 12,
+        "batch_size": 128,
+        "seed": 3407
+      },
+      "parameters": 2660,
+      "best_epoch": 22,
+      "training_seconds": 8.66,
+      "val": {
+        "accuracy": 0.6106,
+        "macro_f1": 0.6169,
+        "weighted_f1": 0.6104,
+        "macro_precision": 0.6181,
+        "macro_recall": 0.616,
+        "per_class_f1": {
+          "0": 0.6888,
+          "1": 0.567,
+          "2": 0.6117,
+          "3": 0.6002
+        },
+        "confusion_matrix": [
+          [
+            549,
+            240,
+            9,
+            0
+          ],
+          [
+            233,
+            757,
+            351,
+            16
+          ],
+          [
+            14,
+            300,
+            853,
+            198
+          ],
+          [
+            0,
+            16,
+            211,
+            331
+          ]
+        ],
+        "balanced_accuracy": 0.616,
+        "per_class": {
+          "差": {
+            "precision": 0.6897,
+            "recall": 0.688,
+            "f1": 0.6888,
+            "support": 798
+          },
+          "中": {
+            "precision": 0.5765,
+            "recall": 0.5578,
+            "f1": 0.567,
+            "support": 1357
+          },
+          "良": {
+            "precision": 0.599,
+            "recall": 0.6249,
+            "f1": 0.6117,
+            "support": 1365
+          },
+          "优": {
+            "precision": 0.6073,
+            "recall": 0.5932,
+            "f1": 0.6002,
+            "support": 558
+          }
+        },
+        "nll": 0.8375,
+        "brier": 0.5058,
+        "ece": 0.0272,
+        "mean_confidence": 0.6037,
+        "entropy": 0.8513,
+        "ordinal_mae": 0.4029,
+        "ordinal_exact": 0.6106,
+        "ordinal_adjacent": 0.3759,
+        "ordinal_far": 0.0135,
+        "prediction_counts": {
+          "差": 796,
+          "中": 1313,
+          "良": 1424,
+          "优": 545
+        }
+      },
+      "test": {
+        "accuracy": 0.6095,
+        "macro_f1": 0.6134,
+        "weighted_f1": 0.6086,
+        "macro_precision": 0.6164,
+        "macro_recall": 0.6116,
+        "per_class_f1": {
+          "0": 0.7389,
+          "1": 0.569,
+          "2": 0.5992,
+          "3": 0.5465
+        },
+        "confusion_matrix": [
+          [
+            576,
+            184,
+            10,
+            1
+          ],
+          [
+            198,
+            722,
+            385,
+            10
+          ],
+          [
+            14,
+            303,
+            882,
+            215
+          ],
+          [
+            0,
+            14,
+            253,
+            297
+          ]
+        ],
+        "balanced_accuracy": 0.6116,
+        "per_class": {
+          "差": {
+            "precision": 0.731,
+            "recall": 0.7471,
+            "f1": 0.7389,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.5904,
+            "recall": 0.549,
+            "f1": 0.569,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5765,
+            "recall": 0.6238,
+            "f1": 0.5992,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.5679,
+            "recall": 0.5266,
+            "f1": 0.5465,
+            "support": 564
+          }
+        },
+        "nll": 0.8353,
+        "brier": 0.5038,
+        "ece": 0.024,
+        "mean_confidence": 0.6016,
+        "entropy": 0.8547,
+        "ordinal_mae": 0.4028,
+        "ordinal_exact": 0.6095,
+        "ordinal_adjacent": 0.3784,
+        "ordinal_far": 0.0121,
+        "prediction_counts": {
+          "差": 788,
+          "中": 1223,
+          "良": 1530,
+          "优": 523
+        }
+      },
+      "confirmation": {
+        "accuracy": 0.55,
+        "macro_f1": 0.5439,
+        "weighted_f1": 0.5501,
+        "macro_precision": 0.5628,
+        "macro_recall": 0.5344,
+        "per_class_f1": {
+          "0": 0.6332,
+          "1": 0.5137,
+          "2": 0.554,
+          "3": 0.4747
+        },
+        "confusion_matrix": [
+          [
+            3149,
+            1698,
+            79,
+            2
+          ],
+          [
+            1478,
+            4011,
+            1498,
+            57
+          ],
+          [
+            341,
+            2460,
+            3770,
+            729
+          ],
+          [
+            51,
+            403,
+            962,
+            996
+          ]
+        ],
+        "balanced_accuracy": 0.5344,
+        "per_class": {
+          "差": {
+            "precision": 0.6274,
+            "recall": 0.639,
+            "f1": 0.6332,
+            "support": 4928
+          },
+          "中": {
+            "precision": 0.4679,
+            "recall": 0.5694,
+            "f1": 0.5137,
+            "support": 7044
+          },
+          "良": {
+            "precision": 0.5976,
+            "recall": 0.5164,
+            "f1": 0.554,
+            "support": 7300
+          },
+          "优": {
+            "precision": 0.5583,
+            "recall": 0.4129,
+            "f1": 0.4747,
+            "support": 2412
+          }
+        },
+        "nll": 0.9857,
+        "brier": 0.5647,
+        "ece": 0.0544,
+        "mean_confidence": 0.6043,
+        "entropy": 0.8565,
+        "ordinal_mae": 0.4955,
+        "ordinal_exact": 0.55,
+        "ordinal_adjacent": 0.407,
+        "ordinal_far": 0.043,
+        "prediction_counts": {
+          "差": 5019,
+          "中": 8572,
+          "良": 6309,
+          "优": 1784
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0438,
+          "val_loss": 0.8957,
+          "val_accuracy": 0.5841,
+          "val_macro_f1": 0.5913,
+          "val_weighted_f1": 0.5782,
+          "val_composite": 0.5852
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.8705,
+          "val_loss": 0.8726,
+          "val_accuracy": 0.575,
+          "val_macro_f1": 0.5854,
+          "val_weighted_f1": 0.57,
+          "val_composite": 0.5777
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.8526,
+          "val_loss": 0.8576,
+          "val_accuracy": 0.5895,
+          "val_macro_f1": 0.5981,
+          "val_weighted_f1": 0.5851,
+          "val_composite": 0.5916
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.8487,
+          "val_loss": 0.8564,
+          "val_accuracy": 0.59,
+          "val_macro_f1": 0.6002,
+          "val_weighted_f1": 0.5866,
+          "val_composite": 0.5931
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.8456,
+          "val_loss": 0.8441,
+          "val_accuracy": 0.5998,
+          "val_macro_f1": 0.6055,
+          "val_weighted_f1": 0.5974,
+          "val_composite": 0.6014
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.8384,
+          "val_loss": 0.8451,
+          "val_accuracy": 0.6015,
+          "val_macro_f1": 0.61,
+          "val_weighted_f1": 0.599,
+          "val_composite": 0.6041
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.8396,
+          "val_loss": 0.8408,
+          "val_accuracy": 0.6054,
+          "val_macro_f1": 0.6119,
+          "val_weighted_f1": 0.6045,
+          "val_composite": 0.6077
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.8384,
+          "val_loss": 0.84,
+          "val_accuracy": 0.605,
+          "val_macro_f1": 0.6102,
+          "val_weighted_f1": 0.6039,
+          "val_composite": 0.6067
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.8315,
+          "val_loss": 0.8515,
+          "val_accuracy": 0.5939,
+          "val_macro_f1": 0.6022,
+          "val_weighted_f1": 0.5899,
+          "val_composite": 0.596
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.8344,
+          "val_loss": 0.8486,
+          "val_accuracy": 0.6013,
+          "val_macro_f1": 0.6091,
+          "val_weighted_f1": 0.598,
+          "val_composite": 0.6034
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.831,
+          "val_loss": 0.8446,
+          "val_accuracy": 0.6008,
+          "val_macro_f1": 0.6071,
+          "val_weighted_f1": 0.5974,
+          "val_composite": 0.6023
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.8313,
+          "val_loss": 0.8436,
+          "val_accuracy": 0.603,
+          "val_macro_f1": 0.6122,
+          "val_weighted_f1": 0.6021,
+          "val_composite": 0.6064
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.8299,
+          "val_loss": 0.8438,
+          "val_accuracy": 0.6005,
+          "val_macro_f1": 0.6089,
+          "val_weighted_f1": 0.599,
+          "val_composite": 0.6034
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.8304,
+          "val_loss": 0.8466,
+          "val_accuracy": 0.5991,
+          "val_macro_f1": 0.6081,
+          "val_weighted_f1": 0.5976,
+          "val_composite": 0.6022
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.831,
+          "val_loss": 0.841,
+          "val_accuracy": 0.605,
+          "val_macro_f1": 0.6133,
+          "val_weighted_f1": 0.6044,
+          "val_composite": 0.6081
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.8287,
+          "val_loss": 0.8373,
+          "val_accuracy": 0.6069,
+          "val_macro_f1": 0.6122,
+          "val_weighted_f1": 0.6063,
+          "val_composite": 0.6088
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.8314,
+          "val_loss": 0.8429,
+          "val_accuracy": 0.605,
+          "val_macro_f1": 0.6136,
+          "val_weighted_f1": 0.6045,
+          "val_composite": 0.6083
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.8286,
+          "val_loss": 0.8381,
+          "val_accuracy": 0.6091,
+          "val_macro_f1": 0.615,
+          "val_weighted_f1": 0.6079,
+          "val_composite": 0.6111
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.8275,
+          "val_loss": 0.8363,
+          "val_accuracy": 0.6086,
+          "val_macro_f1": 0.6127,
+          "val_weighted_f1": 0.6076,
+          "val_composite": 0.6099
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.8289,
+          "val_loss": 0.8501,
+          "val_accuracy": 0.6003,
+          "val_macro_f1": 0.6098,
+          "val_weighted_f1": 0.5988,
+          "val_composite": 0.6037
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.8258,
+          "val_loss": 0.8418,
+          "val_accuracy": 0.6057,
+          "val_macro_f1": 0.6128,
+          "val_weighted_f1": 0.6045,
+          "val_composite": 0.6082
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.8266,
+          "val_loss": 0.8375,
+          "val_accuracy": 0.6106,
+          "val_macro_f1": 0.6169,
+          "val_weighted_f1": 0.6104,
+          "val_composite": 0.6131
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.8278,
+          "val_loss": 0.8421,
+          "val_accuracy": 0.6067,
+          "val_macro_f1": 0.6144,
+          "val_weighted_f1": 0.6056,
+          "val_composite": 0.6095
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.8261,
+          "val_loss": 0.8395,
+          "val_accuracy": 0.6084,
+          "val_macro_f1": 0.615,
+          "val_weighted_f1": 0.6079,
+          "val_composite": 0.6109
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.823,
+          "val_loss": 0.8494,
+          "val_accuracy": 0.5998,
+          "val_macro_f1": 0.6098,
+          "val_weighted_f1": 0.599,
+          "val_composite": 0.6036
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.8244,
+          "val_loss": 0.8489,
+          "val_accuracy": 0.6062,
+          "val_macro_f1": 0.6143,
+          "val_weighted_f1": 0.6046,
+          "val_composite": 0.609
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.8279,
+          "val_loss": 0.8551,
+          "val_accuracy": 0.5971,
+          "val_macro_f1": 0.6069,
+          "val_weighted_f1": 0.5946,
+          "val_composite": 0.6003
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.8241,
+          "val_loss": 0.8432,
+          "val_accuracy": 0.6072,
+          "val_macro_f1": 0.6154,
+          "val_weighted_f1": 0.6068,
+          "val_composite": 0.6104
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.824,
+          "val_loss": 0.8418,
+          "val_accuracy": 0.6084,
+          "val_macro_f1": 0.6165,
+          "val_weighted_f1": 0.6076,
+          "val_composite": 0.6114
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.8239,
+          "val_loss": 0.8414,
+          "val_accuracy": 0.6084,
+          "val_macro_f1": 0.6159,
+          "val_weighted_f1": 0.6073,
+          "val_composite": 0.6111
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.8244,
+          "val_loss": 0.8407,
+          "val_accuracy": 0.6059,
+          "val_macro_f1": 0.613,
+          "val_weighted_f1": 0.6048,
+          "val_composite": 0.6084
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.8238,
+          "val_loss": 0.8414,
+          "val_accuracy": 0.6047,
+          "val_macro_f1": 0.6129,
+          "val_weighted_f1": 0.6045,
+          "val_composite": 0.6079
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.8231,
+          "val_loss": 0.8423,
+          "val_accuracy": 0.6045,
+          "val_macro_f1": 0.6126,
+          "val_weighted_f1": 0.6034,
+          "val_composite": 0.6074
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.824,
+          "val_loss": 0.8394,
+          "val_accuracy": 0.6057,
+          "val_macro_f1": 0.6132,
+          "val_weighted_f1": 0.6056,
+          "val_composite": 0.6087
+        }
+      ]
+    },
+    "D3": {
+      "config": {
+        "hidden": [
+          32,
+          16
+        ],
+        "dropout": 0.1,
+        "weight": null,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 100,
+        "patience": 12,
+        "batch_size": 128,
+        "seed": 3407
+      },
+      "parameters": 820,
+      "best_epoch": 25,
+      "training_seconds": 9.6,
+      "val": {
+        "accuracy": 0.6099,
+        "macro_f1": 0.6113,
+        "weighted_f1": 0.6095,
+        "macro_precision": 0.6267,
+        "macro_recall": 0.6008,
+        "per_class_f1": {
+          "0": 0.677,
+          "1": 0.5697,
+          "2": 0.6239,
+          "3": 0.5746
+        },
+        "confusion_matrix": [
+          [
+            522,
+            266,
+            10,
+            0
+          ],
+          [
+            213,
+            772,
+            365,
+            7
+          ],
+          [
+            9,
+            300,
+            904,
+            152
+          ],
+          [
+            0,
+            15,
+            254,
+            289
+          ]
+        ],
+        "balanced_accuracy": 0.6008,
+        "per_class": {
+          "差": {
+            "precision": 0.7016,
+            "recall": 0.6541,
+            "f1": 0.677,
+            "support": 798
+          },
+          "中": {
+            "precision": 0.5706,
+            "recall": 0.5689,
+            "f1": 0.5697,
+            "support": 1357
+          },
+          "良": {
+            "precision": 0.5897,
+            "recall": 0.6623,
+            "f1": 0.6239,
+            "support": 1365
+          },
+          "优": {
+            "precision": 0.6451,
+            "recall": 0.5179,
+            "f1": 0.5746,
+            "support": 558
+          }
+        },
+        "nll": 0.8328,
+        "brier": 0.5026,
+        "ece": 0.0144,
+        "mean_confidence": 0.6119,
+        "entropy": 0.8419,
+        "ordinal_mae": 0.4002,
+        "ordinal_exact": 0.6099,
+        "ordinal_adjacent": 0.3801,
+        "ordinal_far": 0.0101,
+        "prediction_counts": {
+          "差": 744,
+          "中": 1353,
+          "良": 1533,
+          "优": 448
+        }
+      },
+      "test": {
+        "accuracy": 0.6073,
+        "macro_f1": 0.6024,
+        "weighted_f1": 0.605,
+        "macro_precision": 0.6229,
+        "macro_recall": 0.5916,
+        "per_class_f1": {
+          "0": 0.7347,
+          "1": 0.5722,
+          "2": 0.6095,
+          "3": 0.4932
+        },
+        "confusion_matrix": [
+          [
+            558,
+            202,
+            11,
+            0
+          ],
+          [
+            178,
+            739,
+            392,
+            6
+          ],
+          [
+            12,
+            314,
+            934,
+            154
+          ],
+          [
+            0,
+            13,
+            314,
+            237
+          ]
+        ],
+        "balanced_accuracy": 0.5916,
+        "per_class": {
+          "差": {
+            "precision": 0.746,
+            "recall": 0.7237,
+            "f1": 0.7347,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.5828,
+            "recall": 0.562,
+            "f1": 0.5722,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5657,
+            "recall": 0.6605,
+            "f1": 0.6095,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.597,
+            "recall": 0.4202,
+            "f1": 0.4932,
+            "support": 564
+          }
+        },
+        "nll": 0.8304,
+        "brier": 0.5007,
+        "ece": 0.012,
+        "mean_confidence": 0.6105,
+        "entropy": 0.8449,
+        "ordinal_mae": 0.4031,
+        "ordinal_exact": 0.6073,
+        "ordinal_adjacent": 0.3824,
+        "ordinal_far": 0.0103,
+        "prediction_counts": {
+          "差": 748,
+          "中": 1268,
+          "良": 1651,
+          "优": 397
+        }
+      },
+      "confirmation": {
+        "accuracy": 0.5529,
+        "macro_f1": 0.5402,
+        "weighted_f1": 0.5525,
+        "macro_precision": 0.5795,
+        "macro_recall": 0.5235,
+        "per_class_f1": {
+          "0": 0.6257,
+          "1": 0.5204,
+          "2": 0.5698,
+          "3": 0.4449
+        },
+        "confusion_matrix": [
+          [
+            2985,
+            1858,
+            84,
+            1
+          ],
+          [
+            1319,
+            4171,
+            1524,
+            30
+          ],
+          [
+            276,
+            2530,
+            3990,
+            504
+          ],
+          [
+            34,
+            427,
+            1108,
+            843
+          ]
+        ],
+        "balanced_accuracy": 0.5235,
+        "per_class": {
+          "差": {
+            "precision": 0.6469,
+            "recall": 0.6057,
+            "f1": 0.6257,
+            "support": 4928
+          },
+          "中": {
+            "precision": 0.4642,
+            "recall": 0.5921,
+            "f1": 0.5204,
+            "support": 7044
+          },
+          "良": {
+            "precision": 0.595,
+            "recall": 0.5466,
+            "f1": 0.5698,
+            "support": 7300
+          },
+          "优": {
+            "precision": 0.6118,
+            "recall": 0.3495,
+            "f1": 0.4449,
+            "support": 2412
+          }
+        },
+        "nll": 0.9837,
+        "brier": 0.5615,
+        "ece": 0.0597,
+        "mean_confidence": 0.6123,
+        "entropy": 0.8494,
+        "ordinal_mae": 0.488,
+        "ordinal_exact": 0.5529,
+        "ordinal_adjacent": 0.4078,
+        "ordinal_far": 0.0393,
+        "prediction_counts": {
+          "差": 4614,
+          "中": 8986,
+          "良": 6706,
+          "优": 1378
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.1758,
+          "val_loss": 0.9699,
+          "val_accuracy": 0.5353,
+          "val_macro_f1": 0.431,
+          "val_weighted_f1": 0.4849,
+          "val_composite": 0.4785
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.9073,
+          "val_loss": 0.8705,
+          "val_accuracy": 0.5893,
+          "val_macro_f1": 0.5885,
+          "val_weighted_f1": 0.5864,
+          "val_composite": 0.5881
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.8681,
+          "val_loss": 0.8525,
+          "val_accuracy": 0.5951,
+          "val_macro_f1": 0.5913,
+          "val_weighted_f1": 0.5921,
+          "val_composite": 0.5927
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.8562,
+          "val_loss": 0.8447,
+          "val_accuracy": 0.6015,
+          "val_macro_f1": 0.6026,
+          "val_weighted_f1": 0.5997,
+          "val_composite": 0.6014
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.8487,
+          "val_loss": 0.8435,
+          "val_accuracy": 0.601,
+          "val_macro_f1": 0.5887,
+          "val_weighted_f1": 0.5957,
+          "val_composite": 0.5945
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.8423,
+          "val_loss": 0.8394,
+          "val_accuracy": 0.6023,
+          "val_macro_f1": 0.5955,
+          "val_weighted_f1": 0.5981,
+          "val_composite": 0.5983
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.8399,
+          "val_loss": 0.8381,
+          "val_accuracy": 0.6027,
+          "val_macro_f1": 0.5988,
+          "val_weighted_f1": 0.6006,
+          "val_composite": 0.6005
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.8358,
+          "val_loss": 0.8389,
+          "val_accuracy": 0.6057,
+          "val_macro_f1": 0.592,
+          "val_weighted_f1": 0.6009,
+          "val_composite": 0.5988
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.8331,
+          "val_loss": 0.8375,
+          "val_accuracy": 0.6013,
+          "val_macro_f1": 0.6012,
+          "val_weighted_f1": 0.5979,
+          "val_composite": 0.6002
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.8337,
+          "val_loss": 0.8377,
+          "val_accuracy": 0.6045,
+          "val_macro_f1": 0.6011,
+          "val_weighted_f1": 0.6009,
+          "val_composite": 0.6021
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.8323,
+          "val_loss": 0.8383,
+          "val_accuracy": 0.6025,
+          "val_macro_f1": 0.5877,
+          "val_weighted_f1": 0.5955,
+          "val_composite": 0.5945
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.8305,
+          "val_loss": 0.8345,
+          "val_accuracy": 0.6089,
+          "val_macro_f1": 0.6027,
+          "val_weighted_f1": 0.6064,
+          "val_composite": 0.6057
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.8306,
+          "val_loss": 0.8338,
+          "val_accuracy": 0.6096,
+          "val_macro_f1": 0.606,
+          "val_weighted_f1": 0.6075,
+          "val_composite": 0.6075
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.8281,
+          "val_loss": 0.8339,
+          "val_accuracy": 0.6064,
+          "val_macro_f1": 0.6075,
+          "val_weighted_f1": 0.6054,
+          "val_composite": 0.6065
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.8292,
+          "val_loss": 0.8343,
+          "val_accuracy": 0.6067,
+          "val_macro_f1": 0.5999,
+          "val_weighted_f1": 0.6045,
+          "val_composite": 0.6033
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.8264,
+          "val_loss": 0.8353,
+          "val_accuracy": 0.6064,
+          "val_macro_f1": 0.5912,
+          "val_weighted_f1": 0.6016,
+          "val_composite": 0.5989
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.8281,
+          "val_loss": 0.833,
+          "val_accuracy": 0.6072,
+          "val_macro_f1": 0.6063,
+          "val_weighted_f1": 0.6063,
+          "val_composite": 0.6066
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.8275,
+          "val_loss": 0.8338,
+          "val_accuracy": 0.6091,
+          "val_macro_f1": 0.6005,
+          "val_weighted_f1": 0.6055,
+          "val_composite": 0.6046
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.8268,
+          "val_loss": 0.8364,
+          "val_accuracy": 0.6072,
+          "val_macro_f1": 0.5907,
+          "val_weighted_f1": 0.601,
+          "val_composite": 0.5987
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.8251,
+          "val_loss": 0.8329,
+          "val_accuracy": 0.6077,
+          "val_macro_f1": 0.6062,
+          "val_weighted_f1": 0.6058,
+          "val_composite": 0.6065
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.8245,
+          "val_loss": 0.8346,
+          "val_accuracy": 0.6074,
+          "val_macro_f1": 0.6019,
+          "val_weighted_f1": 0.6046,
+          "val_composite": 0.6044
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.8254,
+          "val_loss": 0.8327,
+          "val_accuracy": 0.6086,
+          "val_macro_f1": 0.6051,
+          "val_weighted_f1": 0.607,
+          "val_composite": 0.6067
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.8244,
+          "val_loss": 0.8328,
+          "val_accuracy": 0.605,
+          "val_macro_f1": 0.6028,
+          "val_weighted_f1": 0.6032,
+          "val_composite": 0.6036
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.8243,
+          "val_loss": 0.8335,
+          "val_accuracy": 0.6094,
+          "val_macro_f1": 0.6038,
+          "val_weighted_f1": 0.6068,
+          "val_composite": 0.6064
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.8232,
+          "val_loss": 0.8328,
+          "val_accuracy": 0.6099,
+          "val_macro_f1": 0.6113,
+          "val_weighted_f1": 0.6095,
+          "val_composite": 0.6103
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.8237,
+          "val_loss": 0.8344,
+          "val_accuracy": 0.6099,
+          "val_macro_f1": 0.6092,
+          "val_weighted_f1": 0.6079,
+          "val_composite": 0.609
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.8222,
+          "val_loss": 0.8341,
+          "val_accuracy": 0.6072,
+          "val_macro_f1": 0.6092,
+          "val_weighted_f1": 0.6057,
+          "val_composite": 0.6076
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.8226,
+          "val_loss": 0.8322,
+          "val_accuracy": 0.6081,
+          "val_macro_f1": 0.6077,
+          "val_weighted_f1": 0.6071,
+          "val_composite": 0.6076
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.821,
+          "val_loss": 0.8326,
+          "val_accuracy": 0.6081,
+          "val_macro_f1": 0.6035,
+          "val_weighted_f1": 0.6055,
+          "val_composite": 0.6055
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.8221,
+          "val_loss": 0.8329,
+          "val_accuracy": 0.6077,
+          "val_macro_f1": 0.6014,
+          "val_weighted_f1": 0.6049,
+          "val_composite": 0.6043
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.8232,
+          "val_loss": 0.8327,
+          "val_accuracy": 0.6084,
+          "val_macro_f1": 0.6025,
+          "val_weighted_f1": 0.6057,
+          "val_composite": 0.6052
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.8218,
+          "val_loss": 0.8314,
+          "val_accuracy": 0.6089,
+          "val_macro_f1": 0.6068,
+          "val_weighted_f1": 0.6079,
+          "val_composite": 0.6078
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.8227,
+          "val_loss": 0.8312,
+          "val_accuracy": 0.6079,
+          "val_macro_f1": 0.6041,
+          "val_weighted_f1": 0.606,
+          "val_composite": 0.6058
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.8226,
+          "val_loss": 0.832,
+          "val_accuracy": 0.6086,
+          "val_macro_f1": 0.6046,
+          "val_weighted_f1": 0.6069,
+          "val_composite": 0.6065
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.8223,
+          "val_loss": 0.8314,
+          "val_accuracy": 0.6084,
+          "val_macro_f1": 0.6053,
+          "val_weighted_f1": 0.6073,
+          "val_composite": 0.6068
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.8205,
+          "val_loss": 0.8323,
+          "val_accuracy": 0.6069,
+          "val_macro_f1": 0.6008,
+          "val_weighted_f1": 0.6053,
+          "val_composite": 0.604
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.8228,
+          "val_loss": 0.8324,
+          "val_accuracy": 0.6079,
+          "val_macro_f1": 0.6059,
+          "val_weighted_f1": 0.6065,
+          "val_composite": 0.6067
+        }
+      ]
+    }
+  },
+  "baselines": {
+    "val": {
+      "B0_Majority": {
+        "accuracy": 0.3347,
+        "macro_f1": 0.1254,
+        "weighted_f1": 0.1679,
+        "macro_precision": 0.0837,
+        "macro_recall": 0.25,
+        "per_class_f1": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.5016,
+          "3": 0.0
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            798,
+            0
+          ],
+          [
+            0,
+            0,
+            1357,
+            0
+          ],
+          [
+            0,
+            0,
+            1365,
+            0
+          ],
+          [
+            0,
+            0,
+            558,
+            0
+          ]
+        ],
+        "balanced_accuracy": 0.25,
+        "per_class": {
+          "差": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 798
+          },
+          "中": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1357
+          },
+          "良": {
+            "precision": 0.3347,
+            "recall": 1.0,
+            "f1": 0.5016,
+            "support": 1365
+          },
+          "优": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 558
+          }
+        },
+        "nll": 18.3823,
+        "brier": 1.3306,
+        "ece": 0.6653,
+        "mean_confidence": 1.0,
+        "entropy": -0.0,
+        "ordinal_mae": 0.861,
+        "ordinal_exact": 0.3347,
+        "ordinal_adjacent": 0.4696,
+        "ordinal_far": 0.1957,
+        "prediction_counts": {
+          "差": 0,
+          "中": 0,
+          "良": 4078,
+          "优": 0
+        }
+      },
+      "B1_LogisticRegression": {
+        "accuracy": 0.603,
+        "macro_f1": 0.5951,
+        "weighted_f1": 0.5998,
+        "macro_precision": 0.6254,
+        "macro_recall": 0.5824,
+        "per_class_f1": {
+          "0": 0.6763,
+          "1": 0.5603,
+          "2": 0.6293,
+          "3": 0.5144
+        },
+        "confusion_matrix": [
+          [
+            536,
+            253,
+            9,
+            0
+          ],
+          [
+            241,
+            753,
+            358,
+            5
+          ],
+          [
+            10,
+            310,
+            938,
+            107
+          ],
+          [
+            0,
+            15,
+            311,
+            232
+          ]
+        ],
+        "balanced_accuracy": 0.5824,
+        "per_class": {
+          "差": {
+            "precision": 0.6811,
+            "recall": 0.6717,
+            "f1": 0.6763,
+            "support": 798
+          },
+          "中": {
+            "precision": 0.5657,
+            "recall": 0.5549,
+            "f1": 0.5603,
+            "support": 1357
+          },
+          "良": {
+            "precision": 0.5804,
+            "recall": 0.6872,
+            "f1": 0.6293,
+            "support": 1365
+          },
+          "优": {
+            "precision": 0.6744,
+            "recall": 0.4158,
+            "f1": 0.5144,
+            "support": 558
+          }
+        },
+        "nll": 0.8455,
+        "brier": 0.5085,
+        "ece": 0.015,
+        "mean_confidence": 0.6168,
+        "entropy": 0.827,
+        "ordinal_mae": 0.4066,
+        "ordinal_exact": 0.603,
+        "ordinal_adjacent": 0.3874,
+        "ordinal_far": 0.0096,
+        "prediction_counts": {
+          "差": 787,
+          "中": 1331,
+          "良": 1616,
+          "优": 344
+        }
+      },
+      "B2_RandomForest": {
+        "accuracy": 0.5954,
+        "macro_f1": 0.5924,
+        "weighted_f1": 0.5943,
+        "macro_precision": 0.6208,
+        "macro_recall": 0.5771,
+        "per_class_f1": {
+          "0": 0.6623,
+          "1": 0.5583,
+          "2": 0.6149,
+          "3": 0.5342
+        },
+        "confusion_matrix": [
+          [
+            502,
+            279,
+            17,
+            0
+          ],
+          [
+            207,
+            766,
+            379,
+            5
+          ],
+          [
+            9,
+            323,
+            910,
+            123
+          ],
+          [
+            0,
+            19,
+            289,
+            250
+          ]
+        ],
+        "balanced_accuracy": 0.5771,
+        "per_class": {
+          "差": {
+            "precision": 0.6992,
+            "recall": 0.6291,
+            "f1": 0.6623,
+            "support": 798
+          },
+          "中": {
+            "precision": 0.5523,
+            "recall": 0.5645,
+            "f1": 0.5583,
+            "support": 1357
+          },
+          "良": {
+            "precision": 0.5705,
+            "recall": 0.6667,
+            "f1": 0.6149,
+            "support": 1365
+          },
+          "优": {
+            "precision": 0.6614,
+            "recall": 0.448,
+            "f1": 0.5342,
+            "support": 558
+          }
+        },
+        "nll": 0.8553,
+        "brier": 0.5134,
+        "ece": 0.0308,
+        "mean_confidence": 0.6238,
+        "entropy": 0.8315,
+        "ordinal_mae": 0.4169,
+        "ordinal_exact": 0.5954,
+        "ordinal_adjacent": 0.3923,
+        "ordinal_far": 0.0123,
+        "prediction_counts": {
+          "差": 718,
+          "中": 1387,
+          "良": 1595,
+          "优": 378
+        }
+      }
+    },
+    "test": {
+      "B0_Majority": {
+        "accuracy": 0.3479,
+        "macro_f1": 0.1291,
+        "weighted_f1": 0.1796,
+        "macro_precision": 0.087,
+        "macro_recall": 0.25,
+        "per_class_f1": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.5162,
+          "3": 0.0
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            771,
+            0
+          ],
+          [
+            0,
+            0,
+            1315,
+            0
+          ],
+          [
+            0,
+            0,
+            1414,
+            0
+          ],
+          [
+            0,
+            0,
+            564,
+            0
+          ]
+        ],
+        "balanced_accuracy": 0.25,
+        "per_class": {
+          "差": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.3479,
+            "recall": 1.0,
+            "f1": 0.5162,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 564
+          }
+        },
+        "nll": 18.0173,
+        "brier": 1.3041,
+        "ece": 0.6521,
+        "mean_confidence": 1.0,
+        "entropy": -0.0,
+        "ordinal_mae": 0.8418,
+        "ordinal_exact": 0.3479,
+        "ordinal_adjacent": 0.4624,
+        "ordinal_far": 0.1897,
+        "prediction_counts": {
+          "差": 0,
+          "中": 0,
+          "良": 4064,
+          "优": 0
+        }
+      },
+      "B1_LogisticRegression": {
+        "accuracy": 0.6122,
+        "macro_f1": 0.5999,
+        "weighted_f1": 0.6071,
+        "macro_precision": 0.6363,
+        "macro_recall": 0.5874,
+        "per_class_f1": {
+          "0": 0.7336,
+          "1": 0.5724,
+          "2": 0.6262,
+          "3": 0.4675
+        },
+        "confusion_matrix": [
+          [
+            563,
+            198,
+            10,
+            0
+          ],
+          [
+            191,
+            741,
+            381,
+            2
+          ],
+          [
+            10,
+            319,
+            979,
+            106
+          ],
+          [
+            0,
+            16,
+            343,
+            205
+          ]
+        ],
+        "balanced_accuracy": 0.5874,
+        "per_class": {
+          "差": {
+            "precision": 0.7369,
+            "recall": 0.7302,
+            "f1": 0.7336,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.5816,
+            "recall": 0.5635,
+            "f1": 0.5724,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5715,
+            "recall": 0.6924,
+            "f1": 0.6262,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.655,
+            "recall": 0.3635,
+            "f1": 0.4675,
+            "support": 564
+          }
+        },
+        "nll": 0.8395,
+        "brier": 0.505,
+        "ece": 0.011,
+        "mean_confidence": 0.6151,
+        "entropy": 0.8316,
+        "ordinal_mae": 0.3971,
+        "ordinal_exact": 0.6122,
+        "ordinal_adjacent": 0.3784,
+        "ordinal_far": 0.0094,
+        "prediction_counts": {
+          "差": 764,
+          "中": 1274,
+          "良": 1713,
+          "优": 313
+        }
+      },
+      "B2_RandomForest": {
+        "accuracy": 0.5967,
+        "macro_f1": 0.5846,
+        "weighted_f1": 0.5925,
+        "macro_precision": 0.6164,
+        "macro_recall": 0.5721,
+        "per_class_f1": {
+          "0": 0.7239,
+          "1": 0.5678,
+          "2": 0.6034,
+          "3": 0.4432
+        },
+        "confusion_matrix": [
+          [
+            548,
+            210,
+            13,
+            0
+          ],
+          [
+            181,
+            752,
+            380,
+            2
+          ],
+          [
+            14,
+            346,
+            928,
+            126
+          ],
+          [
+            0,
+            26,
+            341,
+            197
+          ]
+        ],
+        "balanced_accuracy": 0.5721,
+        "per_class": {
+          "差": {
+            "precision": 0.7376,
+            "recall": 0.7108,
+            "f1": 0.7239,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.5637,
+            "recall": 0.5719,
+            "f1": 0.5678,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5584,
+            "recall": 0.6563,
+            "f1": 0.6034,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.6062,
+            "recall": 0.3493,
+            "f1": 0.4432,
+            "support": 564
+          }
+        },
+        "nll": 0.8507,
+        "brier": 0.5125,
+        "ece": 0.0395,
+        "mean_confidence": 0.6267,
+        "entropy": 0.8284,
+        "ordinal_mae": 0.4168,
+        "ordinal_exact": 0.5967,
+        "ordinal_adjacent": 0.3898,
+        "ordinal_far": 0.0135,
+        "prediction_counts": {
+          "差": 743,
+          "中": 1334,
+          "良": 1662,
+          "优": 325
+        }
+      }
+    },
+    "confirmation": {
+      "B0_Majority": {
+        "accuracy": 0.3367,
+        "macro_f1": 0.1259,
+        "weighted_f1": 0.1696,
+        "macro_precision": 0.0842,
+        "macro_recall": 0.25,
+        "per_class_f1": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.5037,
+          "3": 0.0
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            4928,
+            0
+          ],
+          [
+            0,
+            0,
+            7044,
+            0
+          ],
+          [
+            0,
+            0,
+            7300,
+            0
+          ],
+          [
+            0,
+            0,
+            2412,
+            0
+          ]
+        ],
+        "balanced_accuracy": 0.25,
+        "per_class": {
+          "差": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 4928
+          },
+          "中": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 7044
+          },
+          "良": {
+            "precision": 0.3367,
+            "recall": 1.0,
+            "f1": 0.5037,
+            "support": 7300
+          },
+          "优": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2412
+          }
+        },
+        "nll": 18.3289,
+        "brier": 1.3267,
+        "ece": 0.6633,
+        "mean_confidence": 1.0,
+        "entropy": -0.0,
+        "ordinal_mae": 0.8906,
+        "ordinal_exact": 0.3367,
+        "ordinal_adjacent": 0.4361,
+        "ordinal_far": 0.2273,
+        "prediction_counts": {
+          "差": 0,
+          "中": 0,
+          "良": 21684,
+          "优": 0
+        }
+      },
+      "B1_LogisticRegression": {
+        "accuracy": 0.5564,
+        "macro_f1": 0.534,
+        "weighted_f1": 0.5534,
+        "macro_precision": 0.5878,
+        "macro_recall": 0.5177,
+        "per_class_f1": {
+          "0": 0.6425,
+          "1": 0.522,
+          "2": 0.5757,
+          "3": 0.396
+        },
+        "confusion_matrix": [
+          [
+            3115,
+            1738,
+            75,
+            0
+          ],
+          [
+            1371,
+            4169,
+            1477,
+            27
+          ],
+          [
+            257,
+            2591,
+            4088,
+            364
+          ],
+          [
+            26,
+            432,
+            1262,
+            692
+          ]
+        ],
+        "balanced_accuracy": 0.5177,
+        "per_class": {
+          "差": {
+            "precision": 0.6532,
+            "recall": 0.6321,
+            "f1": 0.6425,
+            "support": 4928
+          },
+          "中": {
+            "precision": 0.4669,
+            "recall": 0.5919,
+            "f1": 0.522,
+            "support": 7044
+          },
+          "良": {
+            "precision": 0.5923,
+            "recall": 0.56,
+            "f1": 0.5757,
+            "support": 7300
+          },
+          "优": {
+            "precision": 0.639,
+            "recall": 0.2869,
+            "f1": 0.396,
+            "support": 2412
+          }
+        },
+        "nll": 0.9708,
+        "brier": 0.5549,
+        "ece": 0.0469,
+        "mean_confidence": 0.6032,
+        "entropy": 0.8569,
+        "ordinal_mae": 0.4825,
+        "ordinal_exact": 0.5564,
+        "ordinal_adjacent": 0.406,
+        "ordinal_far": 0.0377,
+        "prediction_counts": {
+          "差": 4769,
+          "中": 8930,
+          "良": 6902,
+          "优": 1083
+        }
+      },
+      "B2_RandomForest": {
+        "accuracy": 0.5508,
+        "macro_f1": 0.529,
+        "weighted_f1": 0.545,
+        "macro_precision": 0.5727,
+        "macro_recall": 0.5212,
+        "per_class_f1": {
+          "0": 0.6553,
+          "1": 0.5014,
+          "2": 0.5611,
+          "3": 0.3982
+        },
+        "confusion_matrix": [
+          [
+            3568,
+            1273,
+            87,
+            0
+          ],
+          [
+            1817,
+            3777,
+            1423,
+            27
+          ],
+          [
+            503,
+            2516,
+            3896,
+            385
+          ],
+          [
+            74,
+            455,
+            1181,
+            702
+          ]
+        ],
+        "balanced_accuracy": 0.5212,
+        "per_class": {
+          "差": {
+            "precision": 0.5985,
+            "recall": 0.724,
+            "f1": 0.6553,
+            "support": 4928
+          },
+          "中": {
+            "precision": 0.4709,
+            "recall": 0.5362,
+            "f1": 0.5014,
+            "support": 7044
+          },
+          "良": {
+            "precision": 0.5915,
+            "recall": 0.5337,
+            "f1": 0.5611,
+            "support": 7300
+          },
+          "优": {
+            "precision": 0.6302,
+            "recall": 0.291,
+            "f1": 0.3982,
+            "support": 2412
+          }
+        },
+        "nll": 1.031,
+        "brier": 0.5745,
+        "ece": 0.066,
+        "mean_confidence": 0.6164,
+        "entropy": 0.8413,
+        "ordinal_mae": 0.5055,
+        "ordinal_exact": 0.5508,
+        "ordinal_adjacent": 0.3964,
+        "ordinal_far": 0.0529,
+        "prediction_counts": {
+          "差": 5962,
+          "中": 8021,
+          "良": 6587,
+          "优": 1114
+        }
+      }
+    }
+  },
+  "multi_seed": {
+    "model": "D2",
+    "results": {
+      "3407": {
+        "val": {
+          "accuracy": 0.6106,
+          "macro_f1": 0.6169,
+          "weighted_f1": 0.6104,
+          "macro_precision": 0.6181,
+          "macro_recall": 0.616,
+          "per_class_f1": {
+            "0": 0.6888,
+            "1": 0.567,
+            "2": 0.6117,
+            "3": 0.6002
+          },
+          "confusion_matrix": [
+            [
+              549,
+              240,
+              9,
+              0
+            ],
+            [
+              233,
+              757,
+              351,
+              16
+            ],
+            [
+              14,
+              300,
+              853,
+              198
+            ],
+            [
+              0,
+              16,
+              211,
+              331
+            ]
+          ],
+          "balanced_accuracy": 0.616,
+          "per_class": {
+            "差": {
+              "precision": 0.6897,
+              "recall": 0.688,
+              "f1": 0.6888,
+              "support": 798
+            },
+            "中": {
+              "precision": 0.5765,
+              "recall": 0.5578,
+              "f1": 0.567,
+              "support": 1357
+            },
+            "良": {
+              "precision": 0.599,
+              "recall": 0.6249,
+              "f1": 0.6117,
+              "support": 1365
+            },
+            "优": {
+              "precision": 0.6073,
+              "recall": 0.5932,
+              "f1": 0.6002,
+              "support": 558
+            }
+          },
+          "nll": 0.8375,
+          "brier": 0.5058,
+          "ece": 0.0272,
+          "mean_confidence": 0.6037,
+          "entropy": 0.8513,
+          "ordinal_mae": 0.4029,
+          "ordinal_exact": 0.6106,
+          "ordinal_adjacent": 0.3759,
+          "ordinal_far": 0.0135,
+          "prediction_counts": {
+            "差": 796,
+            "中": 1313,
+            "良": 1424,
+            "优": 545
+          }
+        },
+        "best_epoch": 22,
+        "training_seconds": 8.79
+      },
+      "42": {
+        "val": {
+          "accuracy": 0.6089,
+          "macro_f1": 0.6152,
+          "weighted_f1": 0.6084,
+          "macro_precision": 0.6156,
+          "macro_recall": 0.6152,
+          "per_class_f1": {
+            "0": 0.6846,
+            "1": 0.5632,
+            "2": 0.6118,
+            "3": 0.6013
+          },
+          "confusion_matrix": [
+            [
+              547,
+              241,
+              10,
+              0
+            ],
+            [
+              238,
+              744,
+              359,
+              16
+            ],
+            [
+              15,
+              289,
+              858,
+              203
+            ],
+            [
+              0,
+              11,
+              213,
+              334
+            ]
+          ],
+          "balanced_accuracy": 0.6152,
+          "per_class": {
+            "差": {
+              "precision": 0.6837,
+              "recall": 0.6855,
+              "f1": 0.6846,
+              "support": 798
+            },
+            "中": {
+              "precision": 0.579,
+              "recall": 0.5483,
+              "f1": 0.5632,
+              "support": 1357
+            },
+            "良": {
+              "precision": 0.5958,
+              "recall": 0.6286,
+              "f1": 0.6118,
+              "support": 1365
+            },
+            "优": {
+              "precision": 0.604,
+              "recall": 0.5986,
+              "f1": 0.6013,
+              "support": 558
+            }
+          },
+          "nll": 0.8393,
+          "brier": 0.5067,
+          "ece": 0.0263,
+          "mean_confidence": 0.6064,
+          "entropy": 0.8455,
+          "ordinal_mae": 0.4039,
+          "ordinal_exact": 0.6089,
+          "ordinal_adjacent": 0.3784,
+          "ordinal_far": 0.0128,
+          "prediction_counts": {
+            "差": 800,
+            "中": 1285,
+            "良": 1440,
+            "优": 553
+          }
+        },
+        "best_epoch": 11,
+        "training_seconds": 5.78
+      },
+      "2026": {
+        "val": {
+          "accuracy": 0.6084,
+          "macro_f1": 0.6155,
+          "weighted_f1": 0.6084,
+          "macro_precision": 0.6149,
+          "macro_recall": 0.6162,
+          "per_class_f1": {
+            "0": 0.6904,
+            "1": 0.5749,
+            "2": 0.5973,
+            "3": 0.5995
+          },
+          "confusion_matrix": [
+            [
+              553,
+              236,
+              9,
+              0
+            ],
+            [
+              236,
+              785,
+              320,
+              16
+            ],
+            [
+              15,
+              332,
+              807,
+              211
+            ],
+            [
+              0,
+              21,
+              201,
+              336
+            ]
+          ],
+          "balanced_accuracy": 0.6162,
+          "per_class": {
+            "差": {
+              "precision": 0.6878,
+              "recall": 0.693,
+              "f1": 0.6904,
+              "support": 798
+            },
+            "中": {
+              "precision": 0.5713,
+              "recall": 0.5785,
+              "f1": 0.5749,
+              "support": 1357
+            },
+            "良": {
+              "precision": 0.6036,
+              "recall": 0.5912,
+              "f1": 0.5973,
+              "support": 1365
+            },
+            "优": {
+              "precision": 0.5968,
+              "recall": 0.6022,
+              "f1": 0.5995,
+              "support": 558
+            }
+          },
+          "nll": 0.842,
+          "brier": 0.5093,
+          "ece": 0.0422,
+          "mean_confidence": 0.6031,
+          "entropy": 0.8518,
+          "ordinal_mae": 0.4066,
+          "ordinal_exact": 0.6084,
+          "ordinal_adjacent": 0.3767,
+          "ordinal_far": 0.015,
+          "prediction_counts": {
+            "差": 804,
+            "中": 1374,
+            "良": 1337,
+            "优": 563
+          }
+        },
+        "best_epoch": 23,
+        "training_seconds": 8.96
+      }
+    },
+    "summary": {
+      "accuracy": {
+        "mean": 0.6093,
+        "std": 0.0009
+      },
+      "macro_f1": {
+        "mean": 0.6159,
+        "std": 0.0007
+      },
+      "weighted_f1": {
+        "mean": 0.6091,
+        "std": 0.0009
+      }
+    },
+    "deployment_seed": 3407
+  },
+  "calibration": {
+    "temperature": 1.0,
+    "fitted_on": "calibration half of validation students",
+    "n_calibration": 2006,
+    "n_selection": 2072,
+    "before": {
+      "ece": 0.0272,
+      "nll": 0.8375,
+      "brier": 0.5058,
+      "mean_confidence": 0.6037
+    },
+    "after": {
+      "ece": 0.0272,
+      "nll": 0.8375,
+      "brier": 0.5058,
+      "mean_confidence": 0.6037
+    },
+    "adopted": false
+  },
+  "cutoff_robustness": {
+    "0.2": {
+      "n": 4064,
+      "selected_model": {
+        "accuracy": 0.362,
+        "macro_f1": 0.2732,
+        "weighted_f1": 0.3156,
+        "macro_precision": 0.5448,
+        "macro_recall": 0.31,
+        "per_class_f1": {
+          "0": 0.3098,
+          "1": 0.4606,
+          "2": 0.3014,
+          "3": 0.0211
+        },
+        "confusion_matrix": [
+          [
+            244,
+            523,
+            4,
+            0
+          ],
+          [
+            317,
+            924,
+            74,
+            0
+          ],
+          [
+            194,
+            923,
+            297,
+            0
+          ],
+          [
+            49,
+            327,
+            182,
+            6
+          ]
+        ],
+        "balanced_accuracy": 0.31,
+        "per_class": {
+          "差": {
+            "precision": 0.3035,
+            "recall": 0.3165,
+            "f1": 0.3098,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.3426,
+            "recall": 0.7027,
+            "f1": 0.4606,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5332,
+            "recall": 0.21,
+            "f1": 0.3014,
+            "support": 1414
+          },
+          "优": {
+            "precision": 1.0,
+            "recall": 0.0106,
+            "f1": 0.0211,
+            "support": 564
+          }
+        },
+        "nll": 1.4938,
+        "brier": 0.767,
+        "ece": 0.2231,
+        "mean_confidence": 0.585,
+        "entropy": 0.9056,
+        "ordinal_mae": 0.7913,
+        "ordinal_exact": 0.362,
+        "ordinal_adjacent": 0.4968,
+        "ordinal_far": 0.1412,
+        "prediction_counts": {
+          "差": 804,
+          "中": 2697,
+          "良": 557,
+          "优": 6
+        }
+      }
+    },
+    "0.4": {
+      "n": 4064,
+      "selected_model": {
+        "accuracy": 0.548,
+        "macro_f1": 0.5396,
+        "weighted_f1": 0.5414,
+        "macro_precision": 0.5473,
+        "macro_recall": 0.5469,
+        "per_class_f1": {
+          "0": 0.6782,
+          "1": 0.5185,
+          "2": 0.5334,
+          "3": 0.4281
+        },
+        "confusion_matrix": [
+          [
+            607,
+            154,
+            10,
+            0
+          ],
+          [
+            345,
+            702,
+            259,
+            9
+          ],
+          [
+            65,
+            459,
+            714,
+            176
+          ],
+          [
+            2,
+            78,
+            280,
+            204
+          ]
+        ],
+        "balanced_accuracy": 0.5469,
+        "per_class": {
+          "差": {
+            "precision": 0.5957,
+            "recall": 0.7873,
+            "f1": 0.6782,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.5039,
+            "recall": 0.5338,
+            "f1": 0.5185,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5653,
+            "recall": 0.505,
+            "f1": 0.5334,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.5244,
+            "recall": 0.3617,
+            "f1": 0.4281,
+            "support": 564
+          }
+        },
+        "nll": 0.98,
+        "brier": 0.5704,
+        "ece": 0.0588,
+        "mean_confidence": 0.6068,
+        "entropy": 0.8531,
+        "ordinal_mae": 0.4929,
+        "ordinal_exact": 0.548,
+        "ordinal_adjacent": 0.4117,
+        "ordinal_far": 0.0404,
+        "prediction_counts": {
+          "差": 1019,
+          "中": 1393,
+          "良": 1263,
+          "优": 389
+        }
+      }
+    },
+    "0.6": {
+      "n": 4064,
+      "selected_model": {
+        "accuracy": 0.6095,
+        "macro_f1": 0.6134,
+        "weighted_f1": 0.6086,
+        "macro_precision": 0.6164,
+        "macro_recall": 0.6116,
+        "per_class_f1": {
+          "0": 0.7389,
+          "1": 0.569,
+          "2": 0.5992,
+          "3": 0.5465
+        },
+        "confusion_matrix": [
+          [
+            576,
+            184,
+            10,
+            1
+          ],
+          [
+            198,
+            722,
+            385,
+            10
+          ],
+          [
+            14,
+            303,
+            882,
+            215
+          ],
+          [
+            0,
+            14,
+            253,
+            297
+          ]
+        ],
+        "balanced_accuracy": 0.6116,
+        "per_class": {
+          "差": {
+            "precision": 0.731,
+            "recall": 0.7471,
+            "f1": 0.7389,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.5904,
+            "recall": 0.549,
+            "f1": 0.569,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5765,
+            "recall": 0.6238,
+            "f1": 0.5992,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.5679,
+            "recall": 0.5266,
+            "f1": 0.5465,
+            "support": 564
+          }
+        },
+        "nll": 0.8353,
+        "brier": 0.5038,
+        "ece": 0.024,
+        "mean_confidence": 0.6016,
+        "entropy": 0.8547,
+        "ordinal_mae": 0.4028,
+        "ordinal_exact": 0.6095,
+        "ordinal_adjacent": 0.3784,
+        "ordinal_far": 0.0121,
+        "prediction_counts": {
+          "差": 788,
+          "中": 1223,
+          "良": 1530,
+          "优": 523
+        }
+      }
+    },
+    "0.8": {
+      "n": 4064,
+      "selected_model": {
+        "accuracy": 0.6353,
+        "macro_f1": 0.64,
+        "weighted_f1": 0.6342,
+        "macro_precision": 0.6555,
+        "macro_recall": 0.631,
+        "per_class_f1": {
+          "0": 0.7244,
+          "1": 0.5707,
+          "2": 0.6528,
+          "3": 0.6119
+        },
+        "confusion_matrix": [
+          [
+            527,
+            229,
+            15,
+            0
+          ],
+          [
+            151,
+            704,
+            453,
+            7
+          ],
+          [
+            6,
+            212,
+            1023,
+            173
+          ],
+          [
+            0,
+            7,
+            229,
+            328
+          ]
+        ],
+        "balanced_accuracy": 0.631,
+        "per_class": {
+          "差": {
+            "precision": 0.7705,
+            "recall": 0.6835,
+            "f1": 0.7244,
+            "support": 771
+          },
+          "中": {
+            "precision": 0.6111,
+            "recall": 0.5354,
+            "f1": 0.5707,
+            "support": 1315
+          },
+          "良": {
+            "precision": 0.5948,
+            "recall": 0.7235,
+            "f1": 0.6528,
+            "support": 1414
+          },
+          "优": {
+            "precision": 0.6457,
+            "recall": 0.5816,
+            "f1": 0.6119,
+            "support": 564
+          }
+        },
+        "nll": 0.784,
+        "brier": 0.4729,
+        "ece": 0.0385,
+        "mean_confidence": 0.5968,
+        "entropy": 0.8638,
+        "ordinal_mae": 0.3733,
+        "ordinal_exact": 0.6353,
+        "ordinal_adjacent": 0.3561,
+        "ordinal_far": 0.0086,
+        "prediction_counts": {
+          "差": 684,
+          "中": 1152,
+          "良": 1720,
+          "优": 508
+        }
+      }
+    }
+  },
+  "reliability_curve": {
+    "before": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "count": 718,
+        "accuracy": 0.4861,
+        "confidence": 0.4753
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "count": 1771,
+        "accuracy": 0.5855,
+        "confidence": 0.5506
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "count": 881,
+        "accuracy": 0.63,
+        "confidence": 0.6387
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "count": 309,
+        "accuracy": 0.6731,
+        "confidence": 0.7474
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "count": 257,
+        "accuracy": 0.8093,
+        "confidence": 0.8457
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "count": 142,
+        "accuracy": 0.9366,
+        "confidence": 0.9459
+      }
+    ],
+    "after": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "count": 0,
+        "accuracy": null,
+        "confidence": null
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "count": 718,
+        "accuracy": 0.4861,
+        "confidence": 0.4753
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "count": 1771,
+        "accuracy": 0.5855,
+        "confidence": 0.5506
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "count": 881,
+        "accuracy": 0.63,
+        "confidence": 0.6387
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "count": 309,
+        "accuracy": 0.6731,
+        "confidence": 0.7474
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "count": 257,
+        "accuracy": 0.8093,
+        "confidence": 0.8457
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "count": 142,
+        "accuracy": 0.9366,
+        "confidence": 0.9459
+      }
+    ]
+  },
+  "cpu_latency_ms_batch1": 0.0488,
+  "weight_bytes": 10640
+}

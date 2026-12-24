@@ -1,0 +1,182 @@
+{
+  "data_source": "synthetic",
+  "data_tag": "SYNTHETIC_EDUCATIONAL_DATA",
+  "test": {
+    "accuracy": 0.4781,
+    "macro_f1": 0.4052,
+    "weighted_f1": 0.5068,
+    "macro_precision": 0.4084,
+    "macro_recall": 0.5705,
+    "per_class_f1": {
+      "0": 0.4224,
+      "1": 0.5472,
+      "2": 0.484,
+      "3": 0.1671
+    },
+    "confusion_matrix": [
+      [
+        200,
+        68,
+        11,
+        0
+      ],
+      [
+        428,
+        658,
+        322,
+        72
+      ],
+      [
+        40,
+        196,
+        386,
+        241
+      ],
+      [
+        0,
+        3,
+        13,
+        33
+      ]
+    ]
+  },
+  "baselines": {
+    "MajorityClass": {
+      "accuracy": 0.5541,
+      "macro_f1": 0.1783,
+      "weighted_f1": 0.3951,
+      "macro_precision": 0.1385,
+      "macro_recall": 0.25,
+      "per_class_f1": {
+        "0": 0.0,
+        "1": 0.7131,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "confusion_matrix": [
+        [
+          0,
+          279,
+          0,
+          0
+        ],
+        [
+          0,
+          1480,
+          0,
+          0
+        ],
+        [
+          0,
+          863,
+          0,
+          0
+        ],
+        [
+          0,
+          49,
+          0,
+          0
+        ]
+      ],
+      "majority_class": 1
+    },
+    "LogisticRegression": {
+      "accuracy": 0.6574,
+      "macro_f1": 0.4018,
+      "weighted_f1": 0.6268,
+      "macro_precision": 0.7385,
+      "macro_recall": 0.3875,
+      "per_class_f1": {
+        "0": 0.2346,
+        "1": 0.7405,
+        "2": 0.5921,
+        "3": 0.04
+      },
+      "confusion_matrix": [
+        [
+          40,
+          238,
+          1,
+          0
+        ],
+        [
+          22,
+          1244,
+          214,
+          0
+        ],
+        [
+          0,
+          392,
+          471,
+          0
+        ],
+        [
+          0,
+          6,
+          42,
+          1
+        ]
+      ],
+      "model": "LogisticRegression"
+    },
+    "MLP": {
+      "accuracy": 0.4781,
+      "macro_f1": 0.4052,
+      "weighted_f1": 0.5068,
+      "macro_precision": 0.4084,
+      "macro_recall": 0.5705,
+      "per_class_f1": {
+        "0": 0.4224,
+        "1": 0.5472,
+        "2": 0.484,
+        "3": 0.1671
+      },
+      "confusion_matrix": [
+        [
+          200,
+          68,
+          11,
+          0
+        ],
+        [
+          428,
+          658,
+          322,
+          72
+        ],
+        [
+          40,
+          196,
+          386,
+          241
+        ],
+        [
+          0,
+          3,
+          13,
+          33
+        ]
+      ]
+    }
+  },
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.3798,
+  "parameters": 2660,
+  "weight_bytes": 13064,
+  "training_seconds": 3.46,
+  "device": "cuda:0",
+  "epochs_ran": 11,
+  "split_sizes": {
+    "train": 12638,
+    "val": 2740,
+    "test": 2671
+  },
+  "class_counts": {
+    "0": 1629,
+    "1": 10130,
+    "2": 5968,
+    "3": 322
+  }
+}

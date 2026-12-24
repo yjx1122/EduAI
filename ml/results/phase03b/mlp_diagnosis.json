@@ -1,0 +1,1986 @@
+{
+  "feature_consistency": {
+    "feature_names": [
+      "total_effective_minutes",
+      "recent_7d_minutes",
+      "completed_chapter_ratio",
+      "active_days_14d",
+      "assignment_submission_rate",
+      "graded_assignment_mean_score"
+    ],
+    "offline_raw": {
+      "total_effective_minutes": 25.5,
+      "recent_7d_minutes": 25.5,
+      "completed_chapter_ratio": 0.25,
+      "active_days_14d": 3.0,
+      "assignment_submission_rate": 0.5,
+      "graded_assignment_mean_score": 0.8
+    },
+    "online_raw": {
+      "total_effective_minutes": 25.5,
+      "recent_7d_minutes": 25.5,
+      "completed_chapter_ratio": 0.25,
+      "active_days_14d": 3.0,
+      "assignment_submission_rate": 0.5,
+      "graded_assignment_mean_score": 0.8
+    },
+    "offline_scaled": [
+      -1.286481,
+      -0.179627,
+      140.520239,
+      0.740507,
+      0.344447,
+      1.623127
+    ],
+    "online_scaled": [
+      -1.286481,
+      -0.179627,
+      140.520239,
+      0.740507,
+      0.344447,
+      1.623127
+    ],
+    "max_abs_diff_raw": 0.0,
+    "max_abs_diff_scaled": 0.0
+  },
+  "training_distribution": {
+    "class_counts": {
+      "差": 1629,
+      "中": 10130,
+      "良": 5968,
+      "优": 322
+    },
+    "features": {
+      "total_effective_minutes": {
+        "missing": 0,
+        "median_impute": 142.10000000000002,
+        "mean_after_fit": 166.25590995410667,
+        "std_after_fit": 109.41157528026109,
+        "min_observed": 0.0,
+        "max_observed": 1012.3
+      },
+      "recent_7d_minutes": {
+        "missing": 0,
+        "median_impute": 20.49,
+        "mean_after_fit": 32.73361370470011,
+        "std_after_fit": 40.270113640761245,
+        "min_observed": 0.0,
+        "max_observed": 381.26
+      },
+      "completed_chapter_ratio": {
+        "missing": 0,
+        "median_impute": 0.0,
+        "mean_after_fit": 1.5825288811520813e-05,
+        "std_after_fit": 0.001778990534696066,
+        "min_observed": 0.0,
+        "max_observed": 0.2
+      },
+      "active_days_14d": {
+        "missing": 0,
+        "median_impute": 2.0,
+        "mean_after_fit": 2.0257952207627787,
+        "std_after_fit": 1.3155909149330165,
+        "min_observed": 0.0,
+        "max_observed": 8.0
+      },
+      "assignment_submission_rate": {
+        "missing": 0,
+        "median_impute": 0.5,
+        "mean_after_fit": 0.41679854407342937,
+        "std_after_fit": 0.24155111937996698,
+        "min_observed": 0.0,
+        "max_observed": 0.75
+      },
+      "graded_assignment_mean_score": {
+        "missing": 2250,
+        "median_impute": 0.607,
+        "mean_after_fit": 0.6050085852191802,
+        "std_after_fit": 0.12013319009647365,
+        "min_observed": 0.077,
+        "max_observed": 1.0
+      }
+    }
+  },
+  "online_distribution": {
+    "total_student_course_pairs": 115,
+    "valid_predictions": 89,
+    "insufficient_or_blocked": 26,
+    "level_counts": {
+      "中": 89
+    },
+    "confidence": {
+      "mean": 0.9984,
+      "median": 1.0,
+      "p95": 1.0,
+      "max": 1.0,
+      "min": 0.9789
+    },
+    "share_confidence_gt_0_99": 0.9213,
+    "feature_ranges_online": {
+      "total_effective_minutes": {
+        "mean": 308.7858,
+        "median": 307.87,
+        "p95": 428.952,
+        "max": 511.87,
+        "min": 144.02
+      },
+      "recent_7d_minutes": {
+        "mean": 20.9358,
+        "median": 13.48,
+        "p95": 69.89,
+        "max": 121.52,
+        "min": 0.0
+      },
+      "completed_chapter_ratio": {
+        "mean": 0.4591,
+        "median": 0.4286,
+        "p95": 0.8571,
+        "max": 0.8571,
+        "min": 0.1429
+      },
+      "active_days_14d": {
+        "mean": 5.4944,
+        "median": 6.0,
+        "p95": 8.0,
+        "max": 9.0,
+        "min": 1.0
+      },
+      "assignment_submission_rate": {
+        "mean": 0.2753,
+        "median": 0.5,
+        "p95": 0.5,
+        "max": 1.0,
+        "min": 0.0
+      },
+      "graded_assignment_mean_score": {
+        "mean": 0.8014,
+        "median": 0.79,
+        "p95": 0.966,
+        "max": 0.98,
+        "min": 0.65
+      }
+    },
+    "details": [
+      {
+        "student": "student",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 188.82,
+          "recent_7d_minutes": 40.68,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.88
+        }
+      },
+      {
+        "student": "student",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 251.38,
+          "recent_7d_minutes": 37.33,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9999,
+        "features": {
+          "total_effective_minutes": 511.87,
+          "recent_7d_minutes": 27.82,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 493.12,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9974,
+        "features": {
+          "total_effective_minutes": 434.5,
+          "recent_7d_minutes": 27.97,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student",
+        "course_id": 3,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 246.67,
+          "recent_7d_minutes": 9.88,
+          "completed_chapter_ratio": 1.0,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.92
+        }
+      },
+      {
+        "student": "student",
+        "course_id": 12,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 0.03,
+          "recent_7d_minutes": 0.03,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 1.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student",
+        "course_id": 13,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 0.0,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 0.0,
+          "assignment_submission_rate": null,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student01",
+        "course_id": 9,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 210.12,
+          "recent_7d_minutes": 18.82,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 2.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.86
+        }
+      },
+      {
+        "student": "student01",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 389.2,
+          "recent_7d_minutes": 44.68,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.95
+        }
+      },
+      {
+        "student": "student01",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 212.85,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student01",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9848,
+        "features": {
+          "total_effective_minutes": 285.77,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student02",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9998,
+        "features": {
+          "total_effective_minutes": 391.58,
+          "recent_7d_minutes": 44.03,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 8.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student02",
+        "course_id": 6,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 306.0,
+          "recent_7d_minutes": 3.03,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.72
+        }
+      },
+      {
+        "student": "student02",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 334.7,
+          "recent_7d_minutes": 3.98,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 8.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student03",
+        "course_id": 7,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 260.98,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student03",
+        "course_id": 8,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 254.42,
+          "recent_7d_minutes": 26.43,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student03",
+        "course_id": 4,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9954,
+        "features": {
+          "total_effective_minutes": 252.07,
+          "recent_7d_minutes": 53.35,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student04",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 418.67,
+          "recent_7d_minutes": 2.97,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student04",
+        "course_id": 8,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9999,
+        "features": {
+          "total_effective_minutes": 230.63,
+          "recent_7d_minutes": 8.43,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 1.0,
+          "graded_assignment_mean_score": 0.65
+        }
+      },
+      {
+        "student": "student04",
+        "course_id": 3,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 414.37,
+          "recent_7d_minutes": 35.7,
+          "completed_chapter_ratio": 1.0,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.81
+        }
+      },
+      {
+        "student": "student04",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 416.05,
+          "recent_7d_minutes": 23.83,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student04",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9996,
+        "features": {
+          "total_effective_minutes": 264.47,
+          "recent_7d_minutes": 16.22,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 9.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student05",
+        "course_id": 4,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 396.63,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.68
+        }
+      },
+      {
+        "student": "student05",
+        "course_id": 5,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 307.87,
+          "recent_7d_minutes": 10.1,
+          "completed_chapter_ratio": 0.8571,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student05",
+        "course_id": 8,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 295.78,
+          "recent_7d_minutes": 4.88,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student06",
+        "course_id": 5,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 330.1,
+          "recent_7d_minutes": 37.32,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.82
+        }
+      },
+      {
+        "student": "student06",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 372.87,
+          "recent_7d_minutes": 18.4,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student06",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9888,
+        "features": {
+          "total_effective_minutes": 211.73,
+          "recent_7d_minutes": 55.4,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student06",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9903,
+        "features": {
+          "total_effective_minutes": 214.0,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student07",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 420.42,
+          "recent_7d_minutes": 41.08,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.74
+        }
+      },
+      {
+        "student": "student07",
+        "course_id": 10,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 153.42,
+          "recent_7d_minutes": 10.15,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.89
+        }
+      },
+      {
+        "student": "student07",
+        "course_id": 5,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9994,
+        "features": {
+          "total_effective_minutes": 371.73,
+          "recent_7d_minutes": 21.68,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.83
+        }
+      },
+      {
+        "student": "student07",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9983,
+        "features": {
+          "total_effective_minutes": 218.07,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.94
+        }
+      },
+      {
+        "student": "student08",
+        "course_id": 8,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 384.87,
+          "recent_7d_minutes": 13.48,
+          "completed_chapter_ratio": 0.8571,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student08",
+        "course_id": 10,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 391.32,
+          "recent_7d_minutes": 37.58,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 8.0,
+          "assignment_submission_rate": 1.0,
+          "graded_assignment_mean_score": 0.67
+        }
+      },
+      {
+        "student": "student08",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.999,
+        "features": {
+          "total_effective_minutes": 184.35,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 1.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student08",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 443.47,
+          "recent_7d_minutes": 14.48,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.75
+        }
+      },
+      {
+        "student": "student09",
+        "course_id": 5,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 280.53,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 2.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student09",
+        "course_id": 3,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 299.42,
+          "recent_7d_minutes": 15.27,
+          "completed_chapter_ratio": 1.0,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student09",
+        "course_id": 12,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 230.73,
+          "recent_7d_minutes": 36.7,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student10",
+        "course_id": 8,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 318.4,
+          "recent_7d_minutes": 25.53,
+          "completed_chapter_ratio": 0.8571,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student10",
+        "course_id": 6,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 321.05,
+          "recent_7d_minutes": 26.97,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.65
+        }
+      },
+      {
+        "student": "student10",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 373.93,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student11",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 273.05,
+          "recent_7d_minutes": 11.82,
+          "completed_chapter_ratio": 0.8571,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student11",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9996,
+        "features": {
+          "total_effective_minutes": 232.95,
+          "recent_7d_minutes": 34.58,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 8.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student11",
+        "course_id": 8,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 185.42,
+          "recent_7d_minutes": 19.7,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student12",
+        "course_id": 9,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 244.0,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.88
+        }
+      },
+      {
+        "student": "student12",
+        "course_id": 6,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9869,
+        "features": {
+          "total_effective_minutes": 233.45,
+          "recent_7d_minutes": 33.77,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student12",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 242.88,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student12",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 207.58,
+          "recent_7d_minutes": 39.2,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student12",
+        "course_id": 4,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 163.77,
+          "recent_7d_minutes": 6.62,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student13",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 321.88,
+          "recent_7d_minutes": 17.08,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.73
+        }
+      },
+      {
+        "student": "student13",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 301.1,
+          "recent_7d_minutes": 81.73,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student13",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 419.83,
+          "recent_7d_minutes": 26.52,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.79
+        }
+      },
+      {
+        "student": "student13",
+        "course_id": 5,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 341.45,
+          "recent_7d_minutes": 1.4,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student14",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 327.8,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.8571,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student14",
+        "course_id": 4,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 249.72,
+          "recent_7d_minutes": 11.28,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.76
+        }
+      },
+      {
+        "student": "student14",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 488.95,
+          "recent_7d_minutes": 57.8,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 9.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student15",
+        "course_id": 11,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 406.25,
+          "recent_7d_minutes": 42.88,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student15",
+        "course_id": 10,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 144.02,
+          "recent_7d_minutes": 17.67,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student15",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 251.95,
+          "recent_7d_minutes": 25.35,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.83
+        }
+      },
+      {
+        "student": "student16",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9999,
+        "features": {
+          "total_effective_minutes": 420.63,
+          "recent_7d_minutes": 15.33,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student16",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9992,
+        "features": {
+          "total_effective_minutes": 302.72,
+          "recent_7d_minutes": 9.52,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.74
+        }
+      },
+      {
+        "student": "student16",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 333.03,
+          "recent_7d_minutes": 12.83,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.84
+        }
+      },
+      {
+        "student": "student16",
+        "course_id": 6,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 206.77,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student16",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 324.12,
+          "recent_7d_minutes": 21.35,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.87
+        }
+      },
+      {
+        "student": "student17",
+        "course_id": 7,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 299.78,
+          "recent_7d_minutes": 14.67,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student17",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 310.43,
+          "recent_7d_minutes": 35.25,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student17",
+        "course_id": 4,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 414.03,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student18",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 283.7,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.97
+        }
+      },
+      {
+        "student": "student18",
+        "course_id": 3,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 336.7,
+          "recent_7d_minutes": 28.93,
+          "completed_chapter_ratio": 1.0,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student18",
+        "course_id": 6,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 308.42,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student19",
+        "course_id": 3,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 377.23,
+          "recent_7d_minutes": 28.07,
+          "completed_chapter_ratio": 1.0,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student19",
+        "course_id": 5,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 401.78,
+          "recent_7d_minutes": 22.08,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student19",
+        "course_id": 10,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 200.15,
+          "recent_7d_minutes": 20.2,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.69
+        }
+      },
+      {
+        "student": "student20",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 335.58,
+          "recent_7d_minutes": 26.45,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student20",
+        "course_id": 3,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 275.58,
+          "recent_7d_minutes": 9.9,
+          "completed_chapter_ratio": 1.0,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.87
+        }
+      },
+      {
+        "student": "student20",
+        "course_id": 5,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 174.45,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student21",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 386.52,
+          "recent_7d_minutes": 1.73,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student21",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 360.2,
+          "recent_7d_minutes": 46.07,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student21",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9979,
+        "features": {
+          "total_effective_minutes": 220.22,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 2.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.71
+        }
+      },
+      {
+        "student": "student21",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 235.98,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student22",
+        "course_id": 7,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 400.77,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student22",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9789,
+        "features": {
+          "total_effective_minutes": 211.98,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student22",
+        "course_id": 2,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 375.75,
+          "recent_7d_minutes": 53.12,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.98
+        }
+      },
+      {
+        "student": "student23",
+        "course_id": 3,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 345.85,
+          "recent_7d_minutes": 48.85,
+          "completed_chapter_ratio": 1.0,
+          "active_days_14d": 9.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student23",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 256.52,
+          "recent_7d_minutes": 5.78,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student23",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.981,
+        "features": {
+          "total_effective_minutes": 201.42,
+          "recent_7d_minutes": 8.92,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student23",
+        "course_id": 8,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 194.67,
+          "recent_7d_minutes": 23.3,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student23",
+        "course_id": 10,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.989,
+        "features": {
+          "total_effective_minutes": 335.98,
+          "recent_7d_minutes": 10.23,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student24",
+        "course_id": 2,
+        "reason": "official_grade_published",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 363.97,
+          "recent_7d_minutes": 27.0,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student24",
+        "course_id": 4,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 413.95,
+          "recent_7d_minutes": 25.87,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student24",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9995,
+        "features": {
+          "total_effective_minutes": 305.05,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student24",
+        "course_id": 12,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 218.63,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.83
+        }
+      },
+      {
+        "student": "student24",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 376.08,
+          "recent_7d_minutes": 29.83,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 1.0,
+          "graded_assignment_mean_score": 0.73
+        }
+      },
+      {
+        "student": "student25",
+        "course_id": 7,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9992,
+        "features": {
+          "total_effective_minutes": 178.25,
+          "recent_7d_minutes": 5.15,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student25",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 268.58,
+          "recent_7d_minutes": 5.13,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 1.0,
+          "graded_assignment_mean_score": 0.68
+        }
+      },
+      {
+        "student": "student25",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 291.25,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student25",
+        "course_id": 4,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9933,
+        "features": {
+          "total_effective_minutes": 392.68,
+          "recent_7d_minutes": 29.02,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student26",
+        "course_id": 10,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 361.02,
+          "recent_7d_minutes": 82.8,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student26",
+        "course_id": 12,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 307.52,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student26",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 206.12,
+          "recent_7d_minutes": 2.02,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student26",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 416.53,
+          "recent_7d_minutes": 67.13,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.84
+        }
+      },
+      {
+        "student": "student27",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 340.27,
+          "recent_7d_minutes": 1.48,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 4.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.74
+        }
+      },
+      {
+        "student": "student27",
+        "course_id": 5,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 262.02,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.8571,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student27",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9993,
+        "features": {
+          "total_effective_minutes": 282.82,
+          "recent_7d_minutes": 0.0,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.88
+        }
+      },
+      {
+        "student": "student28",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 394.6,
+          "recent_7d_minutes": 5.1,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student28",
+        "course_id": 5,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 415.87,
+          "recent_7d_minutes": 2.23,
+          "completed_chapter_ratio": 0.4286,
+          "active_days_14d": 7.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student28",
+        "course_id": 11,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9876,
+        "features": {
+          "total_effective_minutes": 150.68,
+          "recent_7d_minutes": 71.73,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student29",
+        "course_id": 9,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 383.48,
+          "recent_7d_minutes": 121.52,
+          "completed_chapter_ratio": 0.5714,
+          "active_days_14d": 9.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student29",
+        "course_id": 8,
+        "reason": "insufficient_data",
+        "level": null,
+        "confidence": null,
+        "features": {
+          "total_effective_minutes": 246.05,
+          "recent_7d_minutes": 36.18,
+          "completed_chapter_ratio": 0.0,
+          "active_days_14d": 3.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.93
+        }
+      },
+      {
+        "student": "student29",
+        "course_id": 10,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9998,
+        "features": {
+          "total_effective_minutes": 357.37,
+          "recent_7d_minutes": 54.77,
+          "completed_chapter_ratio": 0.2857,
+          "active_days_14d": 8.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      },
+      {
+        "student": "student29",
+        "course_id": 4,
+        "reason": null,
+        "level": 1,
+        "confidence": 0.9968,
+        "features": {
+          "total_effective_minutes": 259.83,
+          "recent_7d_minutes": 22.43,
+          "completed_chapter_ratio": 0.1429,
+          "active_days_14d": 6.0,
+          "assignment_submission_rate": 0.5,
+          "graded_assignment_mean_score": 0.96
+        }
+      },
+      {
+        "student": "student29",
+        "course_id": 1,
+        "reason": null,
+        "level": 1,
+        "confidence": 1.0,
+        "features": {
+          "total_effective_minutes": 352.02,
+          "recent_7d_minutes": 73.58,
+          "completed_chapter_ratio": 0.7143,
+          "active_days_14d": 5.0,
+          "assignment_submission_rate": 0.0,
+          "graded_assignment_mean_score": null
+        }
+      }
+    ]
+  },
+  "saturation": {
+    "samples": {
+      "centered_train_mean": {
+        "scaled_input": [
+          -1.5195,
+          -0.8129,
+          -0.0089,
+          -1.5398,
+          -1.7255,
+          -5.0361
+        ],
+        "logits_raw": [
+          8.878294944763184,
+          5.365724563598633,
+          -0.865035355091095,
+          -9.863592147827148
+        ],
+        "probabilities_raw": [
+          0.9709879755973816,
+          0.028955023735761642,
+          5.69822259421926e-05,
+          7.042326277684197e-09
+        ],
+        "top1_minus_top2_logit": 3.512570381164551
+      },
+      "one_std_above_ratio": {
+        "scaled_input": [
+          -1.5195,
+          -0.8129,
+          562.1076,
+          -1.5398,
+          -1.7255,
+          -5.0361
+        ],
+        "logits_raw": [
+          95.65660858154297,
+          110.35698699951172,
+          12.368156433105469,
+          -123.51404571533203
+        ],
+        "probabilities_raw": [
+          4.127685713228857e-07,
+          0.9999996423721313,
+          2.7745709593631378e-43,
+          0.0
+        ],
+        "top1_minus_top2_logit": 14.70037841796875
+      },
+      "high_engagement": {
+        "scaled_input": [
+          -1.5104,
+          -0.788,
+          562.1076,
+          -0.7797,
+          2.4144,
+          3.2879
+        ],
+        "logits_raw": [
+          71.35918426513672,
+          101.6187515258789,
+          19.046253204345703,
+          -102.05973052978516
+        ],
+        "probabilities_raw": [
+          7.218332783711853e-14,
+          1.0,
+          1.3779113534746216e-36,
+          0.0
+        ],
+        "top1_minus_top2_logit": 30.259567260742188
+      }
+    },
+    "train_logit_margin": {
+      "mean": 0.4248,
+      "median": 0.3625,
+      "p95": 1.0492,
+      "max": 4.9089,
+      "min": 0.0
+    },
+    "train_share_margin_gt_5": 0.0,
+    "weight_norm": 12.634
+  },
+  "training_strategy": {
+    "loss": "CrossEntropyLoss",
+    "class_weight_used": true,
+    "class_weight_formula": "counts.sum() / (counts * n_classes)  (逆频率)",
+    "weighted_random_sampler": false,
+    "resampling": false,
+    "optimizer": "Adam",
+    "weight_decay": 0.001,
+    "dropout": 0.2,
+    "early_stopping": "验证集 Macro-F1，patience=5",
+    "best_model_criterion": "validation macro_f1",
+    "double_compensation": false
+  }
+}

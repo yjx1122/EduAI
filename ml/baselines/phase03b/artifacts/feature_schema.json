@@ -1,0 +1,22 @@
+{
+  "history_feature_names": [
+    "cat_log_share_0",
+    "cat_log_share_1",
+    "cat_log_share_2",
+    "cat_log_share_3",
+    "cat_log_share_4",
+    "cat_log_share_5",
+    "cat_minutes_share_0",
+    "cat_minutes_share_1",
+    "cat_minutes_share_2",
+    "cat_minutes_share_3",
+    "cat_minutes_share_4",
+    "cat_minutes_share_5",
+    "history_completion_ratio",
+    "history_activity_level"
+  ],
+  "history_window": 50,
+  "course_categories": 6,
+  "n_users": 2000,
+  "n_items": 60
+}

@@ -1,0 +1,8 @@
+boundary_item,min_invalid,min_valid,max_valid,max_invalid,actual_result
+course_id 下限,0,1,—,负数(-5),"0 → 422；1 → 200；-5 → 422"
+course_id 类型,非整数(abc),整数,"整数",缺失参数,"abc → 422；缺少参数 → 422"
+有效学习行为条数,9,10,"无上限（本用例只测下边界）",-,"9 → insufficient_data；10 → 正常预测（良 0.5668）"
+章节完成率,0.0,> 0,1.0,-,"完成率 0（12 条行为）→ insufficient_data；> 0 → 正常预测"
+近 7 天学习分钟（C2 阈值）,59.9,60.0,-,-,"判定规则为 < 60 才触发，60.0 不触发（见 decision_table.csv）"
+已批改作业均分（C3 阈值）,0.599,0.6,-,-,"判定规则为 < 0.6 才触发，0.6 不触发（见 decision_table.csv）"
+预测置信度（C4 阈值）,0.499,0.5,-,-,"判定规则为 < 0.5 才触发，0.5 不触发（见 decision_table.csv）"

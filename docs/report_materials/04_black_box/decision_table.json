@@ -1,0 +1,273 @@
+[
+ {
+  "C1": false,
+  "C2": false,
+  "C3": false,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": false
+  },
+  "triggered": [],
+  "advice_count": 1
+ },
+ {
+  "C1": false,
+  "C2": false,
+  "C3": false,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C4_confidence_low"
+  ],
+  "advice_count": 1
+ },
+ {
+  "C1": false,
+  "C2": false,
+  "C3": true,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": false
+  },
+  "triggered": [
+   "C3_homework_score_low"
+  ],
+  "advice_count": 2
+ },
+ {
+  "C1": false,
+  "C2": false,
+  "C3": true,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C3_homework_score_low",
+   "C4_confidence_low"
+  ],
+  "advice_count": 2
+ },
+ {
+  "C1": false,
+  "C2": true,
+  "C3": false,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": false
+  },
+  "triggered": [
+   "C2_weekly_minutes_low"
+  ],
+  "advice_count": 2
+ },
+ {
+  "C1": false,
+  "C2": true,
+  "C3": false,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C2_weekly_minutes_low",
+   "C4_confidence_low"
+  ],
+  "advice_count": 2
+ },
+ {
+  "C1": false,
+  "C2": true,
+  "C3": true,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": false
+  },
+  "triggered": [
+   "C2_weekly_minutes_low",
+   "C3_homework_score_low"
+  ],
+  "advice_count": 3
+ },
+ {
+  "C1": false,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": false,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C2_weekly_minutes_low",
+   "C3_homework_score_low",
+   "C4_confidence_low"
+  ],
+  "advice_count": 3
+ },
+ {
+  "C1": true,
+  "C2": false,
+  "C3": false,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": false
+  },
+  "triggered": [
+   "C1_chapter_ratio_low"
+  ],
+  "advice_count": 2
+ },
+ {
+  "C1": true,
+  "C2": false,
+  "C3": false,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C1_chapter_ratio_low",
+   "C4_confidence_low"
+  ],
+  "advice_count": 2
+ },
+ {
+  "C1": true,
+  "C2": false,
+  "C3": true,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": false
+  },
+  "triggered": [
+   "C1_chapter_ratio_low",
+   "C3_homework_score_low"
+  ],
+  "advice_count": 3
+ },
+ {
+  "C1": true,
+  "C2": false,
+  "C3": true,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": false,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C1_chapter_ratio_low",
+   "C3_homework_score_low",
+   "C4_confidence_low"
+  ],
+  "advice_count": 3
+ },
+ {
+  "C1": true,
+  "C2": true,
+  "C3": false,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": false
+  },
+  "triggered": [
+   "C1_chapter_ratio_low",
+   "C2_weekly_minutes_low"
+  ],
+  "advice_count": 3
+ },
+ {
+  "C1": true,
+  "C2": true,
+  "C3": false,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": false,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C1_chapter_ratio_low",
+   "C2_weekly_minutes_low",
+   "C4_confidence_low"
+  ],
+  "advice_count": 3
+ },
+ {
+  "C1": true,
+  "C2": true,
+  "C3": true,
+  "C4": false,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": false
+  },
+  "triggered": [
+   "C1_chapter_ratio_low",
+   "C2_weekly_minutes_low",
+   "C3_homework_score_low"
+  ],
+  "advice_count": 4
+ },
+ {
+  "C1": true,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "conditions": {
+   "C1_chapter_ratio_low": true,
+   "C2_weekly_minutes_low": true,
+   "C3_homework_score_low": true,
+   "C4_confidence_low": true
+  },
+  "triggered": [
+   "C1_chapter_ratio_low",
+   "C2_weekly_minutes_low",
+   "C3_homework_score_low",
+   "C4_confidence_low"
+  ],
+  "advice_count": 4
+ }
+]

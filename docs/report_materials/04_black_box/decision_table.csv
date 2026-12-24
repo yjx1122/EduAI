@@ -1,0 +1,17 @@
+C1_chapter_ratio_low,C2_weekly_minutes_low,C3_homework_score_low,C4_confidence_low,triggered,advice_count
+False,False,False,False,-,1
+False,False,False,True,C4_confidence_low,1
+False,False,True,False,C3_homework_score_low,2
+False,False,True,True,C3_homework_score_low|C4_confidence_low,2
+False,True,False,False,C2_weekly_minutes_low,2
+False,True,False,True,C2_weekly_minutes_low|C4_confidence_low,2
+False,True,True,False,C2_weekly_minutes_low|C3_homework_score_low,3
+False,True,True,True,C2_weekly_minutes_low|C3_homework_score_low|C4_confidence_low,3
+True,False,False,False,C1_chapter_ratio_low,2
+True,False,False,True,C1_chapter_ratio_low|C4_confidence_low,2
+True,False,True,False,C1_chapter_ratio_low|C3_homework_score_low,3
+True,False,True,True,C1_chapter_ratio_low|C3_homework_score_low|C4_confidence_low,3
+True,True,False,False,C1_chapter_ratio_low|C2_weekly_minutes_low,3
+True,True,False,True,C1_chapter_ratio_low|C2_weekly_minutes_low|C4_confidence_low,3
+True,True,True,False,C1_chapter_ratio_low|C2_weekly_minutes_low|C3_homework_score_low,4
+True,True,True,True,C1_chapter_ratio_low|C2_weekly_minutes_low|C3_homework_score_low|C4_confidence_low,4

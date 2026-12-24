@@ -1,0 +1,47 @@
+{
+  "ncf": {
+    "model": "NeuMF",
+    "version": "phase03a-v1",
+    "gmf_dim": 16,
+    "mlp_dim": 32,
+    "hidden_dims": [
+      128,
+      64,
+      32
+    ],
+    "dropout": 0.2,
+    "history_dim": 14,
+    "n_users": 2000,
+    "n_items": 60,
+    "parameters": 119377,
+    "seed": 3407,
+    "trained_device": "cuda:0",
+    "best_epoch": 18,
+    "training_seconds": 97.16
+  },
+  "mlp": {
+    "model": "ScoreMLP",
+    "version": "phase03a-v1",
+    "input_dim": 6,
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "output_dim": 4,
+    "dropout": 0.2,
+    "feature_names": [
+      "total_effective_minutes",
+      "recent_7d_minutes",
+      "completed_chapter_ratio",
+      "active_days_14d",
+      "assignment_submission_rate",
+      "graded_assignment_mean_score"
+    ],
+    "parameters": 2660,
+    "best_epoch": 6,
+    "class_weight_used": true,
+    "seed": 3407,
+    "trained_device": "cuda:0",
+    "training_seconds": 3.46
+  }
+}

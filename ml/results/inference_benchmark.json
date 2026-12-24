@@ -1,0 +1,56 @@
+{
+  "device": "cpu",
+  "repeats": 100,
+  "warmup": 10,
+  "target_seconds": 0.5,
+  "torch_version": "2.3.0a0+6ddf5cf85e.nv24.04",
+  "results": [
+    {
+      "name": "NeuMF_pure_forward",
+      "repeats": 100,
+      "mean_ms": 0.192,
+      "median_ms": 0.176,
+      "p95_ms": 0.296,
+      "max_ms": 0.351,
+      "meets_0_5s_target": true
+    },
+    {
+      "name": "MLP_pure_forward",
+      "repeats": 100,
+      "mean_ms": 0.055,
+      "median_ms": 0.054,
+      "p95_ms": 0.058,
+      "max_ms": 0.065,
+      "meets_0_5s_target": true
+    },
+    {
+      "name": "recommendation_feature_plus_forward",
+      "repeats": 100,
+      "mean_ms": 0.257,
+      "median_ms": 0.255,
+      "p95_ms": 0.27,
+      "max_ms": 0.334,
+      "meets_0_5s_target": true,
+      "note": "特征构造 + 模型前向（不含数据库查询与 HTTP）"
+    },
+    {
+      "name": "recommendation_api",
+      "repeats": 100,
+      "mean_ms": 28.301,
+      "median_ms": 27.826,
+      "p95_ms": 30.852,
+      "max_ms": 56.934,
+      "meets_0_5s_target": true
+    },
+    {
+      "name": "prediction_api",
+      "repeats": 100,
+      "mean_ms": 32.129,
+      "median_ms": 31.205,
+      "p95_ms": 35.493,
+      "max_ms": 60.756,
+      "meets_0_5s_target": true
+    }
+  ],
+  "all_meet_target": true
+}

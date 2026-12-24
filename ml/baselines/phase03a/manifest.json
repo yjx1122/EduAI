@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-18T23:06:04",
+  "files": {
+    "ml/baselines/phase03a/artifacts/ncf_best.pth": "0c866f2a5787a03a88b1efb73571f4963067bd6b5779e7c6bee4e7762859331c",
+    "ml/baselines/phase03a/artifacts/mlp_best.pth": "0806daefc65834dd6f7ca92d4504a3411ad0e628cfacfb99c2e1ee059a4a9fc7",
+    "ml/baselines/phase03a/artifacts/id_mapping.json": "fc86ca1e9b6cc7552af83e494ec8281bcf8960774bb6d6973180053435701cc1",
+    "ml/baselines/phase03a/artifacts/feature_schema.json": "d0669941789f69d76dd712c93963ac0e2aaa5bad21d235736a9f51f7266cd415",
+    "ml/baselines/phase03a/artifacts/scaler.json": "efed7edb08281d60dda2da69c5fcb1b7f0b68d3569eaa4317b50766951b22001",
+    "ml/baselines/phase03a/artifacts/model_config.json": "d1d8ff259829706b1738d33878a1640f71698b3fa4880d56ff3828c29106c078",
+    "ml/baselines/phase03a/results/ncf_metrics.json": "eaef278d574c3860a7015e9e413d6cb8eb553b53c71f19a874a331ef043860a8",
+    "ml/baselines/phase03a/results/mlp_metrics.json": "d8ef35cd2546c27c30a3af68f21601b341d4fc08e1bdd267f112d8e5430fe70b",
+    "ml/baselines/phase03a/results/ncf_history.csv": "0d9b4f9a2e58b6202eac226e8a3bae683933f450365c87951c6b917b0cae6334",
+    "ml/baselines/phase03a/results/mlp_history.csv": "47021efeba389246614f685a2272d619d9f7a4f0148d0ca29af26247e286c0d7",
+    "ml/baselines/phase03a/results/inference_benchmark.json": "d6f5f07ded141d4b0d3eaf8d7d0551318b823efe0015c4c4a36c10c0c3969182",
+    "ml/data/processed/mlp_meta.json": "25f76ca03183d3a2cbc6921dfabb89612c0372a54c7ccc93f089aa7264e1403c"
+  },
+  "database_backup": "data/backups/eduai_phase03a_20261218_230605.db"
+}

@@ -1,0 +1,411 @@
+{
+  "data_tag": "SYNTHETIC_EDUCATIONAL_DATA_V2",
+  "integrity": {
+    "students_unique": true,
+    "courses_unique": true,
+    "n_students": 3000,
+    "n_courses": 60,
+    "n_enrollments": 27104,
+    "n_logs": 713495,
+    "n_assignments": 107403,
+    "n_submissions": 107403,
+    "n_outcomes": 108416,
+    "n_completed_chapters": 199737,
+    "log_time_order_violations": 0,
+    "chapter_progress_over_complete": 0,
+    "negative_minutes": 0,
+    "assignment_time_violations": 0,
+    "assignment_score_out_of_range": 0,
+    "final_score_range": [
+      42.39,
+      100.0
+    ],
+    "final_score_in_range": true,
+    "level_rule_consistent": true,
+    "duplicate_logs": 2,
+    "nan_or_inf": false,
+    "unsubmitted_rate": 0.3525,
+    "ungraded_rate": 0.3525,
+    "late_rate": 0.0956
+  },
+  "split_isolation": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "confirmation_overlap": 0,
+    "student_snapshots_stay_in_one_split": true,
+    "split_sizes": {
+      "train": 2100,
+      "val": 450,
+      "test": 450
+    }
+  },
+  "temporal_leakage": {
+    "checked": 200,
+    "future_event_mismatches": 0,
+    "label_not_in_features": true
+  },
+  "distribution": {
+    "v1": {
+      "total_effective_minutes": {
+        "mean": 168.2854,
+        "std": 110.2481,
+        "median": 143.96,
+        "p05": 36.774,
+        "p95": 382.71,
+        "min": 0.0,
+        "max": 1012.3,
+        "missing_rate": 0.0
+      },
+      "recent_7d_minutes": {
+        "mean": 33.2596,
+        "std": 40.7124,
+        "median": 21.04,
+        "p05": 0.0,
+        "p95": 114.61,
+        "min": 0.0,
+        "max": 381.26,
+        "missing_rate": 0.0
+      },
+      "completed_chapter_ratio": {
+        "mean": 0.0,
+        "std": 0.0015,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.2,
+        "missing_rate": 0.0
+      },
+      "active_days_14d": {
+        "mean": 2.0432,
+        "std": 1.3182,
+        "median": 2.0,
+        "p05": 0.0,
+        "p95": 4.0,
+        "min": 0.0,
+        "max": 8.0,
+        "missing_rate": 0.0
+      },
+      "assignment_submission_rate": {
+        "mean": 0.4216,
+        "std": 0.2417,
+        "median": 0.5,
+        "p05": 0.0,
+        "p95": 0.75,
+        "min": 0.0,
+        "max": 0.75,
+        "missing_rate": 0.0
+      },
+      "graded_assignment_mean_score": {
+        "mean": 0.6056,
+        "std": 0.1289,
+        "median": 0.6075,
+        "p05": 0.389,
+        "p95": 0.8167,
+        "min": 0.077,
+        "max": 1.0,
+        "missing_rate": 0.1247
+      }
+    },
+    "v2": {
+      "total_effective_minutes": {
+        "mean": 778.8467,
+        "std": 534.0838,
+        "median": 682.67,
+        "p05": 117.88,
+        "p95": 1801.195,
+        "min": 0.0,
+        "max": 4655.98,
+        "missing_rate": 0.0
+      },
+      "recent_7d_minutes": {
+        "mean": 108.923,
+        "std": 114.6495,
+        "median": 78.575,
+        "p05": 0.0,
+        "p95": 331.6625,
+        "min": 0.0,
+        "max": 1370.37,
+        "missing_rate": 0.0
+      },
+      "completed_chapter_ratio": {
+        "mean": 0.4914,
+        "std": 0.357,
+        "median": 0.4286,
+        "p05": 0.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "missing_rate": 0.0
+      },
+      "active_days_14d": {
+        "mean": 3.9855,
+        "std": 2.3988,
+        "median": 4.0,
+        "p05": 1.0,
+        "p95": 8.0,
+        "min": 0.0,
+        "max": 14.0,
+        "missing_rate": 0.0
+      },
+      "assignment_submission_rate": {
+        "mean": 0.5769,
+        "std": 0.3948,
+        "median": 0.6,
+        "p05": 0.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "missing_rate": 0.152
+      },
+      "graded_assignment_mean_score": {
+        "mean": 0.5779,
+        "std": 0.1569,
+        "median": 0.592,
+        "p05": 0.2995,
+        "p95": 0.815,
+        "min": 0.02,
+        "max": 1.0,
+        "missing_rate": 0.4055
+      }
+    },
+    "business": {
+      "total_effective_minutes": {
+        "mean": 301.7444,
+        "std": 92.0079,
+        "median": 305.05,
+        "p05": 171.246,
+        "p95": 420.483,
+        "min": 0.0,
+        "max": 511.87,
+        "missing_rate": 0.0
+      },
+      "recent_7d_minutes": {
+        "mean": 3.0263,
+        "std": 7.109,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 21.755,
+        "min": 0.0,
+        "max": 31.67,
+        "missing_rate": 0.0
+      },
+      "completed_chapter_ratio": {
+        "mean": 0.4385,
+        "std": 0.2811,
+        "median": 0.4286,
+        "p05": 0.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "missing_rate": 0.0
+      },
+      "active_days_14d": {
+        "mean": 4.7043,
+        "std": 1.5547,
+        "median": 5.0,
+        "p05": 2.0,
+        "p95": 7.0,
+        "min": 0.0,
+        "max": 8.0,
+        "missing_rate": 0.0
+      },
+      "assignment_submission_rate": {
+        "mean": 0.2696,
+        "std": 0.282,
+        "median": 0.5,
+        "p05": 0.0,
+        "p95": 0.5,
+        "min": 0.0,
+        "max": 1.0,
+        "missing_rate": 0.0
+      },
+      "graded_assignment_mean_score": {
+        "mean": 0.8111,
+        "std": 0.0966,
+        "median": 0.83,
+        "p05": 0.666,
+        "p95": 0.962,
+        "min": 0.65,
+        "max": 0.98,
+        "missing_rate": 0.6783
+      }
+    },
+    "chapter_ratio_histogram": {
+      "v1": {
+        "bins": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "counts": [
+          18048,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "share": [
+          0.9999,
+          0.0,
+          0.0001,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "std": 0.0015,
+        "median": 0.0,
+        "zero_share": 0.9999,
+        "nonzero_share": 0.0001,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2
+        ]
+      },
+      "v2": {
+        "bins": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "counts": [
+          17834,
+          12841,
+          12877,
+          7100,
+          7167,
+          8657,
+          4877,
+          4651,
+          7850,
+          24562
+        ],
+        "share": [
+          0.1645,
+          0.1184,
+          0.1188,
+          0.0655,
+          0.0661,
+          0.0798,
+          0.045,
+          0.0429,
+          0.0724,
+          0.2266
+        ],
+        "mean": 0.4914,
+        "std": 0.357,
+        "median": 0.4286,
+        "zero_share": 0.0968,
+        "nonzero_share": 0.9032,
+        "quantiles": [
+          0.0,
+          0.1538,
+          0.4286,
+          0.8667,
+          1.0
+        ]
+      },
+      "business": {
+        "bins": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "counts": [
+          12,
+          18,
+          17,
+          0,
+          20,
+          19,
+          0,
+          16,
+          6,
+          7
+        ],
+        "share": [
+          0.1043,
+          0.1565,
+          0.1478,
+          0.0,
+          0.1739,
+          0.1652,
+          0.0,
+          0.1391,
+          0.0522,
+          0.0609
+        ],
+        "mean": 0.4385,
+        "std": 0.2811,
+        "median": 0.4286,
+        "zero_share": 0.1043,
+        "nonzero_share": 0.8957,
+        "quantiles": [
+          0.0,
+          0.1429,
+          0.4286,
+          0.6429,
+          1.0
+        ]
+      }
+    },
+    "v2_level_counts": {
+      "0": 22524,
+      "1": 35000,
+      "2": 37192,
+      "3": 13700
+    },
+    "v2_level_ratio": {
+      "0": 0.2078,
+      "1": 0.3228,
+      "2": 0.343,
+      "3": 0.1264
+    },
+    "v2_feature_label_correlation": {
+      "total_effective_minutes": 0.3394,
+      "recent_7d_minutes": 0.125,
+      "completed_chapter_ratio": 0.554,
+      "active_days_14d": 0.1975,
+      "assignment_submission_rate": 0.2029,
+      "graded_assignment_mean_score": 0.7844
+    }
+  }
+}

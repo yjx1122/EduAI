@@ -1,0 +1,305 @@
+[
+ {
+  "case_id": "BB-01",
+  "purpose": "合法学生 + 合法课程 + 学习记录充足",
+  "equivalence": "EC1,EC6",
+  "request": "GET course_id=1（学生）",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": null,
+  "level": 3,
+  "level_label": "优",
+  "confidence": 0.7848,
+  "advice": [
+   "预测结果仅供参考，不代表正式成绩。"
+  ]
+ },
+ {
+  "case_id": "BB-02",
+  "purpose": "未登录用户",
+  "equivalence": "EC9",
+  "request": "GET 无 Authorization",
+  "http_status": 401,
+  "code": 40100,
+  "message": "未登录或登录已过期",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-03",
+  "purpose": "教师越权访问（非学生角色）",
+  "equivalence": "EC10",
+  "request": "GET course_id=1（教师）",
+  "http_status": 403,
+  "code": 40300,
+  "message": "权限不足，无法访问该功能",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-03",
+  "purpose": "管理员越权访问（非学生角色）",
+  "equivalence": "EC10",
+  "request": "GET course_id=1（管理员）",
+  "http_status": 403,
+  "code": 40300,
+  "message": "权限不足，无法访问该功能",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-04",
+  "purpose": "不存在的课程",
+  "equivalence": "EC11",
+  "request": "GET course_id=999999",
+  "http_status": 404,
+  "code": 40400,
+  "message": "课程不存在",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-05",
+  "purpose": "未选修该课程",
+  "equivalence": "EC12",
+  "request": "GET course_id=4",
+  "http_status": 403,
+  "code": 40300,
+  "message": "你尚未选修该课程",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-06",
+  "purpose": "该课程已发布正式成绩",
+  "equivalence": "EC13",
+  "request": "GET course_id=3",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": "official_grade_published",
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": [
+   "该课程正式成绩已公布（总分 90.4），请前往成绩页面查看，预测结果不替代正式成绩。"
+  ]
+ },
+ {
+  "case_id": "BB-07",
+  "purpose": "非法参数：非整数",
+  "equivalence": "EC14",
+  "request": "GET {'course_id': 'abc'}",
+  "http_status": 422,
+  "code": 42200,
+  "message": "参数校验失败：query.course_id Input should be a valid integer, unable to parse string as an integer",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-07",
+  "purpose": "非法参数：0（小于下限）",
+  "equivalence": "EC14",
+  "request": "GET {'course_id': 0}",
+  "http_status": 422,
+  "code": 42200,
+  "message": "参数校验失败：query.course_id Input should be greater than or equal to 1",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-07",
+  "purpose": "非法参数：负数",
+  "equivalence": "EC14",
+  "request": "GET {'course_id': -5}",
+  "http_status": 422,
+  "code": 42200,
+  "message": "参数校验失败：query.course_id Input should be greater than or equal to 1",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-07",
+  "purpose": "非法参数：缺少必填参数",
+  "equivalence": "EC14",
+  "request": "GET 无参数",
+  "http_status": 422,
+  "code": 42200,
+  "message": "参数校验失败：query.course_id Field required",
+  "reason": null,
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": null
+ },
+ {
+  "case_id": "BB-08",
+  "purpose": "刚刚选课且没有学习记录",
+  "equivalence": "EC15",
+  "request": "GET course_id=13",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": "insufficient_data",
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": [
+   "学习记录不足：请先在线学习至少 10 条有效行为并完成部分章节后再预测。"
+  ]
+ },
+ {
+  "case_id": "BB-09",
+  "purpose": "已选课程的实际预测（边界观察：行为数/完成率）",
+  "equivalence": "EC6/EC7",
+  "request": "GET course_id=1",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": null,
+  "level": 3,
+  "level_label": "优",
+  "confidence": 0.7848,
+  "advice": [
+   "预测结果仅供参考，不代表正式成绩。"
+  ]
+ },
+ {
+  "case_id": "BB-10",
+  "purpose": "边界：恰好 9 条有效学习行为且已完成 1 章",
+  "equivalence": "EC6/EC7",
+  "request": "GET course_id=14",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": "insufficient_data",
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": [
+   "学习记录不足：请先在线学习至少 10 条有效行为并完成部分章节后再预测。"
+  ]
+ },
+ {
+  "case_id": "BB-11",
+  "purpose": "边界：恰好 10 条有效学习行为且已完成 1 章",
+  "equivalence": "EC6/EC7",
+  "request": "GET course_id=15",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": null,
+  "level": 2,
+  "level_label": "良",
+  "confidence": 0.5668,
+  "advice": [
+   "A2：适当增加每周有效学习时间，保持稳定学习节奏。",
+   "预测结果仅供参考，不代表正式成绩。"
+  ]
+ },
+ {
+  "case_id": "BB-12",
+  "purpose": "边界：12 条行为但章节完成率为 0",
+  "equivalence": "EC7",
+  "request": "GET course_id=16",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": "insufficient_data",
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": [
+   "学习记录不足：请先在线学习至少 10 条有效行为并完成部分章节后再预测。"
+  ]
+ },
+ {
+  "case_id": "BB-13",
+  "purpose": "【Mock】模型未加载（mlp_ready=False）",
+  "equivalence": "EC8",
+  "request": "GET course_id=1",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": "model_unavailable",
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": [
+   "成绩预测模型当前不可用，请稍后再试。"
+  ]
+ },
+ {
+  "case_id": "BB-14",
+  "purpose": "【Mock】推理过程抛出异常",
+  "equivalence": "EC8",
+  "request": "GET course_id=1",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": "infer_error",
+  "level": null,
+  "level_label": null,
+  "confidence": null,
+  "advice": [
+   "预测过程出现异常，请稍后重试。"
+  ]
+ },
+ {
+  "case_id": "BB-15",
+  "purpose": "行为变化前",
+  "equivalence": "EC16",
+  "request": "GET course_id=17",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": null,
+  "level": 2,
+  "level_label": "良",
+  "confidence": 0.5678,
+  "advice": [
+   "预测结果仅供参考，不代表正式成绩。"
+  ]
+ },
+ {
+  "case_id": "BB-16",
+  "purpose": "行为变化后（新增大量学习时长）",
+  "equivalence": "EC16",
+  "request": "GET course_id=17",
+  "http_status": 200,
+  "code": 0,
+  "message": "success",
+  "reason": null,
+  "level": 1,
+  "level_label": "中",
+  "confidence": 0.6012,
+  "advice": [
+   "预测结果仅供参考，不代表正式成绩。"
+  ]
+ }
+]

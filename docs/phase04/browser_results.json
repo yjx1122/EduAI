@@ -1,0 +1,192 @@
+{
+  "base": "http://127.0.0.1:5175",
+  "results": [
+    {
+      "role": "student",
+      "page": "course-center",
+      "path": "http://127.0.0.1:5175/courses",
+      "screenshot": "docs/screenshots/phase04/03_course_center.png",
+      "expected": "课程中心",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "my-courses",
+      "path": "http://127.0.0.1:5175/student/courses",
+      "screenshot": "docs/screenshots/phase04/04_my_courses.png",
+      "expected": "已选课程的学习进度",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "recommendations",
+      "path": "http://127.0.0.1:5175/student/recommendations",
+      "screenshot": "docs/screenshots/phase04/05_recommendations.png",
+      "expected": "智能课程推荐",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "prediction",
+      "path": "http://127.0.0.1:5175/student/prediction",
+      "screenshot": "docs/screenshots/phase04/06_score_prediction.png",
+      "expected": "AI 学习成绩预测",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "analytics",
+      "path": "http://127.0.0.1:5175/student/analytics",
+      "screenshot": "docs/screenshots/phase04/07_learning_analytics.png",
+      "expected": "学习分析",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "plan",
+      "path": "http://127.0.0.1:5175/student/plan",
+      "screenshot": "docs/screenshots/phase04/08_study_plan.png",
+      "expected": "学习计划",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "assignments",
+      "path": "http://127.0.0.1:5175/student/assignments",
+      "screenshot": "docs/screenshots/phase04/09_student_assignments.png",
+      "expected": "我的作业",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "grades",
+      "path": "http://127.0.0.1:5175/student/grades",
+      "screenshot": "docs/screenshots/phase04/10_student_grades.png",
+      "expected": "我的成绩",
+      "passed": true
+    },
+    {
+      "role": "teacher",
+      "page": "dashboard",
+      "path": "http://127.0.0.1:5175/teacher/dashboard",
+      "screenshot": "docs/screenshots/phase04/11_teacher_dashboard.png",
+      "expected": "你负责的课程",
+      "passed": true
+    },
+    {
+      "role": "teacher",
+      "page": "courses",
+      "path": "http://127.0.0.1:5175/teacher/courses",
+      "screenshot": "docs/screenshots/phase04/12_teacher_courses.png",
+      "expected": "创建、编辑、发布与归档",
+      "passed": true
+    },
+    {
+      "role": "teacher",
+      "page": "assignments",
+      "path": "http://127.0.0.1:5175/teacher/assignments",
+      "screenshot": "docs/screenshots/phase04/13_teacher_assignments.png",
+      "expected": "创建、发布、关闭作业",
+      "passed": true
+    },
+    {
+      "role": "teacher",
+      "page": "grades",
+      "path": "http://127.0.0.1:5175/teacher/grades",
+      "screenshot": "docs/screenshots/phase04/14_teacher_grades.png",
+      "expected": "总评由后端计算",
+      "passed": true
+    },
+    {
+      "role": "admin",
+      "page": "dashboard",
+      "path": "http://127.0.0.1:5175/admin/dashboard",
+      "screenshot": "docs/screenshots/phase04/15_admin_dashboard.png",
+      "expected": "平台用户、课程与学习数据的整体概况",
+      "passed": true
+    },
+    {
+      "role": "admin",
+      "page": "users",
+      "path": "http://127.0.0.1:5175/admin/users",
+      "screenshot": "docs/screenshots/phase04/16_admin_users.png",
+      "expected": "搜索、创建、启停账号与重置密码",
+      "passed": true
+    },
+    {
+      "role": "admin",
+      "page": "courses",
+      "path": "http://127.0.0.1:5175/admin/courses",
+      "screenshot": "docs/screenshots/phase04/17_admin_courses.png",
+      "expected": "查看全平台课程",
+      "passed": true
+    },
+    {
+      "role": "admin",
+      "page": "categories",
+      "path": "http://127.0.0.1:5175/admin/categories",
+      "screenshot": "docs/screenshots/phase04/18_admin_categories.png",
+      "expected": "维护课程分类",
+      "passed": true
+    },
+    {
+      "role": "admin",
+      "page": "system",
+      "path": "http://127.0.0.1:5175/admin/system",
+      "screenshot": "docs/screenshots/phase04/19_system_status.png",
+      "expected": "NeuMF 课程推荐模型",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "home",
+      "path": "http://127.0.0.1:5175/student/home",
+      "screenshot": "docs/screenshots/phase04/02_student_home.png",
+      "expected": "这里是你的学习概览",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "learning",
+      "path": "http://127.0.0.1:5175/student/learn/12/78",
+      "screenshot": "docs/screenshots/phase04/20_online_learning.png",
+      "expected": "本次学习 计时中",
+      "passed": true
+    },
+    {
+      "role": "teacher",
+      "page": "students",
+      "path": "http://127.0.0.1:5175/teacher/courses/14/students",
+      "screenshot": "docs/screenshots/phase04/21_teacher_students.png",
+      "expected": "学生学情",
+      "passed": true
+    },
+    {
+      "role": "teacher",
+      "page": "chapters",
+      "path": "http://127.0.0.1:5175/teacher/courses/14/chapters",
+      "screenshot": "docs/screenshots/phase04/22_teacher_chapter_editor.png",
+      "expected": "章节目录",
+      "passed": true
+    },
+    {
+      "role": "teacher",
+      "page": "grading",
+      "path": "http://127.0.0.1:5175/teacher/assignments/26",
+      "screenshot": "docs/screenshots/phase04/23_teacher_grading.png",
+      "expected": "学生提交",
+      "passed": true
+    },
+    {
+      "role": "student",
+      "page": "role-guard",
+      "path": "http://127.0.0.1:5175/403",
+      "screenshot": "docs/screenshots/phase04/24_role_guard.png",
+      "expected": "403",
+      "passed": true
+    }
+  ],
+  "console_errors": [],
+  "passed": 23,
+  "failed": 0
+}

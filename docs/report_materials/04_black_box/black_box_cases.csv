@@ -1,0 +1,21 @@
+case_id,equivalence_id,purpose,input,expected,actual,passed,test_function,uses_mock
+BB-01,"EC1,EC2,EC3,EC4,EC6,EC7,EC8",合法学生+合法课程+数据充足,GET /api/v1/predictions/score?course_id=1（学生 JWT）,200 且 level 非空、probabilities 之和为 1、advice 非空,"200, level=3(优), confidence=0.7848, advice=[仅供参考]",通过,probe_api.py::BB-01,否
+BB-02,EC9,未登录,GET 无 Authorization,401,401 未登录或登录已过期,通过,probe_api.py::BB-02,否
+BB-03,EC10,教师越权,GET course_id=1（教师 JWT）,403,403 权限不足,通过,probe_api.py::BB-03,否
+BB-03,EC10,管理员越权,GET course_id=1（管理员 JWT）,403,403 权限不足,通过,probe_api.py::BB-03,否
+BB-04,EC11,不存在的课程,GET course_id=999999,404,404 课程不存在,通过,probe_api.py::BB-04,否
+BB-05,EC12,未选修课程,GET 未选课课程,403,403 你尚未选修该课程,通过,probe_api.py::BB-05,否
+BB-06,EC13,已发布正式成绩,GET 已公布成绩的课程,200 且 reason=official_grade_published、level 为空,"200, reason=official_grade_published, level=null, advice 提示总分 90.4",通过,probe_api.py::BB-06,否
+BB-07,EC14,非整数参数,course_id=abc,422,422 参数校验失败,通过,probe_api.py::BB-07,否
+BB-07,EC5,小于下限,course_id=0,422,422 参数校验失败,通过,probe_api.py::BB-07,否
+BB-07,EC5,负数,course_id=-5,422,422 参数校验失败,通过,probe_api.py::BB-07,否
+BB-07,EC14,缺少参数,不传 course_id,422,422 参数校验失败,通过,probe_api.py::BB-07,否
+BB-08,EC15,刚选课无学习记录,新建课程 + 选课 + 0 条日志,200 且 reason=insufficient_data,"200, reason=insufficient_data, level=null",通过,probe_api.py::BB-08,否
+BB-09,"EC6,EC7",已选课程实际预测,GET course_id=1,200 且返回真实概率,"200, 优 0.7848",通过,probe_api.py::BB-09,否
+BB-10,EC15,行为数下边界 9 条,9 条日志 + 完成 1 章,200 且 reason=insufficient_data,"200, reason=insufficient_data",通过,probe_api.py::BB-10,否
+BB-11,EC8,行为数下边界 10 条,10 条日志 + 完成 1 章,200 且 level 非空,"200, 良 0.5668, advice 含 A2",通过,probe_api.py::BB-11,否
+BB-12,EC15,完成率为 0,12 条日志 + 无已完成章节,200 且 reason=insufficient_data,"200, reason=insufficient_data",通过,probe_api.py::BB-12,否
+BB-13,EC17,模型未加载,替换 mlp_ready=False,200 且 reason=model_unavailable,"200, reason=model_unavailable",通过,probe_api.py::BB-13,是
+BB-14,EC17,推理异常,替换 predict_level 抛异常,200 且 reason=infer_error,"200, reason=infer_error",通过,probe_api.py::BB-14,是
+BB-15,EC18,行为变化前,新建课程 + 12 条日志,200 且返回预测,"200, 良 0.5678",通过,probe_api.py::BB-15,否
+BB-16,EC19,行为变化后,新增 40 条 30 分钟日志,200 且预测随数据变化,"200, 中 0.6012（与变化前不同）",通过,probe_api.py::BB-16,否
